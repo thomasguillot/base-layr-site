@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8" />
+<meta name="robots" content="noindex, nofollow" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Write the page outline first &#8211; Base Layr</title>
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-site-title-inline-css">
+.wp-block-site-title{box-sizing:border-box}.wp-block-site-title :where(a){color:inherit;font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;text-decoration:inherit}
+/*# sourceURL=/demo/wp-includes/blocks/site-title/style.min.css */
+</style>
+<style id="wp-block-group-inline-css">
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=/demo/wp-includes/blocks/group/style.min.css */
+</style>
+<style id="wp-block-navigation-link-inline-css">
+.wp-block-navigation .wp-block-navigation-item__label{overflow-wrap:break-word}.wp-block-navigation .wp-block-navigation-item__description{display:none}.link-ui-tools{outline:1px solid #f0f0f0;padding:8px}.link-ui-block-inserter{padding-top:8px}.link-ui-block-inserter__back{margin-left:8px;text-transform:uppercase}
+/*# sourceURL=/demo/wp-includes/blocks/navigation-link/style.min.css */
+</style>
+<style id="wp-block-navigation-overlay-close-inline-css">
+:where(.wp-block-navigation-overlay-close){border:none;color:inherit;font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;text-transform:inherit}.wp-block-navigation-overlay-close{align-items:center;background:transparent;cursor:pointer;display:inline-flex;gap:.5em;justify-content:center;padding:0;text-decoration:none}.wp-block-navigation-overlay-close:focus{outline-offset:2px}.wp-block-navigation-overlay-close svg{fill:currentColor;display:block;flex-shrink:0;height:24px;width:24px}.wp-block-navigation-overlay-close .wp-block-navigation-overlay-close__text{align-items:center;display:inline-flex}
+/*# sourceURL=/demo/wp-includes/blocks/navigation-overlay-close/style.min.css */
+</style>
+<link rel='stylesheet' id='wp-block-navigation-css' href='/demo/wp-includes/blocks/navigation/style.min.css?ver=7.2' media='all' />
+<link rel="stylesheet" id="wp-block-search-inline-css" href="/demo/wp-content/styles/22012db28d865cd6.css">
+<style id="wp-block-post-terms-inline-css">
+.wp-block-post-terms{box-sizing:border-box}.wp-block-post-terms .wp-block-post-terms__separator{white-space:pre-wrap}
+/*# sourceURL=/demo/wp-includes/blocks/post-terms/style.min.css */
+</style>
+<style id="wp-block-post-title-inline-css">
+.wp-block-post-title{box-sizing:border-box;overflow-wrap:anywhere;word-break:normal}.wp-block-post-title :where(a){font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;text-decoration:inherit}
+/*# sourceURL=/demo/wp-includes/blocks/post-title/style.min.css */
+</style>
+<style id="wp-block-post-date-inline-css">
+.wp-block-post-date{box-sizing:border-box}
+/*# sourceURL=/demo/wp-includes/blocks/post-date/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=/demo/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-post-author-name-inline-css">
+.wp-block-post-author-name{box-sizing:border-box}
+/*# sourceURL=/demo/wp-includes/blocks/post-author-name/style.min.css */
+</style>
+<link rel="stylesheet" id="wp-block-post-featured-image-inline-css" href="/demo/wp-content/styles/ca9424679ae92fd3.css">
+<link rel="stylesheet" id="wp-block-heading-inline-css" href="/demo/wp-content/styles/17b669be8149aa77.css">
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}
+/*# sourceURL=/demo/wp-includes/blocks/list/style.min.css */
+</style>
+<style id="wp-block-quote-inline-css">
+.wp-block-quote{box-sizing:border-box;overflow-wrap:break-word}.wp-block-quote.is-large:where(:not(.is-style-plain)),.wp-block-quote.is-style-large:where(:not(.is-style-plain)){margin-bottom:1em;padding:0 1em}.wp-block-quote.is-large:where(:not(.is-style-plain)) p,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) p{font-size:1.5em;font-style:italic;line-height:1.6}.wp-block-quote.is-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-large:where(:not(.is-style-plain)) footer,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) footer{font-size:1.125em;text-align:right}.wp-block-quote>cite{display:block}
+/*# sourceURL=/demo/wp-includes/blocks/quote/style.min.css */
+</style>
+<style id="wp-block-post-content-inline-css">
+.wp-block-post-content{display:flow-root}
+/*# sourceURL=/demo/wp-includes/blocks/post-content/style.min.css */
+</style>
+<style id="wp-block-separator-inline-css">
+@charset "UTF-8";.wp-block-separator{border:none;border-top:2px solid}:root :where(.wp-block-separator.is-style-dots){height:auto;line-height:1;text-align:center}:root :where(.wp-block-separator.is-style-dots):before{color:currentColor;content:"···";font-family:serif;font-size:1.5em;letter-spacing:2em;padding-left:2em}.wp-block-separator.is-style-dots{background:none!important;border:none!important}
+/*# sourceURL=/demo/wp-includes/blocks/separator/style.min.css */
+</style>
+<style id="wp-block-post-navigation-link-inline-css">
+.wp-block-post-navigation-link{box-sizing:border-box}.wp-block-post-navigation-link .wp-block-post-navigation-link__arrow-previous{display:inline-block;margin-right:1ch}.wp-block-post-navigation-link .wp-block-post-navigation-link__arrow-previous:not(.is-arrow-chevron){transform:scaleX(1)}.wp-block-post-navigation-link .wp-block-post-navigation-link__arrow-next{display:inline-block;margin-left:1ch}.wp-block-post-navigation-link .wp-block-post-navigation-link__arrow-next:not(.is-arrow-chevron){transform:scaleX(1)}.wp-block-post-navigation-link.has-text-align-left[style*="writing-mode: vertical-lr"],.wp-block-post-navigation-link.has-text-align-right[style*="writing-mode: vertical-rl"]{rotate:180deg}
+/*# sourceURL=/demo/wp-includes/blocks/post-navigation-link/style.min.css */
+</style>
+<style id="wp-block-avatar-inline-css">
+.wp-block-avatar{line-height:0}.wp-block-avatar,.wp-block-avatar img{box-sizing:border-box}.wp-block-avatar.aligncenter{text-align:center}
+/*# sourceURL=/demo/wp-includes/blocks/avatar/style.min.css */
+</style>
+<style id="wp-block-comment-author-name-inline-css">
+.wp-block-comment-author-name{box-sizing:border-box}
+/*# sourceURL=/demo/wp-includes/blocks/comment-author-name/style.min.css */
+</style>
+<style id="wp-block-comment-date-inline-css">
+.wp-block-comment-date{box-sizing:border-box}
+/*# sourceURL=/demo/wp-includes/blocks/comment-date/style.min.css */
+</style>
+<style id="wp-block-comment-content-inline-css">
+.comment-awaiting-moderation{display:block;font-size:.875em;line-height:1.5}.wp-block-comment-content{box-sizing:border-box}
+/*# sourceURL=/demo/wp-includes/blocks/comment-content/style.min.css */
+</style>
+<style id="wp-block-comment-reply-link-inline-css">
+.wp-block-comment-reply-link{box-sizing:border-box}
+/*# sourceURL=/demo/wp-includes/blocks/comment-reply-link/style.min.css */
+</style>
+<style id="wp-block-comment-template-inline-css">
+.wp-block-comment-template{box-sizing:border-box;list-style:none;margin-bottom:0;max-width:100%;padding:0}.wp-block-comment-template li{clear:both}.wp-block-comment-template ol{list-style:none;margin-bottom:0;max-width:100%;padding-left:2rem}.wp-block-comment-template.alignleft{float:left}.wp-block-comment-template.aligncenter{margin-left:auto;margin-right:auto;width:fit-content}.wp-block-comment-template.alignright{float:right}
+/*# sourceURL=/demo/wp-includes/blocks/comment-template/style.min.css */
+</style>
+<link rel="stylesheet" id="wp-block-post-comments-form-inline-css" href="/demo/wp-content/styles/ab8c484a9e87bfbd.css">
+<link rel="stylesheet" id="wp-block-buttons-inline-css" href="/demo/wp-content/styles/371e41d101c798ef.css">
+<link rel="stylesheet" id="wp-block-button-inline-css" href="/demo/wp-content/styles/e33fbc364f7640e2.css">
+<link rel="stylesheet" id="wp-block-comments-inline-css" href="/demo/wp-content/styles/a94537cc3de10357.css">
+<style id="wp-block-site-tagline-inline-css">
+.wp-block-site-tagline{box-sizing:border-box}
+/*# sourceURL=/demo/wp-includes/blocks/site-tagline/style.min.css */
+</style>
+<style id="wp-block-categories-inline-css">
+.wp-block-categories{box-sizing:border-box}.wp-block-categories.alignleft{margin-right:2em}.wp-block-categories.alignright{margin-left:2em}.wp-block-categories.wp-block-categories-dropdown.aligncenter{text-align:center}:where(.wp-block-categories__label:not(.screen-reader-text)){display:block;width:100%}
+/*# sourceURL=/demo/wp-includes/blocks/categories/style.min.css */
+</style>
+<link rel="stylesheet" id="wp-block-latest-posts-inline-css" href="/demo/wp-content/styles/b5559f098deadb3e.css">
+<link rel="stylesheet" id="wp-block-columns-inline-css" href="/demo/wp-content/styles/73ba7c743c74327c.css">
+<link rel="stylesheet" id="wp-block-library-inline-css" href="/demo/wp-content/styles/0fb7e453783ae7ba.css">
+<link rel="stylesheet" id="global-styles-inline-css" href="/demo/wp-content/styles/fb0127c806043829.css">
+<link rel="stylesheet" id="block-style-variation-styles-inline-css" href="/demo/wp-content/styles/4d02676befe8319e.css">
+<link rel="stylesheet" id="core-block-supports-inline-css" href="/demo/wp-content/styles/0797142578cc938f.css">
+<style id="wp-block-template-skip-link-inline-css">
+/*! This file is auto-generated */
+.skip-link.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important;word-break:normal!important}.skip-link.screen-reader-text:focus{background-color:#eee;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}
+/*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
+</style>
+<link rel='stylesheet' id='base-layr-style-css' href='/demo/wp-content/themes/base-layr/style.css?ver=1.0.2-1798372450' media='all' />
+<link rel="canonical" href="/demo/write-the-page-outline-first/" />
+<script id="wp-importmap" type="importmap">
+{"imports":{"@wordpress/interactivity":"/demo/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=0c838873c424e941c437"}}
+</script>
+<link rel="modulepreload" href="/demo/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=0c838873c424e941c437" id="@wordpress/interactivity-js-modulepreload" fetchpriority="low">
+<link rel="stylesheet" class="wp-fonts-local" href="/demo/wp-content/styles/870c141f6506e2f8.css">
+</head>
+
+<body class="wp-singular post-template-default single single-post postid-38 single-format-standard wp-embed-responsive wp-theme-base-layr"><aside aria-label="About this demo"><template shadowrootmode="open"><style>:host{all:initial;position:fixed;inset:auto 12px 12px auto;z-index:99999}a{align-items:center;margin-inline-start:auto;width:max-content;background:#1e1e1e;border:1px solid #8c8c8c;border-radius:4px;color:#fff;display:flex;font:13px/1.2 system-ui,sans-serif;min-height:32px;padding:0 10px;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #1e1e1e}@media print{:host{display:none}}p{background:#1e1e1e;border-radius:4px;color:#fff;font:13px/1.4 system-ui,sans-serif;margin:0 0 6px auto;max-width:15rem;padding:8px 10px}</style><a href="/">Demo. Back to Base Layr</a></template></aside>
+
+<a class="skip-link screen-reader-text" id="wp-skip-link" href="#wp--skip-link--target">Skip to content</a><div class="wp-site-blocks"><header class="wp-block-template-part">
+<div class="wp-block-group alignfull has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="padding-top:0.625rem;padding-bottom:0.625rem">
+<div class="wp-block-group alignwide is-content-justification-space-between is-nowrap is-layout-flex wp-container-core-group-is-layout-3997d898 wp-block-group-is-layout-flex">
+<div class="wp-block-group base-layr-brand is-nowrap is-layout-flex wp-container-core-group-is-layout-daa5a95b wp-block-group-is-layout-flex">
+
+<p class="wp-block-site-title"><a href="/demo/" target="_self" rel="home">Base Layr</a></p></div>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-8032b07a wp-block-group-is-layout-flex"><nav class="is-responsive items-justified-right wp-block-navigation is-content-justification-right is-layout-flex wp-container-core-navigation-is-layout-513a3b01 wp-block-navigation-is-layout-flex" aria-label="Primary" 
+		 data-wp-interactive="core/navigation" data-wp-context='{"overlayOpenedBy":{"click":false,"hover":false,"focus":false},"type":"overlay","roleAttribute":"","ariaLabel":"Menu"}'><button aria-haspopup="dialog" aria-label="Open menu" class="wp-block-navigation__responsive-container-open" 
+				data-wp-on--click="actions.openMenuOnClick"
+				data-wp-on--keydown="actions.handleMenuKeydown"
+			><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 5v1.5h14V5H5z"></path><path d="M5 12.8h14v-1.5H5v1.5z"></path><path d="M5 19h14v-1.5H5V19z"></path></svg></button>
+				<div class="wp-block-navigation__responsive-container disable-default-overlay"  id="modal-1" 
+				data-wp-class--has-modal-open="state.isMenuOpen"
+				data-wp-class--is-menu-open="state.isMenuOpen"
+				data-wp-watch="callbacks.initMenu"
+				data-wp-on--keydown="actions.handleMenuKeydown"
+				data-wp-on--focusout="actions.handleMenuFocusout"
+				tabindex="-1"
+			 data-wp-context='{"hasCustomOverlay":true}'>
+					<div class="wp-block-navigation__responsive-close" tabindex="-1">
+						<div class="wp-block-navigation__responsive-dialog" 
+				data-wp-bind--aria-modal="state.ariaModal"
+				data-wp-bind--aria-label="state.ariaLabel"
+				data-wp-bind--role="state.roleAttribute"
+			>
+							
+							<div class="wp-block-navigation__responsive-container-content" 
+				data-wp-watch="callbacks.focusFirstElement"
+			 id="modal-1-content">
+								<ul class="wp-block-navigation__container is-responsive items-justified-right wp-block-navigation" aria-label="Primary"><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/work/"><span class="wp-block-navigation-item__label">Work</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/services/"><span class="wp-block-navigation-item__label">Services</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/pricing/"><span class="wp-block-navigation-item__label">Pricing</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/about/"><span class="wp-block-navigation-item__label">About</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/blog/"><span class="wp-block-navigation-item__label">Blog</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/contact/"><span class="wp-block-navigation-item__label">Contact</span></a></li></ul>
+								<div class="wp-block-navigation__overlay-container">
+<div class="wp-block-group base-layr-sheet has-foreground-color has-background-background-color has-text-color has-background is-layout-flow wp-container-core-group-is-layout-552def12 wp-block-group-is-layout-flow">
+<div class="wp-block-group is-content-justification-space-between is-nowrap is-layout-flex wp-container-core-group-is-layout-3997d898 wp-block-group-is-layout-flex"><p class="wp-block-site-title"><a href="/demo/" target="_self" rel="home">Base Layr</a></p>
+
+<button data-wp-on--click="actions.closeMenuOnClick" class="wp-block-navigation-overlay-close" type="button" aria-label="Close" ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M13 11.8l6.1-6.3-1.1-1-6.1 6.2-6.1-6.2-1.1 1 6.1 6.3-6.5 6.7 1.1 1 6.5-6.6 6.5 6.6 1.1-1z" /></svg></button></div>
+
+
+<nav class="is-vertical wp-block-navigation is-layout-flex wp-container-core-navigation-is-layout-ca5436d6 wp-block-navigation-is-layout-flex" aria-label="Menu"><ul class="wp-block-navigation__container is-vertical wp-block-navigation" aria-label="Menu"><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/work/"><span class="wp-block-navigation-item__label">Work</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/services/"><span class="wp-block-navigation-item__label">Services</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/pricing/"><span class="wp-block-navigation-item__label">Pricing</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/about/"><span class="wp-block-navigation-item__label">About</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/blog/"><span class="wp-block-navigation-item__label">Blog</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/contact/"><span class="wp-block-navigation-item__label">Contact</span></a></li></ul></nav>
+
+<form aria-label="Site search" role="search" method="get" class="wp-block-search__no-button wp-block-search" title="Static demo: search shows one sample results page"><label class="wp-block-search__label screen-reader-text" for="wp-block-search__input-2" >Site search</label><div class="wp-block-search__inside-wrapper" ><input class="wp-block-search__input" id="wp-block-search__input-2" placeholder="Search…" value="" type="search" name="s" required /></div></form></div>
+
+</div>
+							</div>
+						</div>
+					</div>
+				</div></nav>
+
+<form aria-label="Site search" role="search" method="get" class="wp-block-search__no-button base-layr-header-search wp-block-search" title="Static demo: search shows one sample results page"><label class="wp-block-search__label screen-reader-text" for="wp-block-search__input-3" >Site search</label><div class="wp-block-search__inside-wrapper"  style="width: 220px"><input class="wp-block-search__input" id="wp-block-search__input-3" placeholder="Search…" value="" type="search" name="s" required /></div></form>
+
+</div>
+</div>
+</div>
+
+
+</header>
+
+
+<main id="wp--skip-link--target" class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="margin-top:0;padding-top:var(--wp--preset--spacing--60)">
+
+<div class="wp-block-group is-layout-flow wp-container-core-group-is-layout-d05c7640 wp-block-group-is-layout-flow"><div class="taxonomy-category wp-block-post-terms"><a href="/demo/category/content/" rel="tag">Content</a></div>
+
+<h1 class="wp-block-post-title">Write the page outline first</h1>
+
+
+<div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-52cfe6c8 wp-block-group-is-layout-flex"><div class="wp-block-post-date"><time datetime="2026-12-08T09:00:00-05:00">December 8, 2026</time></div>
+
+
+<p class="is-style-muted is-style-muted--4 wp-block-paragraph"><span aria-hidden="true">·</span></p>
+
+
+<div class="wp-block-post-author-name">Lena Ortiz</div></div>
+</div>
+
+
+<figure class="alignwide wp-block-post-featured-image"><img width="1600" height="900" src="/demo/wp-content/uploads/2026/12/base-layr-post-outline.avif" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Outline of a volunteer signup page with a comment from Lena Ortiz" style="aspect-ratio:16/9;width:100%;object-fit:cover;" decoding="async" fetchpriority="high" srcset="/demo/wp-content/uploads/2026/12/base-layr-post-outline.avif 1400w, /demo/wp-content/uploads/2026/12/base-layr-post-outline-300x169.avif 300w, /demo/wp-content/uploads/2026/12/base-layr-post-outline-1024x576.avif 1024w" sizes="(max-width: 1600px) 100vw, 1600px" /></figure>
+
+<div class="entry-content alignfull wp-block-post-content has-global-padding is-layout-constrained wp-block-post-content-is-layout-constrained">
+<p class="wp-block-paragraph">The fastest way to get a design approved is to agree on the words before there is a design. We do this with a page outline: a short list of what each page has to say, in the order a visitor needs it.</p>
+
+
+
+<h2 class="wp-block-heading">What goes in an outline</h2>
+
+
+
+<ul class="wp-block-list">
+<li>The one question the page answers.</li>
+
+
+
+<li>The facts a visitor needs, most urgent first.</li>
+
+
+
+<li>The single action you want them to take.</li>
+
+
+
+<li>Who at your organization keeps it current.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">An outline for a clinic services page fits on half a sheet of paper. It takes an hour to write and saves about a week of revisions.</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">If nobody can say who keeps a page current, the page should not exist.</p>
+<cite>From our discovery notes</cite></blockquote>
+
+
+
+<h2 class="wp-block-heading">Try it on one page</h2>
+
+
+
+<p class="wp-block-paragraph">Pick the page you get the most phone calls about. Write its outline without looking at the current version, then compare. The gaps are usually obvious.</p>
+</div>
+
+<div class="taxonomy-post_tag wp-block-post-terms"><a href="/demo/tag/planning/" rel="tag">planning</a><span class="wp-block-post-terms__separator">, </span><a href="/demo/tag/writing/" rel="tag">writing</a></div>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<div class="wp-block-group is-content-justification-space-between is-layout-flex wp-container-core-group-is-layout-b03a75c3 wp-block-group-is-layout-flex"><div class="post-navigation-link-previous wp-block-post-navigation-link"><span class="wp-block-post-navigation-link__arrow-previous is-arrow-arrow" aria-hidden="true">←</span><a href="/demo/alt-text-that-helps/" rel="prev">Previous</a></div>
+
+<div class="post-navigation-link-next wp-block-post-navigation-link"></div></div>
+
+
+
+<div class="wp-block-comments"><h2 id="comments" style="margin-top:1em;margin-bottom:1em" class="wp-block-comments-title has-xxl-font-size">3 responses to &#8220;Write the page outline first&#8221;</h2>
+
+<ol class="wp-block-comment-template"><li id="comment-2" class="comment even thread-even depth-1">
+
+<div class="wp-block-group is-style-card is-layout-flow wp-block-group-is-layout-flow is-style-card--5">
+<div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-52cfe6c8 wp-block-group-is-layout-flex"><div class="wp-block-avatar"><img alt='Sam Keller Avatar' src='/demo/wp-content/uploads/avatars/avatar-1-32.avif' srcset='/demo/wp-content/uploads/avatars/avatar-2-64.avif 2x' class='avatar avatar-32 photo wp-block-avatar__image' height='32' width='32' decoding='async'/></div>
+
+<div class="wp-block-comment-author-name">Sam Keller</div>
+
+<div class="wp-block-comment-date"><time datetime="2026-12-09T12:20:00-05:00"><a href="/demo/write-the-page-outline-first/#comment-2">December 9, 2026</a></time></div></div>
+
+
+<div class="wp-block-comment-content"><p>We tried this on our volunteer signup page and found we had never said what the shifts were. Thank you.</p>
+</div>
+
+
+<div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-335c95dc wp-block-group-is-layout-flex"><div class="wp-block-comment-reply-link"><a rel="nofollow" class="comment-reply-link" href="#respond" data-commentid="2" data-postid="38" data-belowelement="comment-2" data-respondelement="respond" data-replyto="Reply to Sam Keller" aria-label="Reply to Sam Keller">Reply</a></div>
+
+</div>
+</div>
+
+<ol><li id="comment-3" class="comment byuser comment-author-lena bypostauthor odd alt depth-2">
+
+<div class="wp-block-group is-style-card is-layout-flow wp-block-group-is-layout-flow is-style-card--6">
+<div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-52cfe6c8 wp-block-group-is-layout-flex"><div class="wp-block-avatar"><img alt='Lena Ortiz Avatar' src='/demo/wp-content/uploads/2026/12/base-layr-lena-ortiz-32x32.avif' srcset='/demo/wp-content/uploads/2026/12/base-layr-lena-ortiz-64x64.avif 2x' class='avatar avatar-32 photo wp-block-avatar__image' height='32' width='32' decoding='async'/></div>
+
+<div class="wp-block-comment-author-name">Lena Ortiz</div>
+
+<div class="wp-block-comment-date"><time datetime="2026-12-09T15:05:00-05:00"><a href="/demo/write-the-page-outline-first/#comment-3">December 9, 2026</a></time></div></div>
+
+
+<div class="wp-block-comment-content"><p>That is a very common one. The thing everyone inside knows is often the thing that is missing.</p>
+</div>
+
+
+<div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-335c95dc wp-block-group-is-layout-flex"><div class="wp-block-comment-reply-link"><a rel="nofollow" class="comment-reply-link" href="#respond" data-commentid="3" data-postid="38" data-belowelement="comment-3" data-respondelement="respond" data-replyto="Reply to Lena Ortiz" aria-label="Reply to Lena Ortiz">Reply</a></div>
+
+</div>
+</div>
+
+</li></ol></li><li id="comment-4" class="comment even thread-odd thread-alt depth-1">
+
+<div class="wp-block-group is-style-card is-layout-flow wp-block-group-is-layout-flow is-style-card--7">
+<div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-52cfe6c8 wp-block-group-is-layout-flex"><div class="wp-block-avatar"><img alt='Joanne Pratt Avatar' src='/demo/wp-content/uploads/avatars/avatar-3-32.avif' srcset='/demo/wp-content/uploads/avatars/avatar-4-64.avif 2x' class='avatar avatar-32 photo wp-block-avatar__image' height='32' width='32' loading='lazy' decoding='async'/></div>
+
+<div class="wp-block-comment-author-name">Joanne Pratt</div>
+
+<div class="wp-block-comment-date"><time datetime="2026-12-14T08:40:00-05:00"><a href="/demo/write-the-page-outline-first/#comment-4">December 14, 2026</a></time></div></div>
+
+
+<div class="wp-block-comment-content"><p>Who should write the outline when three departments share a page?</p>
+</div>
+
+
+<div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-335c95dc wp-block-group-is-layout-flex"><div class="wp-block-comment-reply-link"><a rel="nofollow" class="comment-reply-link" href="#respond" data-commentid="4" data-postid="38" data-belowelement="comment-4" data-respondelement="respond" data-replyto="Reply to Joanne Pratt" aria-label="Reply to Joanne Pratt">Reply</a></div>
+
+</div>
+</div>
+
+</li></ol>
+
+
+
+	<div id="respond" class="comment-respond wp-block-post-comments-form">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/demo/write-the-page-outline-first/#respond" style="display:none;">Cancel reply</a></small></h3><form method="post" id="commentform" class="comment-form"><p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> <span class="required-field-message">Required fields are marked <span class="required">*</span></span></p><p class="comment-form-comment"><label for="comment">Comment <span class="required">*</span></label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" autocomplete="name" required /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" autocomplete="url" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /> <label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit wp-block-button"><input disabled aria-describedby="static-comments-note" name="submit" type="submit" id="submit" class="wp-block-button__link wp-element-button" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='38' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p class="screen-reader-text" id="static-comments-note">Comments cannot be sent from this static demo.</p></form>	</div><!-- #respond -->
+	</div>
+
+</main>
+
+
+<footer class="wp-block-template-part">
+<div class="wp-block-group alignfull base-layr-footer has-global-padding is-layout-constrained wp-container-core-group-is-layout-2b49b7f1 wp-block-group-is-layout-constrained" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--40)">
+<div class="wp-block-columns alignwide is-layout-flex wp-container-core-columns-is-layout-95592c16 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-container-core-column-is-layout-999b1d49 wp-block-column-is-layout-flow" style="flex-basis:40%"><p class="wp-block-site-title has-lg-font-size"><a href="/demo/" target="_self" rel="home">Base Layr</a></p>
+
+<p class="wp-block-site-tagline">Web design and development in Marlow Falls</p></div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-container-core-column-is-layout-630d46d4 wp-block-column-is-layout-flow" style="flex-basis:18%">
+<h2 class="wp-block-heading has-sm-font-size">Menu</h2>
+
+
+<nav class="is-vertical wp-block-navigation is-layout-flex wp-container-core-navigation-is-layout-011dd51f wp-block-navigation-is-layout-flex" aria-label="Footer"><ul class="wp-block-navigation__container is-vertical wp-block-navigation" aria-label="Footer"><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/work/"><span class="wp-block-navigation-item__label">Work</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/services/"><span class="wp-block-navigation-item__label">Services</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/pricing/"><span class="wp-block-navigation-item__label">Pricing</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/about/"><span class="wp-block-navigation-item__label">About</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/blog/"><span class="wp-block-navigation-item__label">Blog</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/contact/"><span class="wp-block-navigation-item__label">Contact</span></a></li></ul></nav></div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-container-core-column-is-layout-630d46d4 wp-block-column-is-layout-flow" style="flex-basis:18%">
+<h2 class="wp-block-heading has-sm-font-size">Topics</h2>
+
+
+<ul class="wp-block-categories-list wp-block-categories-taxonomy-category wp-block-categories">	<li class="cat-item cat-item-2"><a href="/demo/category/content/">Content</a>
+</li>
+	<li class="cat-item cat-item-10"><a href="/demo/category/design/">Design</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="/demo/category/maintenance/">Maintenance</a>
+</li>
+	<li class="cat-item cat-item-17"><a href="/demo/category/studio/">Studio</a>
+</li>
+</ul></div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-container-core-column-is-layout-630d46d4 wp-block-column-is-layout-flow" style="flex-basis:24%">
+<h2 class="wp-block-heading has-sm-font-size">Latest posts</h2>
+
+
+<ul class="wp-block-latest-posts__list wp-block-latest-posts is-layout-flow wp-block-latest-posts-is-layout-flow"><li><a class="wp-block-latest-posts__post-title" href="/demo/write-the-page-outline-first/">Write the page outline first</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="/demo/alt-text-that-helps/">Alt text that helps</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="/demo/what-a-care-plan-covers/">What a care plan covers</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="/demo/moving-a-site-without-breaking-links/">Moving a site without breaking links</a></li>
+</ul></div>
+</div>
+
+
+
+<div class="wp-block-group alignwide is-content-justification-space-between is-layout-flex wp-container-core-group-is-layout-8dab8e0d wp-block-group-is-layout-flex" style="border-top-color:var(--wp--preset--color--border);border-top-width:1px;padding-top:var(--wp--preset--spacing--40)">
+<p class="is-style-muted is-style-muted--8 wp-block-paragraph">
+Built with <a href="https://wordpress.org" rel="nofollow">WordPress</a></p>
+</div>
+</div>
+
+
+</footer>
+
+</div>
+<script data-wp-router-options="{&quot;loadOnClientNavigation&quot;:true}" fetchpriority="low" id="@wordpress/block-library/navigation/view-js-module" src="/demo/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7" type="module"></script>
+<script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="/demo/wp-includes/js/comment-reply.min.js?ver=7.2"></script>
+<script>addEventListener('submit',(event)=>{event.preventDefault();if(event.target.getAttribute('role')==='search')location.assign('/demo/search/')},true)</script></body>
+</html>
