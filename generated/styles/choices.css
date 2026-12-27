@@ -1,0 +1,473 @@
+/* Written from the theme. Do not edit. */
+:root[data-style="dark"], [data-swatch][data-swatch="dark"] {
+	--wp--custom--color-scheme: dark;
+}
+:root[data-style="sharp"], [data-swatch][data-swatch="sharp"] {
+	--wp--preset--border-radius--md: 0;
+	--wp--preset--border-radius--lg: 0;
+	--wp--preset--border-radius--xl: 0;
+	--wp--custom--badge-radius: 0;
+}
+:root[data-style="dark-sharp"], [data-swatch][data-swatch="dark-sharp"] {
+	--wp--preset--border-radius--md: 0;
+	--wp--preset--border-radius--lg: 0;
+	--wp--preset--border-radius--xl: 0;
+	--wp--custom--color-scheme: dark;
+	--wp--custom--badge-radius: 0;
+}
+:root[data-style="round"], [data-swatch][data-swatch="round"] {
+	--wp--preset--border-radius--md: 0.875rem;
+	--wp--preset--border-radius--lg: 1rem;
+	--wp--preset--border-radius--xl: 1.25rem;
+}
+:root[data-style="dark-round"], [data-swatch][data-swatch="dark-round"] {
+	--wp--preset--border-radius--md: 0.875rem;
+	--wp--preset--border-radius--lg: 1rem;
+	--wp--preset--border-radius--xl: 1.25rem;
+	--wp--custom--color-scheme: dark;
+}
+:root[data-palette="neutral-blue"], [data-swatch][data-palette="neutral-blue"] {
+	--wp--custom--color--focus-ring: light-dark(oklch(0.546 0.245 262.881), oklch(0.623 0.214 259.815));
+	--wp--custom--color--link: light-dark(oklch(0.488 0.243 264.376), oklch(0.809 0.105 251.813));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.488 0.243 264.376), oklch(0.546 0.245 262.881));
+	--wp--preset--color--primary-foreground: oklch(0.97 0.014 254.604);
+}
+:root[data-palette="neutral-violet"], [data-swatch][data-palette="neutral-violet"] {
+	--wp--custom--color--focus-ring: light-dark(oklch(0.541 0.281 293.009), oklch(0.606 0.25 292.717));
+	--wp--custom--color--link: light-dark(oklch(0.491 0.27 292.581), oklch(0.811 0.111 293.571));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.491 0.27 292.581), oklch(0.55 0.281 293.009));
+	--wp--preset--color--primary-foreground: oklch(0.969 0.016 293.756);
+}
+:root[data-palette="neutral-rose"], [data-swatch][data-palette="neutral-rose"] {
+	--wp--custom--color--focus-ring: light-dark(oklch(0.586 0.253 17.585), oklch(0.645 0.246 16.439));
+	--wp--custom--color--link: light-dark(oklch(0.514 0.222 16.935), oklch(0.81 0.117 11.638));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.514 0.222 16.935), oklch(0.53 0.222 16.935));
+	--wp--preset--color--primary-foreground: oklch(0.969 0.015 12.422);
+}
+:root[data-palette="neutral-orange"], [data-swatch][data-palette="neutral-orange"] {
+	--wp--custom--color--focus-ring: light-dark(oklch(0.646 0.222 41.116), oklch(0.705 0.213 47.604));
+	--wp--custom--color--link: light-dark(oklch(0.553 0.195 38.402), oklch(0.837 0.128 66.29));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: oklch(0.553 0.195 38.402);
+	--wp--preset--color--primary-foreground: oklch(0.98 0.016 73.684);
+}
+:root[data-palette="neutral-emerald"], [data-swatch][data-palette="neutral-emerald"] {
+	--wp--custom--color--focus-ring: light-dark(oklch(0.596 0.145 163.225), oklch(0.696 0.17 162.48));
+	--wp--custom--color--link: light-dark(oklch(0.508 0.118 165.612), oklch(0.845 0.143 164.978));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: oklch(0.508 0.118 165.612);
+	--wp--preset--color--primary-foreground: oklch(0.979 0.021 166.113);
+}
+:root[data-palette="zinc"], [data-swatch][data-palette="zinc"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.015 286.067), oklch(0.552 0.016 285.938));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.552 0.016 285.938), oklch(0.705 0.015 286.067));
+	--wp--preset--color--primary: light-dark(oklch(0.21 0.006 285.885), oklch(0.92 0.004 286.32));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.016 285.938), oklch(0.705 0.015 286.067));
+	--wp--preset--color--foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.141 0.005 285.823));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--primary-foreground: light-dark(oklch(0.985 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--secondary: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--muted: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--border: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 15%));
+}
+:root[data-palette="zinc-blue"], [data-swatch][data-palette="zinc-blue"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.015 286.067), oklch(0.552 0.016 285.938));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.546 0.245 262.881), oklch(0.623 0.214 259.815));
+	--wp--custom--color--link: light-dark(oklch(0.488 0.243 264.376), oklch(0.809 0.105 251.813));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.488 0.243 264.376), oklch(0.546 0.245 262.881));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.016 285.938), oklch(0.705 0.015 286.067));
+	--wp--preset--color--foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.141 0.005 285.823));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--primary-foreground: oklch(0.97 0.014 254.604);
+	--wp--preset--color--secondary: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--muted: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--border: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 15%));
+}
+:root[data-palette="zinc-violet"], [data-swatch][data-palette="zinc-violet"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.015 286.067), oklch(0.552 0.016 285.938));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.541 0.281 293.009), oklch(0.606 0.25 292.717));
+	--wp--custom--color--link: light-dark(oklch(0.491 0.27 292.581), oklch(0.811 0.111 293.571));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.491 0.27 292.581), oklch(0.55 0.281 293.009));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.016 285.938), oklch(0.705 0.015 286.067));
+	--wp--preset--color--foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.141 0.005 285.823));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--primary-foreground: oklch(0.969 0.016 293.756);
+	--wp--preset--color--secondary: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--muted: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--border: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 15%));
+}
+:root[data-palette="zinc-rose"], [data-swatch][data-palette="zinc-rose"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.015 286.067), oklch(0.552 0.016 285.938));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.586 0.253 17.585), oklch(0.645 0.246 16.439));
+	--wp--custom--color--link: light-dark(oklch(0.514 0.222 16.935), oklch(0.81 0.117 11.638));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.514 0.222 16.935), oklch(0.53 0.222 16.935));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.016 285.938), oklch(0.705 0.015 286.067));
+	--wp--preset--color--foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.141 0.005 285.823));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--primary-foreground: oklch(0.969 0.015 12.422);
+	--wp--preset--color--secondary: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--muted: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--border: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 15%));
+}
+:root[data-palette="zinc-orange"], [data-swatch][data-palette="zinc-orange"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.015 286.067), oklch(0.552 0.016 285.938));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.646 0.222 41.116), oklch(0.705 0.213 47.604));
+	--wp--custom--color--link: light-dark(oklch(0.553 0.195 38.402), oklch(0.837 0.128 66.29));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: oklch(0.553 0.195 38.402);
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.016 285.938), oklch(0.705 0.015 286.067));
+	--wp--preset--color--foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.141 0.005 285.823));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--primary-foreground: oklch(0.98 0.016 73.684);
+	--wp--preset--color--secondary: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--muted: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--border: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 15%));
+}
+:root[data-palette="zinc-emerald"], [data-swatch][data-palette="zinc-emerald"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.015 286.067), oklch(0.552 0.016 285.938));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.596 0.145 163.225), oklch(0.696 0.17 162.48));
+	--wp--custom--color--link: light-dark(oklch(0.508 0.118 165.612), oklch(0.845 0.143 164.978));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: oklch(0.508 0.118 165.612);
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.016 285.938), oklch(0.705 0.015 286.067));
+	--wp--preset--color--foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.141 0.005 285.823));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.21 0.006 285.885));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.141 0.005 285.823), oklch(0.985 0 0));
+	--wp--preset--color--primary-foreground: oklch(0.979 0.021 166.113);
+	--wp--preset--color--secondary: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--muted: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent: light-dark(oklch(0.967 0.001 286.375), oklch(0.274 0.006 286.033));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.21 0.006 285.885), oklch(0.985 0 0));
+	--wp--preset--color--border: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.92 0.004 286.32), oklch(1 0 0 / 15%));
+}
+:root[data-palette="stone"], [data-swatch][data-palette="stone"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.01 56.259), oklch(0.553 0.013 58.071));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.553 0.013 58.071), oklch(0.709 0.01 56.259));
+	--wp--preset--color--primary: light-dark(oklch(0.216 0.006 56.043), oklch(0.923 0.003 48.717));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.013 58.071), oklch(0.709 0.01 56.259));
+	--wp--preset--color--foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.147 0.004 49.25));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--primary-foreground: light-dark(oklch(0.985 0.001 106.423), oklch(0.216 0.006 56.043));
+	--wp--preset--color--secondary: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--muted: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--border: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 15%));
+}
+:root[data-palette="stone-blue"], [data-swatch][data-palette="stone-blue"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.01 56.259), oklch(0.553 0.013 58.071));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.546 0.245 262.881), oklch(0.623 0.214 259.815));
+	--wp--custom--color--link: light-dark(oklch(0.488 0.243 264.376), oklch(0.809 0.105 251.813));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.488 0.243 264.376), oklch(0.546 0.245 262.881));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.013 58.071), oklch(0.709 0.01 56.259));
+	--wp--preset--color--foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.147 0.004 49.25));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--primary-foreground: oklch(0.97 0.014 254.604);
+	--wp--preset--color--secondary: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--muted: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--border: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 15%));
+}
+:root[data-palette="stone-violet"], [data-swatch][data-palette="stone-violet"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.01 56.259), oklch(0.553 0.013 58.071));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.541 0.281 293.009), oklch(0.606 0.25 292.717));
+	--wp--custom--color--link: light-dark(oklch(0.491 0.27 292.581), oklch(0.811 0.111 293.571));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.491 0.27 292.581), oklch(0.55 0.281 293.009));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.013 58.071), oklch(0.709 0.01 56.259));
+	--wp--preset--color--foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.147 0.004 49.25));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--primary-foreground: oklch(0.969 0.016 293.756);
+	--wp--preset--color--secondary: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--muted: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--border: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 15%));
+}
+:root[data-palette="stone-rose"], [data-swatch][data-palette="stone-rose"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.01 56.259), oklch(0.553 0.013 58.071));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.586 0.253 17.585), oklch(0.645 0.246 16.439));
+	--wp--custom--color--link: light-dark(oklch(0.514 0.222 16.935), oklch(0.81 0.117 11.638));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.514 0.222 16.935), oklch(0.53 0.222 16.935));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.013 58.071), oklch(0.709 0.01 56.259));
+	--wp--preset--color--foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.147 0.004 49.25));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--primary-foreground: oklch(0.969 0.015 12.422);
+	--wp--preset--color--secondary: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--muted: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--border: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 15%));
+}
+:root[data-palette="stone-orange"], [data-swatch][data-palette="stone-orange"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.01 56.259), oklch(0.553 0.013 58.071));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.646 0.222 41.116), oklch(0.705 0.213 47.604));
+	--wp--custom--color--link: light-dark(oklch(0.553 0.195 38.402), oklch(0.837 0.128 66.29));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: oklch(0.553 0.195 38.402);
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.013 58.071), oklch(0.709 0.01 56.259));
+	--wp--preset--color--foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.147 0.004 49.25));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--primary-foreground: oklch(0.98 0.016 73.684);
+	--wp--preset--color--secondary: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--muted: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--border: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 15%));
+}
+:root[data-palette="stone-emerald"], [data-swatch][data-palette="stone-emerald"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.01 56.259), oklch(0.553 0.013 58.071));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.596 0.145 163.225), oklch(0.696 0.17 162.48));
+	--wp--custom--color--link: light-dark(oklch(0.508 0.118 165.612), oklch(0.845 0.143 164.978));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: oklch(0.508 0.118 165.612);
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.013 58.071), oklch(0.709 0.01 56.259));
+	--wp--preset--color--foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.147 0.004 49.25));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.216 0.006 56.043));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.147 0.004 49.25), oklch(0.985 0.001 106.423));
+	--wp--preset--color--primary-foreground: oklch(0.979 0.021 166.113);
+	--wp--preset--color--secondary: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--muted: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent: light-dark(oklch(0.97 0.001 106.424), oklch(0.268 0.007 34.298));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.216 0.006 56.043), oklch(0.985 0.001 106.423));
+	--wp--preset--color--border: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.923 0.003 48.717), oklch(1 0 0 / 15%));
+}
+:root[data-palette="slate"], [data-swatch][data-palette="slate"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.04 256.788), oklch(0.554 0.046 257.417));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.554 0.046 257.417), oklch(0.704 0.04 256.788));
+	--wp--preset--color--primary: light-dark(oklch(0.208 0.042 265.755), oklch(0.929 0.013 255.508));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.046 257.417), oklch(0.704 0.04 256.788));
+	--wp--preset--color--foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.129 0.042 264.695));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--primary-foreground: light-dark(oklch(0.984 0.003 247.858), oklch(0.208 0.042 265.755));
+	--wp--preset--color--secondary: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--muted: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--border: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 15%));
+}
+:root[data-palette="slate-blue"], [data-swatch][data-palette="slate-blue"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.04 256.788), oklch(0.554 0.046 257.417));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.546 0.245 262.881), oklch(0.623 0.214 259.815));
+	--wp--custom--color--link: light-dark(oklch(0.488 0.243 264.376), oklch(0.809 0.105 251.813));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.488 0.243 264.376), oklch(0.546 0.245 262.881));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.046 257.417), oklch(0.704 0.04 256.788));
+	--wp--preset--color--foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.129 0.042 264.695));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--primary-foreground: oklch(0.97 0.014 254.604);
+	--wp--preset--color--secondary: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--muted: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--border: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 15%));
+}
+:root[data-palette="slate-violet"], [data-swatch][data-palette="slate-violet"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.04 256.788), oklch(0.554 0.046 257.417));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.541 0.281 293.009), oklch(0.606 0.25 292.717));
+	--wp--custom--color--link: light-dark(oklch(0.491 0.27 292.581), oklch(0.811 0.111 293.571));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.491 0.27 292.581), oklch(0.55 0.281 293.009));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.046 257.417), oklch(0.704 0.04 256.788));
+	--wp--preset--color--foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.129 0.042 264.695));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--primary-foreground: oklch(0.969 0.016 293.756);
+	--wp--preset--color--secondary: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--muted: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--border: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 15%));
+}
+:root[data-palette="slate-rose"], [data-swatch][data-palette="slate-rose"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.04 256.788), oklch(0.554 0.046 257.417));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.586 0.253 17.585), oklch(0.645 0.246 16.439));
+	--wp--custom--color--link: light-dark(oklch(0.514 0.222 16.935), oklch(0.81 0.117 11.638));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: light-dark(oklch(0.514 0.222 16.935), oklch(0.53 0.222 16.935));
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.046 257.417), oklch(0.704 0.04 256.788));
+	--wp--preset--color--foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.129 0.042 264.695));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--primary-foreground: oklch(0.969 0.015 12.422);
+	--wp--preset--color--secondary: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--muted: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--border: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 15%));
+}
+:root[data-palette="slate-orange"], [data-swatch][data-palette="slate-orange"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.04 256.788), oklch(0.554 0.046 257.417));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.646 0.222 41.116), oklch(0.705 0.213 47.604));
+	--wp--custom--color--link: light-dark(oklch(0.553 0.195 38.402), oklch(0.837 0.128 66.29));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: oklch(0.553 0.195 38.402);
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.046 257.417), oklch(0.704 0.04 256.788));
+	--wp--preset--color--foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.129 0.042 264.695));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--primary-foreground: oklch(0.98 0.016 73.684);
+	--wp--preset--color--secondary: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--muted: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--border: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 15%));
+}
+:root[data-palette="slate-emerald"], [data-swatch][data-palette="slate-emerald"] {
+	--wp--custom--color--input-border: light-dark(oklch(0.62 0.04 256.788), oklch(0.554 0.046 257.417));
+	--wp--custom--color--focus-ring: light-dark(oklch(0.596 0.145 163.225), oklch(0.696 0.17 162.48));
+	--wp--custom--color--link: light-dark(oklch(0.508 0.118 165.612), oklch(0.845 0.143 164.978));
+	--wp--custom--color--primary-hover: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 90%, black), color-mix(in oklab, var(--wp--preset--color--primary) 90%, transparent));
+	--wp--custom--color--primary-active: light-dark(color-mix(in oklab, var(--wp--preset--color--primary) 80%, black), color-mix(in oklab, var(--wp--preset--color--primary) 80%, transparent));
+	--wp--preset--color--primary: oklch(0.508 0.118 165.612);
+	--wp--preset--color--muted-foreground: light-dark(oklch(0.54 0.046 257.417), oklch(0.704 0.04 256.788));
+	--wp--preset--color--foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--background: light-dark(oklch(1 0 0), oklch(0.129 0.042 264.695));
+	--wp--preset--color--card: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--card-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--popover: light-dark(oklch(1 0 0), oklch(0.208 0.042 265.755));
+	--wp--preset--color--popover-foreground: light-dark(oklch(0.129 0.042 264.695), oklch(0.984 0.003 247.858));
+	--wp--preset--color--primary-foreground: oklch(0.979 0.021 166.113);
+	--wp--preset--color--secondary: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--secondary-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--muted: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent: light-dark(oklch(0.968 0.007 247.896), oklch(0.279 0.041 260.031));
+	--wp--preset--color--accent-foreground: light-dark(oklch(0.208 0.042 265.755), oklch(0.984 0.003 247.858));
+	--wp--preset--color--border: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 10%));
+	--wp--preset--color--input: light-dark(oklch(0.929 0.013 255.508), oklch(1 0 0 / 15%));
+}

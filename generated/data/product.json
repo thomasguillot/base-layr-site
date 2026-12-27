@@ -1,0 +1,403 @@
+{
+	"name": "Base Layr",
+	"version": "1.0.2",
+	"requires": "7.2",
+	"tested": "7.2",
+	"php": "8.3",
+	"patterns": [
+		{
+			"slug": "bento",
+			"title": "Bento Grid",
+			"description": "Four feature cards of different widths, each with a small example of the feature above its title.",
+			"categories": [
+				"base-layr",
+				"featured",
+				"services"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "changelog",
+			"title": "Changelog",
+			"description": "Dated entries down a rail, newest first, each with a version badge, a title and what changed.",
+			"categories": [
+				"base-layr",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "comparison",
+			"title": "Comparison Table",
+			"description": "A table that compares three plans feature by feature, with the middle one highlighted.",
+			"categories": [
+				"base-layr",
+				"services"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "components",
+			"title": "Component Showcase",
+			"description": "The theme's block styles, side by side: buttons, badges, cards, alerts, frames, icons, text styles, lists, quotes, separators, tables, search and details.",
+			"categories": [
+				"base-layr"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "contact",
+			"title": "Contact",
+			"description": "Contact details beside a card that sends people to the right place by topic. The card has room for a form block if you use one.",
+			"categories": [
+				"base-layr",
+				"contact"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "cta",
+			"title": "Call to Action",
+			"description": "A large closing line and two buttons on an inverted section.",
+			"categories": [
+				"base-layr",
+				"call-to-action",
+				"banner"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "faq",
+			"title": "Questions and Answers",
+			"description": "A heading and a contact button beside a list of questions that open to show their answers.",
+			"categories": [
+				"base-layr",
+				"text",
+				"about"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "feature-cards",
+			"title": "Feature Grid",
+			"description": "Six short features in a grid of hairlines, each with an icon, a title and a sentence.",
+			"categories": [
+				"base-layr",
+				"featured",
+				"services"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "footer-simple",
+			"title": "Footer, Single Row",
+			"description": "A single quiet row with the site title and a credit line.",
+			"categories": [
+				"footer"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "footer",
+			"title": "Footer, Columns",
+			"description": "The site title and tagline beside three columns: the menu, the categories and the latest posts. A credit line sits below.",
+			"categories": [
+				"footer"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "header-action",
+			"title": "Header with a Button",
+			"description": "A line of news above the site logo and title, the menu next to it and a button at the far end.",
+			"categories": [
+				"header"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "header",
+			"title": "Header",
+			"description": "Site logo and title on the left, navigation and a compact search field on the right.",
+			"categories": [
+				"header"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "hero-split",
+			"title": "Hero, Split",
+			"description": "Text and buttons on one side, a framed product shot on the other. Swap the cards in the frame for an image of your own. Its heading is the title of the page.",
+			"categories": [
+				"base-layr",
+				"banner",
+				"featured"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "hero",
+			"title": "Hero, Centered",
+			"description": "A centered introduction with a badge, a large heading, a lead paragraph and two buttons, above a wide frame of example cards. Its heading is the title of the page.",
+			"categories": [
+				"base-layr",
+				"banner",
+				"featured"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "logo-cloud",
+			"title": "Logo Cloud",
+			"description": "A line of text over a row of customer names with small marks. Replace them with your customers' logos.",
+			"categories": [
+				"base-layr",
+				"featured"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "navigation-overlay",
+			"title": "Navigation Overlay",
+			"description": "The small-screen menu as a sheet: the site title and a close button, the menu as a column of ghost items, and a search field.",
+			"categories": [
+				"navigation"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "newsletter",
+			"title": "Newsletter Band",
+			"description": "An inset section that invites people to subscribe, beside the titles of recent issues. Swap the button for a form block if you use one.",
+			"categories": [
+				"base-layr",
+				"call-to-action",
+				"contact"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "pricing",
+			"title": "Pricing Cards",
+			"description": "Three plans as cards with a price, a button and what is included. The middle plan is highlighted.",
+			"categories": [
+				"base-layr",
+				"call-to-action",
+				"services"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-best-sellers",
+			"title": "Best Sellers",
+			"description": "The four products that sell most, in one row on a muted section. Shows once something is sold.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-categories",
+			"title": "Category Grid",
+			"description": "Your largest product categories as pictures with their names, two or four in a row.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-category-band",
+			"title": "Shop by Category",
+			"description": "A band of product categories with their descriptions and the number of products in each, divided by hairlines.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-featured",
+			"title": "Featured Products",
+			"description": "Four products you marked as featured, under a heading and a line of text. Shows once a product is featured.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-help",
+			"title": "Shipping and Returns",
+			"description": "Three promises about shipping and returns above a list of questions that open to show their answers. The text in brackets is a placeholder: put your own terms there before you publish.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-home",
+			"title": "Shop Home Page",
+			"description": "A front page for a store: one product at full size, the categories and the newest products. Add the other shop patterns when you need them.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-new-arrivals",
+			"title": "New Arrivals",
+			"description": "The six newest products in three columns, with a link to the whole shop.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-product-hero",
+			"title": "Product Hero",
+			"description": "One product at full size: a large picture beside its name, price, summary and add to cart. Starts with your newest featured product; to pick another, edit the pattern and choose Edit selected product on its Product block. Its name is the title of the page.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-reviews",
+			"title": "Customer Reviews",
+			"description": "The three latest product reviews as cards, with the product each one is about. Shows once there is a review.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-sale-banner",
+			"title": "Sale Banner",
+			"description": "An inverted section for the products on sale, beside two of them. Shows only while something is on sale.",
+			"categories": [
+				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "stats",
+			"title": "Stats Row",
+			"description": "Four large numbers in a row, each with a label and a line of context, on a muted band.",
+			"categories": [
+				"base-layr",
+				"about",
+				"featured"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "team",
+			"title": "Team Grid",
+			"description": "Four people in a grid, each with initials or a photo, a name, a role and a line about them.",
+			"categories": [
+				"base-layr",
+				"team",
+				"about"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "testimonial-large",
+			"title": "Testimonial, Large",
+			"description": "One quote set large on an inverted section, with the person who said it.",
+			"categories": [
+				"base-layr",
+				"testimonials"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "testimonial-wall",
+			"title": "Testimonial Wall",
+			"description": "Six short quotes of different lengths in three columns, each with a name and a role.",
+			"categories": [
+				"base-layr",
+				"testimonials"
+			],
+			"inserter": true
+		}
+	],
+	"templates": [
+		"404",
+		"archive-product",
+		"archive",
+		"coming-soon",
+		"front-page",
+		"index",
+		"order-confirmation",
+		"page-cart",
+		"page-checkout",
+		"page-my-account",
+		"page-no-title",
+		"page",
+		"product-search-results",
+		"search",
+		"single-product",
+		"single",
+		"taxonomy-product_attribute",
+		"taxonomy-product_brand",
+		"taxonomy-product_cat",
+		"taxonomy-product_tag"
+	],
+	"changelog": [
+		{
+			"version": "1.0.2",
+			"changes": [
+				"Product Hero and Shop Home Page no longer pick a product that is hidden from the shop or protected by a password.",
+				"Best Sellers shows only when a product it can list is sold. Sales of hidden or out of stock products no longer put it over products nobody has bought.",
+				"An empty blog, archive or category says that there is nothing yet. Another word or fewer filters are only suggested after a search or a filter.",
+				"On phones, table cells with sentences wrap instead of running off to the side.",
+				"Category Grid added before your first category fills up once you have categories.",
+				"Shipping and Returns holds placeholders in brackets instead of made-up terms, so that no shop publishes terms it did not write.",
+				"The default product category counts as a category once you rename it. The Shop by Category section leaves it out while it is still \"Uncategorized\".",
+				"The description of Product Hero says where to pick another product.",
+				"The screenshot shows the name of the theme.",
+				"accessibility.txt sends problem reports to the support forum only."
+			]
+		},
+		{
+			"version": "1.0.1",
+			"changes": [
+				"The headers and the checkout header show your logo, once you set one.",
+				"Shop Home Page now holds one product, your categories and your newest products. It no longer announces a sale, reviews or shipping terms. Those sections are still there as patterns of their own.",
+				"Shop sections about a sale, featured products, best sellers, categories or reviews show only when your shop has them. An empty shop says that there are no products yet.",
+				"Product Hero shows your newest product if you add the pattern before your first product.",
+				"The two heroes, Product Hero and Shop Home Page start with the main heading of the page.",
+				"Clearer messages when a search or a filter finds nothing.",
+				"Block styles are listed with the basic one first, then its variants. The Muted style of the Group block is now called Panel, Muted.",
+				"The gray called Accent in the list of colors is now called Hover.",
+				"A new screenshot, which shows a pattern of the theme, and a new description."
+			]
+		},
+		{
+			"version": "1.0.0",
+			"changes": [
+				"First version.",
+				"Styles: Light and Dark, each with default, sharp or round corners.",
+				"Palettes: four base colors, each alone or with one of five accents, working in Light and Dark.",
+				"Section styles for the Group block: Inverted, Muted and Inset.",
+				"Sixteen section patterns, a component showcase, two headers and two footers.",
+				"Block styles for buttons, cards, badges, alerts, frames, grids, icons, lists, quotes, tables and search.",
+				"Templates for posts, pages, archives, search and the not-found page, and Page, No Title for pages that bring their own heading.",
+				"Right-to-left support through logical CSS properties.",
+				"A themed small-screen menu: the Navigation Overlay template part, a sheet with the menu and the search field.",
+				"WooCommerce: templates for the whole shop, a mini cart, styles for its blocks and account pages, and ten shop patterns. Nothing of it loads while WooCommerce is not active.",
+				"Interaction states (hover, focus, active, placeholder) are set in theme.json, where the Styles panel can edit them.",
+				"Accessibility pass: see accessibility.txt for what was tested and what was not."
+			]
+		}
+	]
+}

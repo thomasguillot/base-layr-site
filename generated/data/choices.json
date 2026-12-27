@@ -1,0 +1,126 @@
+{
+	"styles": [
+		{
+			"slug": "light",
+			"title": "Light"
+		},
+		{
+			"slug": "dark",
+			"title": "Dark"
+		},
+		{
+			"slug": "sharp",
+			"title": "Sharp"
+		},
+		{
+			"slug": "dark-sharp",
+			"title": "Dark, Sharp"
+		},
+		{
+			"slug": "round",
+			"title": "Round"
+		},
+		{
+			"slug": "dark-round",
+			"title": "Dark, Round"
+		}
+	],
+	"palettes": [
+		{
+			"slug": "neutral",
+			"title": "Neutral"
+		},
+		{
+			"slug": "neutral-blue",
+			"title": "Neutral Blue"
+		},
+		{
+			"slug": "neutral-violet",
+			"title": "Neutral Violet"
+		},
+		{
+			"slug": "neutral-rose",
+			"title": "Neutral Rose"
+		},
+		{
+			"slug": "neutral-orange",
+			"title": "Neutral Orange"
+		},
+		{
+			"slug": "neutral-emerald",
+			"title": "Neutral Emerald"
+		},
+		{
+			"slug": "zinc",
+			"title": "Zinc"
+		},
+		{
+			"slug": "zinc-blue",
+			"title": "Zinc Blue"
+		},
+		{
+			"slug": "zinc-violet",
+			"title": "Zinc Violet"
+		},
+		{
+			"slug": "zinc-rose",
+			"title": "Zinc Rose"
+		},
+		{
+			"slug": "zinc-orange",
+			"title": "Zinc Orange"
+		},
+		{
+			"slug": "zinc-emerald",
+			"title": "Zinc Emerald"
+		},
+		{
+			"slug": "stone",
+			"title": "Stone"
+		},
+		{
+			"slug": "stone-blue",
+			"title": "Stone Blue"
+		},
+		{
+			"slug": "stone-violet",
+			"title": "Stone Violet"
+		},
+		{
+			"slug": "stone-rose",
+			"title": "Stone Rose"
+		},
+		{
+			"slug": "stone-orange",
+			"title": "Stone Orange"
+		},
+		{
+			"slug": "stone-emerald",
+			"title": "Stone Emerald"
+		},
+		{
+			"slug": "slate",
+			"title": "Slate"
+		},
+		{
+			"slug": "slate-blue",
+			"title": "Slate Blue"
+		},
+		{
+			"slug": "slate-violet",
+			"title": "Slate Violet"
+		},
+		{
+			"slug": "slate-rose",
+			"title": "Slate Rose"
+		},
+		{
+			"slug": "slate-orange",
+			"title": "Slate Orange"
+		},
+		{
+			"slug": "slate-emerald",
+			"title": "Slate Emerald"
+		}
+	]
+}
