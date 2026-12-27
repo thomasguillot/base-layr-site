@@ -1,6 +1,6 @@
 # Base Layr website
 
-The website of [Base Layr](https://github.com/thomasguillot/base-layr): https://base-layr.space.fast
+The website of [Base Layr](https://github.com/thomasguillot/base-layr): https://base-layr-wp.space.fast
 
 Base Layr is a neutral WordPress theme for small software products and small shops. This site has a home page about it and its documentation, as static pages.
 

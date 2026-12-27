@@ -71,7 +71,7 @@ Spacefast is the host. `sf` is its command line tool: `npx spacefast`, signed in
 
    ```sh
    cd dist
-   sf publish . --prebuilt --team thomasguillot --slug base-layr --name "Base Layr" --access private --spa false --message "Base Layr 1.0.0" --no-open --wait --yes
+   sf publish . --prebuilt --team thomasguillot --slug base-layr-wp --name "Base Layr" --access private --spa false --message "Base Layr 1.0.2" --no-open --wait --yes
    ```
 
 3. The first time, before the Space is public, turn off everything that Spacefast adds to the pages. The footer says that the site does not track, and Stats sets cookies. Call `updateSpace` of the Spacefast API, or the tool of that name in its MCP server, with the id of the Space:
@@ -84,13 +84,13 @@ Spacefast is the host. `sf` is its command line tool: `npx spacefast`, signed in
 4. The first time, make the Space public and let search engines in:
 
    ```sh
-   sf access set --space base-layr --level public --role viewer --indexing
+   sf access set --space base-layr-wp --level public --role viewer --indexing
    ```
 
 5. Run `npm run live`. It fails on a cookie, a request to another server, a script of the host, missing security headers, a page that does not open, or a site that search engines are told to skip.
 6. Signed out and on a phone, open the home page and a search, try a style, and open every demo with its menu. Press the download button.
 
-For an update, name the Space in place of the team, slug, name and access: `sf publish . --prebuilt --space base-layr --spa false --message "What changed" --no-open --wait --yes`. Steps 3 and 4 are done then.
+For an update, name the Space in place of the team, slug, name and access: `sf publish . --prebuilt --space base-layr-wp --spa false --message "What changed" --no-open --wait --yes`. Steps 3 and 4 are done then.
 
 When a page of the published site gets another address, add the old one to `moved` in `site.config.mjs`, which redirects it.
 

@@ -9,12 +9,20 @@
 					"content": "Keywords: download upload activate requirements demo"
 				},
 				{
-					"heading": "before-you-start",
-					"content": "WordPress 7.2 or later, and PHP 8.3 or later. In WordPress the PHP version is under **Tools**, **Site Health**, **Info**, **Server**."
+					"heading": "try-it-first",
+					"content": "Both links open a made-up web studio in your browser, without installing anything. Nothing you do there is kept."
+				},
+				{
+					"heading": "try-it-first",
+					"content": "Base Layr"
+				},
+				{
+					"heading": "try-it-first",
+					"content": "Base Layr with a shop, with WooCommerce and twelve products. It takes longer to start."
 				},
 				{
 					"heading": "before-you-start",
-					"content": "The theme as a zip file, `base-layr.zip`. Base Layr is not in the WordPress.org theme directory yet. A developer can make the zip from the source code."
+					"content": "WordPress 7.2 or later, and PHP 8.3 or later. In WordPress the PHP version is under **Tools**, **Site Health**, **Info**, **Server**."
 				},
 				{
 					"heading": "before-you-start",
@@ -22,7 +30,11 @@
 				},
 				{
 					"heading": "steps",
-					"content": "Go to **Appearance**, **Themes** and choose **Add Theme**. The **Add Themes** screen opens."
+					"content": "Download `base-layr.zip` from the releases page."
+				},
+				{
+					"heading": "steps",
+					"content": "In WordPress, go to **Appearance**, **Themes** and choose **Add Theme**. The **Add Themes** screen opens."
 				},
 				{
 					"heading": "steps",
@@ -46,6 +58,10 @@
 				}
 			],
 			"headings": [
+				{
+					"id": "try-it-first",
+					"content": "Try it first"
+				},
 				{
 					"id": "before-you-start",
 					"content": "Before you start"
@@ -671,7 +687,7 @@
 				},
 				{
 					"heading": "steps",
-					"content": "Get the new `base-layr.zip`."
+					"content": "Download the new `base-layr.zip` from the releases page."
 				},
 				{
 					"heading": "steps",
