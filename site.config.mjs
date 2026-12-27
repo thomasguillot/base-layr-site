@@ -60,7 +60,7 @@ export default defineSite( {
 			title: 'Styles',
 			pages: [
 				{ text: 'Light or dark, and corners', href: '/styles/light-and-dark/', doc: 'styles/light-and-dark.md', keywords: 'mode sharp round dark' },
-				{ text: 'Pick a palette', href: '/styles/palettes/', doc: 'styles/palettes.md', keywords: 'colors gray accent blue violet rose orange emerald' },
+				{ text: 'Pick a palette', href: '/styles/palettes/', doc: 'styles/palettes.md', keywords: 'colors gray accent blue violet rose red orange emerald' },
 				{ text: 'Use your own color', href: '/styles/your-own-color/', doc: 'styles/your-own-color.md', keywords: 'brand primary button' },
 				{ text: 'Color one section', href: '/styles/sections/', doc: 'styles/sections.md', keywords: 'inverted muted inset background' },
 				{ text: 'Style one block', href: '/styles/block-styles/', doc: 'styles/block-styles.md', keywords: 'card badge button table alert' },

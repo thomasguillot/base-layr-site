@@ -27,6 +27,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='wp-block-navigation-css' href='/demo/wp-includes/blocks/navigation/style.min.css?ver=7.2' media='all' />
 <link rel="stylesheet" id="wp-block-search-inline-css" href="/demo/wp-content/styles/22012db28d865cd6.css">
+<link rel="stylesheet" id="base-layr-search-inline-css" href="/demo/wp-content/styles/b413ff80d0bb6564.css">
 <style id="wp-block-post-terms-inline-css">
 .wp-block-post-terms{box-sizing:border-box}.wp-block-post-terms .wp-block-post-terms__separator{white-space:pre-wrap}
 /*# sourceURL=/demo/wp-includes/blocks/post-terms/style.min.css */
@@ -108,19 +109,20 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 <link rel="stylesheet" id="wp-block-latest-posts-inline-css" href="/demo/wp-content/styles/b5559f098deadb3e.css">
 <link rel="stylesheet" id="wp-block-columns-inline-css" href="/demo/wp-content/styles/73ba7c743c74327c.css">
 <link rel="stylesheet" id="wp-block-library-inline-css" href="/demo/wp-content/styles/0fb7e453783ae7ba.css">
-<link rel="stylesheet" id="global-styles-inline-css" href="/demo/wp-content/styles/fb0127c806043829.css">
-<link rel="stylesheet" id="block-style-variation-styles-inline-css" href="/demo/wp-content/styles/4d02676befe8319e.css">
-<link rel="stylesheet" id="core-block-supports-inline-css" href="/demo/wp-content/styles/0797142578cc938f.css">
+<link rel="stylesheet" id="global-styles-inline-css" href="/demo/wp-content/styles/5281c80298580feb.css">
+<link rel="stylesheet" id="block-style-variation-styles-inline-css" href="/demo/wp-content/styles/32262152bd019563.css">
+<link rel="stylesheet" id="core-block-supports-inline-css" href="/demo/wp-content/styles/da8538d637c28d61.css">
 <style id="wp-block-template-skip-link-inline-css">
 /*! This file is auto-generated */
 .skip-link.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important;word-break:normal!important}.skip-link.screen-reader-text:focus{background-color:#eee;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}
 /*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
 </style>
-<link rel='stylesheet' id='base-layr-style-css' href='/demo/wp-content/themes/base-layr/style.css?ver=1.0.2-1798397410' media='all' />
+<link rel='stylesheet' id='base-layr-style-css' href='/demo/wp-content/themes/base-layr/style.css?ver=1.0.2-1798410095' media='all' />
 <link rel="canonical" href="/demo/write-the-page-outline-first/" />
 <script id="wp-importmap" type="importmap">
 {"imports":{"@wordpress/interactivity":"/demo/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=0c838873c424e941c437"}}
 </script>
+<script id="base-layr-back-to-top-js-module" src="/demo/wp-content/themes/base-layr/assets/js/back-to-top.js?ver=1.0.2-1798410095" type="module"></script>
 <link rel="modulepreload" href="/demo/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=0c838873c424e941c437" id="@wordpress/interactivity-js-modulepreload" fetchpriority="low">
 <link rel="stylesheet" class="wp-fonts-local" href="/demo/wp-content/styles/870c141f6506e2f8.css">
 </head>
@@ -169,7 +171,7 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 
 <nav class="is-vertical wp-block-navigation is-layout-flex wp-container-core-navigation-is-layout-ca5436d6 wp-block-navigation-is-layout-flex" aria-label="Menu"><ul class="wp-block-navigation__container is-vertical wp-block-navigation" aria-label="Menu"><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/work/"><span class="wp-block-navigation-item__label">Work</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/services/"><span class="wp-block-navigation-item__label">Services</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/pricing/"><span class="wp-block-navigation-item__label">Pricing</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/about/"><span class="wp-block-navigation-item__label">About</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/blog/"><span class="wp-block-navigation-item__label">Blog</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content"  href="/demo/contact/"><span class="wp-block-navigation-item__label">Contact</span></a></li></ul></nav>
 
-<form aria-label="Site search" role="search" method="get" class="wp-block-search__no-button wp-block-search" title="Static demo: search shows one sample results page"><label class="wp-block-search__label screen-reader-text" for="wp-block-search__input-2" >Site search</label><div class="wp-block-search__inside-wrapper" ><input class="wp-block-search__input" id="wp-block-search__input-2" placeholder="Search…" value="" type="search" name="s" required /></div></form></div>
+<form aria-label="Site search" role="search" method="get" class="wp-block-search__no-button base-layr-sheet-search wp-block-search" title="Static demo: search shows one sample results page"><label class="wp-block-search__label screen-reader-text" for="wp-block-search__input-2" >Site search</label><div class="wp-block-search__inside-wrapper" ><input class="wp-block-search__input" id="wp-block-search__input-2" placeholder="Search…" value="" type="search" name="s" required /></div></form></div>
 
 </div>
 							</div>
@@ -177,8 +179,11 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 					</div>
 				</div></nav>
 
-<form aria-label="Site search" role="search" method="get" class="wp-block-search__no-button base-layr-header-search wp-block-search" title="Static demo: search shows one sample results page"><label class="wp-block-search__label screen-reader-text" for="wp-block-search__input-3" >Site search</label><div class="wp-block-search__inside-wrapper"  style="width: 220px"><input class="wp-block-search__input" id="wp-block-search__input-3" placeholder="Search…" value="" type="search" name="s" required /></div></form>
 
+<div class="wp-block-group base-layr-header-icons is-nowrap is-layout-flex wp-container-core-group-is-layout-f342b871 wp-block-group-is-layout-flex">
+<form aria-label="Site search" role="search" method="get" class="wp-block-search__button-outside wp-block-search__icon-button is-style-icon is-style-icon--3 wp-block-search" title="Static demo: search shows one sample results page"><div class="wp-block-search__inside-wrapper" ><input    value="" type="hidden" name="s"  /><button aria-label="Search" class="wp-block-search__button has-icon wp-element-button" type="submit" ><svg class="search-icon" viewBox="0 0 24 24" width="24" height="24">
+					<path d="M13 5c-3.3 0-6 2.7-6 6 0 1.4.5 2.7 1.3 3.7l-3.8 3.8 1.1 1.1 3.8-3.8c1 .8 2.3 1.3 3.7 1.3 3.3 0 6-2.7 6-6S16.3 5 13 5zm0 10.5c-2.5 0-4.5-2-4.5-4.5s2-4.5 4.5-4.5 4.5 2 4.5 4.5-2 4.5-4.5 4.5z"></path>
+				</svg></button></div></form></div>
 </div>
 </div>
 </div>
@@ -197,7 +202,7 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 <div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-52cfe6c8 wp-block-group-is-layout-flex"><div class="wp-block-post-date"><time datetime="2026-12-08T09:00:00-05:00">December 8, 2026</time></div>
 
 
-<p class="is-style-muted is-style-muted--4 wp-block-paragraph"><span aria-hidden="true">·</span></p>
+<p class="is-style-muted is-style-muted--5 wp-block-paragraph"><span aria-hidden="true">·</span></p>
 
 
 <div class="wp-block-post-author-name">Lena Ortiz</div></div>
@@ -267,7 +272,7 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 
 <ol class="wp-block-comment-template"><li id="comment-2" class="comment even thread-even depth-1">
 
-<div class="wp-block-group is-style-card is-layout-flow wp-block-group-is-layout-flow is-style-card--5">
+<div class="wp-block-group is-style-card is-layout-flow wp-block-group-is-layout-flow is-style-card--6">
 <div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-52cfe6c8 wp-block-group-is-layout-flex"><div class="wp-block-avatar"><img alt='Sam Keller Avatar' src='/demo/wp-content/uploads/avatars/avatar-1-32.avif' srcset='/demo/wp-content/uploads/avatars/avatar-2-64.avif 2x' class='avatar avatar-32 photo wp-block-avatar__image' height='32' width='32' decoding='async'/></div>
 
 <div class="wp-block-comment-author-name">Sam Keller</div>
@@ -286,7 +291,7 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 
 <ol><li id="comment-3" class="comment byuser comment-author-lena bypostauthor odd alt depth-2">
 
-<div class="wp-block-group is-style-card is-layout-flow wp-block-group-is-layout-flow is-style-card--6">
+<div class="wp-block-group is-style-card is-layout-flow wp-block-group-is-layout-flow is-style-card--7">
 <div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-52cfe6c8 wp-block-group-is-layout-flex"><div class="wp-block-avatar"><img alt='Lena Ortiz Avatar' src='/demo/wp-content/uploads/2026/12/base-layr-lena-ortiz-32x32.avif' srcset='/demo/wp-content/uploads/2026/12/base-layr-lena-ortiz-64x64.avif 2x' class='avatar avatar-32 photo wp-block-avatar__image' height='32' width='32' decoding='async'/></div>
 
 <div class="wp-block-comment-author-name">Lena Ortiz</div>
@@ -305,7 +310,7 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 
 </li></ol></li><li id="comment-4" class="comment even thread-odd thread-alt depth-1">
 
-<div class="wp-block-group is-style-card is-layout-flow wp-block-group-is-layout-flow is-style-card--7">
+<div class="wp-block-group is-style-card is-layout-flow wp-block-group-is-layout-flow is-style-card--8">
 <div class="wp-block-group is-layout-flex wp-container-core-group-is-layout-52cfe6c8 wp-block-group-is-layout-flex"><div class="wp-block-avatar"><img alt='Joanne Pratt Avatar' src='/demo/wp-content/uploads/avatars/avatar-3-32.avif' srcset='/demo/wp-content/uploads/avatars/avatar-4-64.avif 2x' class='avatar avatar-32 photo wp-block-avatar__image' height='32' width='32' loading='lazy' decoding='async'/></div>
 
 <div class="wp-block-comment-author-name">Joanne Pratt</div>
@@ -386,8 +391,12 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 
 
 <div class="wp-block-group alignwide is-content-justification-space-between is-layout-flex wp-container-core-group-is-layout-8dab8e0d wp-block-group-is-layout-flex" style="border-top-color:var(--wp--preset--color--border);border-top-width:1px;padding-top:var(--wp--preset--spacing--40)">
-<p class="is-style-muted is-style-muted--8 wp-block-paragraph">
+<p class="is-style-muted is-style-muted--9 wp-block-paragraph">
 Built with <a href="https://wordpress.org" rel="nofollow">WordPress</a></p>
+
+
+
+<p class="is-style-muted is-style-muted--10 wp-block-paragraph"><a href="#">Back to top</a></p>
 </div>
 </div>
 
@@ -395,7 +404,7 @@ Built with <a href="https://wordpress.org" rel="nofollow">WordPress</a></p>
 </footer>
 
 </div>
-<script data-wp-router-options="{&quot;loadOnClientNavigation&quot;:true}" fetchpriority="low" id="@wordpress/block-library/navigation/view-js-module" src="/demo/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7" type="module"></script>
+			<script data-wp-router-options="{&quot;loadOnClientNavigation&quot;:true}" fetchpriority="low" id="@wordpress/block-library/navigation/view-js-module" src="/demo/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7" type="module"></script>
 <script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="/demo/wp-includes/js/comment-reply.min.js?ver=7.2"></script>
 <script>addEventListener('submit',(event)=>{event.preventDefault();if(event.target.getAttribute('role')==='search')location.assign('/demo/search/')},true)</script></body>
 </html>

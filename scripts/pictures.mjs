@@ -1,44 +1,20 @@
 // Takes the pictures of the documentation, on four throwaway sites, with the theme in sources/.
 // Needs a browser once: npx playwright-core install chromium. A name or two limits it, such as "header- offer-1".
 import { execFileSync } from 'node:child_process';
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { root } from 'documentation-site/config';
 import { folderOf } from 'documentation-site/files';
-import { api, chromium, close, editor, finish, open, origin, sharp, show, visit } from 'documentation-site/playground';
+import { api, close, editor, finish, open, origin, sharp, show, visit } from 'documentation-site/playground';
 
-const source = folderOf( 'base-layr' );
+const theme = folderOf( 'base-layr' );
 const only = process.argv.slice( 2 );
 const out = join( root, 'images' );
 const failed = [];
 const work = mkdtempSync( join( tmpdir(), 'base-layr-' ) );
 process.on( 'exit', () => rmSync( work, { recursive: true, force: true } ) );
 mkdirSync( out, { recursive: true } );
-
-// The demo of the theme is named after it. The pictures show a business with a name of its own.
-const theme = join( work, 'base-layr' );
-cpSync( source, theme, { recursive: true, filter: ( path ) => ! /\/(\.git|node_modules|vendor)$/.test( path ) } );
-const rename = ( folder ) => readdirSync( join( theme, folder ), { recursive: true } ).map( String ).filter( ( file ) => /\.(php|html)$/.test( file ) ).filter( ( file ) => {
-	const path = join( theme, folder, file );
-	const text = readFileSync( path, 'utf8' );
-	const next = text.replace( /(?<!@package )Base Layr(?! theme)/g, 'Harbor Studio' );
-	writeFileSync( path, next );
-	return next !== text;
-} );
-rename( 'demo/content' );
-const drawn = rename( 'demo/media-src' );
-const painter = await chromium.launch();
-for ( const file of drawn ) {
-	const html = readFileSync( join( theme, 'demo/media-src', file ), 'utf8' );
-	const [ , width, height ] = html.match( /width=(\d+), height=(\d+)/ ) ?? [ '', 800, 450 ];
-	const page = await painter.newPage( { viewport: { width: Number( width ), height: Number( height ) }, deviceScaleFactor: 2 } );
-	await page.goto( 'file://' + join( theme, 'demo/media-src', file ) );
-	await page.evaluate( () => document.fonts.ready );
-	await page.screenshot( { path: join( theme, 'demo/media', file.replace( '.html', '.jpg' ) ), type: 'jpeg', quality: 90 } );
-	await page.close();
-}
-await painter.close();
 
 // The zip a person uploads. It is one version ahead of the theme on the site, for the update.
 const release = join( work, 'zip/base-layr' );
@@ -48,11 +24,11 @@ writeFileSync( join( release, 'style.css' ), readFileSync( join( release, 'style
 const zip = join( work, 'zip/base-layr.zip' );
 execFileSync( 'zip', [ '-rqX', zip, 'base-layr' ], { cwd: join( work, 'zip' ) } );
 
-// A logo for a business that does not exist.
+// The logo that a person uploads. It has no words, because the title of the site is beside it.
 const assets = join( work, 'assets' );
 mkdirSync( assets );
 const wave = ( y ) => `<path d="M8 ${ y }q22-18 44 0t44 0t44 0t44 0" fill="none" stroke="#2a7f8f" stroke-width="10" stroke-linecap="round"/>`;
-await sharp( Buffer.from( `<svg xmlns="http://www.w3.org/2000/svg" width="192" height="72">${ wave( 22 ) }${ wave( 50 ) }</svg>` ) ).png().toFile( join( assets, 'harbor-studio-logo.png' ) );
+await sharp( Buffer.from( `<svg xmlns="http://www.w3.org/2000/svg" width="192" height="72">${ wave( 22 ) }${ wave( 50 ) }</svg>` ) ).png().toFile( join( assets, 'base-layr-logo.png' ) );
 
 const activate = { step: 'activateTheme', themeFolderName: 'base-layr' };
 const php = ( code ) => ( { step: 'runPHP', code: '<?php require "/wordpress/wp-load.php"; ' + code } );
@@ -64,10 +40,10 @@ const mounts = [
 	[ assets, 'assets' ],
 ];
 const SITES = {
-	new: [ activate, php( 'base_layr_site_setup( "Harbor Studio", array() ); update_option( "blogdescription", "" );' ) ],
-	pages: [ activate, php( 'base_layr_site_pages( array( "Work", "Services", "About", "Contact" ) ); base_layr_site_setup( "Harbor Studio", array() ); update_option( "blogdescription", "" );' ) ],
-	studio: [ activate, plugin( 'simple-local-avatars' ), seed( 'seed' ), php( 'base_layr_site_setup( "Harbor Studio", array( "Work", "Services", "About", "Contact" ) );' ) ],
-	shop: [ activate, plugin( 'simple-local-avatars' ), plugin( 'woocommerce' ), seed( 'seed' ), seed( 'seed-shop' ), php( 'base_layr_site_attributes(); base_layr_site_setup( "Harbor Studio", array( "Work", "Services", "Shop", "About", "Contact" ) );' ) ],
+	new: [ activate, php( 'base_layr_site_setup( "Base Layr", array() ); update_option( "blogdescription", "" );' ) ],
+	pages: [ activate, php( 'base_layr_site_pages( array( "Work", "Services", "About", "Contact" ) ); base_layr_site_setup( "Base Layr", array() ); update_option( "blogdescription", "" );' ) ],
+	studio: [ activate, plugin( 'simple-local-avatars' ), seed( 'seed' ), php( 'base_layr_site_setup( "Base Layr", array( "Work", "Services", "About", "Contact" ) );' ) ],
+	shop: [ activate, plugin( 'simple-local-avatars' ), plugin( 'woocommerce' ), seed( 'seed' ), seed( 'seed-shop' ), php( 'base_layr_site_attributes(); base_layr_site_setup( "Base Layr", array( "Work", "Services", "Shop", "About", "Contact" ) );' ) ],
 };
 
 // Narrower than the 1440 of a large screen, so that text stays readable in a column of 700 pixels.
@@ -163,12 +139,12 @@ const wear = ( ...names ) => change( async ( page, rest ) => {
 } );
 
 const logo = ( shown ) => change( async ( page, rest ) => {
-	let [ image ] = await rest( '/wp/v2/media?search=harbor-studio-logo' );
+	let [ image ] = await rest( '/wp/v2/media?search=base-layr-logo' );
 	image ??= await page.evaluate( async () => {
 		const body = new FormData();
-		body.append( 'file', await ( await fetch( '/wp-content/assets/harbor-studio-logo.png' ) ).blob(), 'harbor-studio-logo.png' );
-		body.append( 'title', 'harbor-studio-logo' );
-		body.append( 'alt_text', 'Harbor Studio' );
+		body.append( 'file', await ( await fetch( '/wp-content/assets/base-layr-logo.png' ) ).blob(), 'base-layr-logo.png' );
+		body.append( 'title', 'base-layr-logo' );
+		body.append( 'alt_text', 'Base Layr' );
 		return window.wp.apiFetch( { path: '/wp/v2/media', method: 'POST', body } );
 	} );
 	await rest( '/wp/v2/settings', 'POST', { site_logo: shown ? image.id : 0 } );
@@ -281,12 +257,12 @@ async function studio() {
 		await home();
 		return taken;
 	} );
-	await picture( 'blog-1', () => guest( async ( page ) => {
+	await picture( 'blog-1.jpg', () => guest( async ( page ) => {
 		await show( page, '/blog/' );
 		const card = await page.locator( 'main .wp-block-post' ).first().boundingBox();
 		return clip( page, 0, 0, DESKTOP, Math.ceil( card.y + card.height ) + 16 );
 	} ) );
-	await picture( 'small-screens-1', () => guest( async ( page ) => {
+	await picture( 'small-screens-1.jpg', () => guest( async ( page ) => {
 		await show( page, '/' );
 		await page.getByRole( 'button', { name: 'Open menu' } ).click();
 		await pause( page );
@@ -314,7 +290,7 @@ async function studio() {
 	await picture( 'palettes-2', async () => {
 		const { id } = await publish( 'welcome', markup( 'hero' ), '' );
 		await front( id );
-		await wear( 'Zinc Blue' );
+		await wear( 'Blue' );
 		const taken = await guest( async ( page ) => {
 			await show( page, '/' );
 			const buttons = await page.locator( 'main .wp-block-buttons' ).first().boundingBox();
@@ -499,14 +475,14 @@ async function editors() {
 	};
 	await picture( 'palettes-1', () => admin( async ( page ) => {
 		await palette( page );
-		await page.getByRole( 'option', { name: 'Zinc Blue' } ).or( page.getByRole( 'button', { name: 'Zinc Blue' } ) ).first().hover();
+		await page.getByRole( 'option', { name: 'Blue', exact: true } ).or( page.getByRole( 'button', { name: 'Blue', exact: true } ) ).first().hover();
 		await pause( page );
-		return clip( page, 300, 16, 964, 806 );
+		return clip( page, 300, 16, 964, 680 );
 	} ) );
 	await picture( 'your-own-color-1', () => admin( async ( page ) => {
 		await palette( page );
 		await page.getByRole( 'button', { name: 'Primary', exact: true } ).or( page.getByRole( 'option', { name: 'Primary', exact: true } ) ).first().click();
-		// The picker cannot read the theme's colors, so it starts black. Type the color of the business.
+		// The picker cannot read the theme's colors, so it starts black. Type a color.
 		await page.locator( '.components-popover' ).last().getByRole( 'textbox' ).fill( '1f6f7f' );
 		await pause( page, 1500 );
 		return clip( page, 0, 16, 680, 680 );
@@ -525,6 +501,28 @@ async function shop() {
 		return page.screenshot( { fullPage: true } );
 	};
 
+	/** The search box, with something of each kind in it. */
+	const search = async ( page ) => {
+		await show( page, '/' );
+		await page.addStyleTag( { content: 'input{caret-color:transparent!important}' } );
+		await page.locator( 'header [data-base-layr-search]' ).click();
+		await page.keyboard.type( 'audit', { delay: 60 } );
+		await page.locator( 'dialog[open]' ).getByText( 'Site audit' ).waitFor();
+		await pause( page );
+	};
+	await picture( 'header-3.jpg', () => guest( async ( page ) => {
+		await search( page );
+		const box = await page.locator( 'dialog[open]' ).boundingBox();
+		return clip( page, 0, 0, DESKTOP, Math.ceil( box.y + box.height ) + 64 );
+	} ) );
+	await picture( 'header-4.jpg', () => visit( 390, 844, 2, async ( page, context ) => {
+		await context.clearCookies();
+		await context.addCookies( [ { name: 'playground_auto_login_already_happened', value: '1', url: origin } ] );
+		// The button that closes the box is another one on a touch screen.
+		await ( await context.newCDPSession( page ) ).send( 'Emulation.setTouchEmulationEnabled', { enabled: true } );
+		await search( page );
+		return page.screenshot();
+	} ) );
 	await picture( 'set-up-1', () => guest( async ( page ) => {
 		await show( page, '/' );
 		const box = await page.locator( 'header' ).first().boundingBox();
@@ -542,7 +540,7 @@ async function shop() {
 		await home();
 		return taken;
 	} );
-	await picture( 'shop-sections-1', () => pattern( 'shop-product-hero' ) );
+	await picture( 'shop-sections-1.jpg', () => pattern( 'shop-product-hero' ) );
 	await picture( 'shop-sections-2.jpg', () => pattern( [ 'shop-categories', 'shop-reviews' ] ) );
 
 	const visibility = async ( page, choice, save ) => {
@@ -609,7 +607,7 @@ const SITE_PICTURES = [
 		await studio();
 		await editors();
 	} ],
-	[ 'shop', [ 'set-up-', 'shop-front-page-', 'shop-sections-', 'open-to-visitors-', 'filters-' ], shop ],
+	[ 'shop', [ 'header-3', 'header-4', 'set-up-', 'shop-front-page-', 'shop-sections-', 'open-to-visitors-', 'filters-' ], shop ],
 ];
 for ( const [ name, names, take ] of SITE_PICTURES ) {
 	if ( only.length && ! only.some( ( word ) => names.some( ( start ) => start.startsWith( word ) || word.startsWith( start ) ) ) ) {

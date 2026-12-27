@@ -1,0 +1,7 @@
+
+:root :where(.wp-block-search.is-style-icon--3 .wp-block-search__button){background-color:transparent;color:inherit;}:root :where(.wp-block-search.is-style-icon--3 .wp-block-search__button:hover){background-color:var(--wp--custom--color--ghost-hover);color:var(--wp--preset--color--accent-foreground);}
+:root :where(p.is-style-muted--5){color: var(--wp--preset--color--muted-foreground);font-size: var(--wp--preset--font-size--sm);line-height: 1.5;}
+:root :where(.wp-block-quote.is-style-card--6){background-color: var(--wp--preset--color--card);border-radius: var(--wp--preset--border-radius--xl);border-color: var(--wp--preset--color--border);border-width: 1px;border-style: solid;color: var(--wp--preset--color--card-foreground);font-style: normal;padding-top: var(--wp--preset--spacing--40);padding-right: var(--wp--preset--spacing--40);padding-bottom: var(--wp--preset--spacing--40);padding-left: var(--wp--preset--spacing--40);box-shadow: var(--wp--preset--shadow--sm);}
+:root :where(p.is-style-muted--7){color: var(--wp--preset--color--muted-foreground);font-size: var(--wp--preset--font-size--sm);line-height: 1.5;}
+:root :where(p.is-style-muted--8){color: var(--wp--preset--color--muted-foreground);font-size: var(--wp--preset--font-size--sm);line-height: 1.5;}
+/*# sourceURL=block-style-variation-styles-inline-css */

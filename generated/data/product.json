@@ -91,7 +91,7 @@
 		{
 			"slug": "footer-simple",
 			"title": "Footer, Single Row",
-			"description": "A single quiet row with the site title and a credit line.",
+			"description": "A single quiet row with the site title, a credit line and a link back to the top.",
 			"categories": [
 				"footer"
 			],
@@ -100,7 +100,7 @@
 		{
 			"slug": "footer",
 			"title": "Footer, Columns",
-			"description": "The site title and tagline beside three columns: the menu, the categories and the latest posts. A credit line sits below.",
+			"description": "The site title and tagline beside three columns: the menu, the categories and the latest posts. A credit line and a link back to the top sit below.",
 			"categories": [
 				"footer"
 			],
@@ -109,7 +109,7 @@
 		{
 			"slug": "header-action",
 			"title": "Header with a Button",
-			"description": "A line of news above the site logo and title, the menu next to it and a button at the far end.",
+			"description": "A line of news above the site logo and title, the menu next to it, and a button and icons at the far end.",
 			"categories": [
 				"header"
 			],
@@ -118,7 +118,7 @@
 		{
 			"slug": "header",
 			"title": "Header",
-			"description": "Site logo and title on the left, navigation and a compact search field on the right.",
+			"description": "Site logo and title on the left, navigation and icons on the right: search, and with WooCommerce the account and the cart.",
 			"categories": [
 				"header"
 			],
@@ -159,7 +159,7 @@
 		{
 			"slug": "navigation-overlay",
 			"title": "Navigation Overlay",
-			"description": "The small-screen menu as a sheet: the site title and a close button, the menu as a column of ghost items, and a search field.",
+			"description": "The small-screen menu as a sheet: the site title and a close button, the menu as a column of ghost items, and a search field, which shows when the header has no search icon.",
 			"categories": [
 				"navigation"
 			],
@@ -356,6 +356,9 @@
 		{
 			"version": "1.0.2",
 			"changes": [
+				"Seven palettes instead of 24: Neutral, Blue, Violet, Rose, Red, Orange and Emerald. The other grays are gone, Red is new and Rose is a pink now. A site that uses an earlier palette keeps its colors.",
+				"The search in the header is an icon that opens a search box, with results while you type. The Search block has a new style for it, Icon. Header with a Button has the icon too.",
+				"The small-screen menu hides its search field while the header has the search icon. Headers and menus you have saved stay as they are, with their search field.",
 				"Product Hero and Shop Home Page no longer pick a product that is hidden from the shop or protected by a password.",
 				"Best Sellers shows only when a product it can list is sold. Sales of hidden or out of stock products no longer put it over products nobody has bought.",
 				"An empty blog, archive or category says that there is nothing yet. Another word or fewer filters are only suggested after a search or a filter.",
@@ -364,6 +367,8 @@
 				"Shipping and Returns holds placeholders in brackets instead of made-up terms, so that no shop publishes terms it did not write.",
 				"The default product category counts as a category once you rename it. The Shop by Category section leaves it out while it is still \"Uncategorized\".",
 				"The description of Product Hero says where to pick another product.",
+				"Both footers have a Back to top link. A footer you have saved stays as it is.",
+				"Buttons, menus and the cart move at one pace. Buttons shrink a little when pressed, and the small-screen menu slides in. With reduced motion set on the device, they do not move.",
 				"The screenshot shows the name of the theme.",
 				"accessibility.txt sends problem reports to the support forum only."
 			]

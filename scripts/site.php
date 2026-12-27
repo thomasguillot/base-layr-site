@@ -1,6 +1,6 @@
 <?php
 /**
- * What the pictures of Base Layr need, on a throwaway site. A must-use plugin, loaded by scripts/take-base-layr-pictures.mjs.
+ * What the pictures of Base Layr need, on a throwaway site. A must-use plugin, loaded by scripts/pictures.mjs.
  */
 
 add_action(
@@ -37,7 +37,7 @@ add_filter(
 );
 
 /**
- * A business that is not named after the theme, with the menu the pictures show.
+ * The title of the site and the menu that the pictures show.
  */
 function base_layr_site_setup( $title, $menu ) {
 	update_option( 'blogname', $title );
