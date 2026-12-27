@@ -1,0 +1,24 @@
+---
+title: "Add a style or a block style"
+description: "Extend what the editor offers. For one site, use a child theme instead."
+path: "developers/new-style"
+source: "docs/developers/new-style.md"
+---
+
+Both are made in `bin/build-theme-json.py`.
+
+## A style
+
+A style sets light or dark and the corners.
+
+1. Add corners to `CORNERS`, which writes a light and a dark style for each. For any other style, call `style()` with a file name, a title and its settings.
+2. Run `npm run build`.
+3. Run `npm run test:contrast`.
+
+## A block style
+
+1. Call `variation()`, with a basic style before its variants. The editor lists block styles by file name, and the files are numbered in the order of the calls.
+2. When numbers move, delete `styles/blocks/*.json`.
+3. Run `npm run build`.
+
+CSS that `theme.json` cannot hold goes in `style.css`.

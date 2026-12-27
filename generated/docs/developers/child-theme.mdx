@@ -1,0 +1,78 @@
+---
+title: "Make a child theme"
+description: "Change Base Layr for one site, and keep getting its updates."
+path: "developers/child-theme"
+source: "docs/developers/child-theme.md"
+---
+
+Styles, menus, templates and patterns can all be changed in the editor. Use a child theme to keep changes in files, or to add code.
+
+## Steps
+
+### 1. Two files
+
+Make a folder in `wp-content/themes/`, such as `harbor-weekly`, with a `style.css`:
+
+```css
+/*
+Theme Name: Harbor Weekly
+Template: base-layr
+Version: 1.0.0
+*/
+
+.base-layr-footer {
+	border-block-start: 4px solid var(--wp--preset--color--primary);
+}
+```
+
+Base Layr loads its own stylesheet, but not yours. Add a `functions.php`:
+
+```php
+<?php
+add_action(
+	'wp_enqueue_scripts',
+	function () {
+		wp_enqueue_style( 'harbor-weekly', get_stylesheet_uri(), array( 'base-layr-style' ), wp_get_theme()->get( 'Version' ) );
+	}
+);
+```
+
+Activate it under **Appearance**, **Themes**. Base Layr must stay installed.
+
+### 2. Settings
+
+Add a `theme.json` with only what you change. A list of presets replaces the whole list, so give every size. This makes the corners tighter:
+
+```json
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"border": {
+			"radiusSizes": [
+				{ "name": "Small", "slug": "sm", "size": "0.125rem" },
+				{ "name": "Medium", "slug": "md", "size": "0.25rem" },
+				{ "name": "Large", "slug": "lg", "size": "0.25rem" },
+				{ "name": "X-Large", "slug": "xl", "size": "0.375rem" },
+				{ "name": "Full", "slug": "full", "size": "9999px" }
+			]
+		}
+	}
+}
+```
+
+A style that you pick in the editor comes after this file, so **Sharp** and **Round** bring their own corners.
+
+### 3. A palette of your own
+
+Copy a file from `styles/colors/` of Base Layr to `styles/` in the child theme under a new file name, such as `harbor.json`. Change its `title` and colors. It appears beside the other palettes. Colors are written as `light-dark(light, dark)`. The colors under `settings.custom.color` belong to the palette too: links, the focus ring and field edges.
+
+### 4. Templates, parts and patterns
+
+A file with the same path wins over the one in Base Layr, such as `templates/page.html` or `parts/header.html`. A pattern wins when it has the same `Slug`: a copy of `patterns/newsletter.php` with the slug `base-layr/newsletter` replaces the newsletter band.
+
+Change as few files as you can. A file that you copy no longer gets the fixes of Base Layr.
+
+### 5. PHP
+
+Each function in `functions.php` and `inc/` is only defined if it does not exist yet, and a child theme loads first. So you can write your own version under the same name.

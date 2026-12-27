@@ -1,0 +1,43 @@
+---
+title: "Shop sections"
+description: "Add products, categories and reviews to any page, and know when each section shows."
+path: "shop/shop-sections"
+source: "docs/shop/shop-sections.md"
+---
+
+import Shot from 'documentation-site/slots/Shot.astro';
+
+## Steps
+
+1. Open a page, choose the plus button, then **Patterns** and **Base Layr Shop**.
+2. Click a pattern. It fills itself from your shop.
+3. Change the headings and publish.
+
+## When each shows
+
+A section with nothing to show stays hidden from visitors. The editor always shows it.
+
+| Pattern | What it shows | Shows when |
+| --- | --- | --- |
+| Product Hero | One product at full size, with add to cart | A product is listed in the shop and has no password. It takes the newest featured one, or the newest |
+| Featured Products | Four featured products | A product is marked with the star in **Products** |
+| New Arrivals | The six newest products | Always. An empty shop says **No products yet** |
+| Best Sellers | The four that sell most | A product in the shop, not out of stock, has been sold |
+| Sale Banner | Two products on sale | A product is on sale |
+| Customer Reviews | The three latest reviews | There is an approved review |
+| Shop by Category | A band of categories | A category has products. The default one counts once you rename it |
+| Category Grid | Your four largest categories as pictures | A category has products. The default one counts once you rename it |
+| Shipping and Returns | Three promises and questions | Always |
+| Shop Home Page | Product Hero, Shop by Category and New Arrivals | Each part follows its own rule |
+
+A hidden section shows by itself once there is something for it. If you replace its product block or add a block of your own to it, it always shows.
+
+**Category Grid** picks the categories when you add it. If you have none yet, it shows your largest ones once you do, and the editor asks you to choose a category until then. To change a choice made when you added it, delete the pattern and add it again.
+
+**Shipping and Returns** holds placeholders in square brackets, such as **Free over [amount]**. Put your own terms in their place before you publish. The section always shows, brackets and all.
+
+To show another product in **Product Hero**, choose **Edit pattern**, open **Document Overview** and select **Product**. Choose **Edit selected product** in the toolbar, pick a product and choose **Done**.
+
+<Shot name="shop-sections-1" alt="The Product Hero pattern with a large picture, name, price and add to cart" />
+
+<Shot name="shop-sections-2" alt="The Category Grid and Customer Reviews patterns" />

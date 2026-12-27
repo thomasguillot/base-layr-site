@@ -1,0 +1,22 @@
+---
+title: "Make the zip"
+description: "Build base-layr.zip from the source code."
+path: "developers/make-the-zip"
+source: "docs/developers/make-the-zip.md"
+---
+
+You need Node, `rsync` and `zip`.
+
+## Steps
+
+1. Copy the repository and open a terminal in its folder.
+2. Run:
+
+   ```sh
+   npm install
+   npm run release:archive
+   ```
+
+3. Take `release/base-layr.zip`. The command lists the files in it.
+
+The zip leaves out what `.distignore` lists. Then [install it](/getting-started/install/).

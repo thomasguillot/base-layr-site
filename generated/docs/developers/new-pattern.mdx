@@ -1,0 +1,21 @@
+---
+title: "Add a pattern to the theme"
+description: "Add a section that every site with the theme gets."
+path: "developers/new-pattern"
+source: "docs/developers/new-pattern.md"
+---
+
+## Steps
+
+1. Write a function in `bin/build-patterns.py` with the blocks of `bin/block_markup.py`. Return `section_pattern()`, or `shop_pattern()` when it needs WooCommerce.
+2. Add the function to `PATTERNS`.
+3. Run `npm run build`.
+4. Run `npm run test:blocks` and `npm run test:layout`. Both need the [test site](https://github.com/thomasguillot/base-layr/blob/main/README.md#development).
+
+To write a pattern by hand instead, give it a name that starts with `hidden-`, `header` or `footer`, or add its name to the list in `bin/check-generated.sh`.
+
+WordPress caches the patterns of a theme by version. While you work, set `WP_DEVELOPMENT_MODE` to `theme`, or run `wp eval 'wp_get_theme()->delete_pattern_cache();'`.
+
+## Update the texts
+
+Some texts count or name what the theme holds: the description in `style.css`, the lists in `readme.txt`, these pages, and `accessibility.txt` once it is tested.

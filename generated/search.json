@@ -1,0 +1,2280 @@
+[
+	{
+		"title": "Install the theme",
+		"description": "Upload Base Layr to your site and activate it.",
+		"url": "/getting-started/install/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: download upload activate requirements demo"
+				},
+				{
+					"heading": "before-you-start",
+					"content": "WordPress 7.2 or later, and PHP 8.3 or later. In WordPress the PHP version is under **Tools**, **Site Health**, **Info**, **Server**."
+				},
+				{
+					"heading": "before-you-start",
+					"content": "The theme as a zip file, `base-layr.zip`. Base Layr is not in the WordPress.org theme directory yet. A developer can make the zip from the source code."
+				},
+				{
+					"heading": "before-you-start",
+					"content": "No plugins. For a shop, you add WooCommerce later."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Themes** and choose **Add Theme**. The **Add Themes** screen opens."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Upload Theme**, pick `base-layr.zip` and choose **Install Now**. WordPress says the theme is installed."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Activate**."
+				},
+				{
+					"heading": "steps",
+					"content": "Open your site. It shows your latest posts under a header and a footer."
+				},
+				{
+					"heading": "steps",
+					"content": "Your posts and pages stay as they are. To go back, activate your old theme."
+				},
+				{
+					"heading": "next",
+					"content": "Add your name and logo."
+				}
+			],
+			"headings": [
+				{
+					"id": "before-you-start",
+					"content": "Before you start"
+				},
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "next",
+					"content": "Next"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add your name and logo",
+		"description": "Put your own name, tagline and logo in the header and the footer.",
+		"url": "/getting-started/name-and-logo/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: title tagline icon"
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor** and choose **Identity**."
+				},
+				{
+					"heading": "steps",
+					"content": "Fill in **Site title** and **Site tagline**. The title shows in the header and the footer, the tagline in the footer."
+				},
+				{
+					"heading": "steps",
+					"content": "Under **Site logo**, choose **Choose logo** and pick or upload a picture. It shows before the title in the header and at the checkout."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**. The button may first say **Review 1 change**. Until you save, only you see the change."
+				},
+				{
+					"heading": "steps",
+					"content": "The logo is at most 36 pixels tall until you set a width."
+				},
+				{
+					"heading": "next",
+					"content": "Build your front page."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "next",
+					"content": "Next"
+				}
+			]
+		}
+	},
+	{
+		"title": "Build your front page",
+		"description": "Make a page from patterns and show it as the homepage. To keep your latest posts there, skip this page.",
+		"url": "/getting-started/front-page/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: homepage static page patterns"
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Pages**, **Add Page** and type a title, such as Home."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose the plus button at the top of the editor, then **Patterns** and **Base Layr**. The patterns show as small previews."
+				},
+				{
+					"heading": "steps",
+					"content": "Click **Hero, Centered** or **Hero, Split**. It appears on the page."
+				},
+				{
+					"heading": "steps",
+					"content": "Add more sections under it from the same list. See the patterns."
+				},
+				{
+					"heading": "steps",
+					"content": "Change the text. The words, names and prices are examples. Give each button a link."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Publish**, then **Publish** again."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Settings**, **Reading**. Under **Your homepage displays**, choose **A static page**, pick your page as **Homepage** and choose **Save Changes**."
+				},
+				{
+					"heading": "steps",
+					"content": "Open your site. Your page is the front page, with no page title above it."
+				},
+				{
+					"heading": "steps",
+					"content": "The front page never shows a page title, so start it with a heading. The two heroes bring one."
+				},
+				{
+					"heading": "next",
+					"content": "Set up your menu. Your posts need a page of their own now."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "next",
+					"content": "Next"
+				}
+			]
+		}
+	},
+	{
+		"title": "Set up your menu",
+		"description": "Choose what the header links to, and in which order.",
+		"url": "/getting-started/menu/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: navigation links"
+				},
+				{
+					"content": "Until you change it, the menu lists all your published pages. The header, the footer with columns and the menu on small screens show the same menu."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Navigation** and open your menu."
+				},
+				{
+					"heading": "steps",
+					"content": "Click a page in the list. A window says **Detach Page List**."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Detach**. You can now add, move and remove items. New pages no longer join the menu by themselves."
+				},
+				{
+					"heading": "steps",
+					"content": "With WooCommerce, the list now holds **Cart**, **Checkout** and **My account**. Remove them with their **Options** menu. The header already leads to the cart and the account."
+				},
+				{
+					"heading": "steps",
+					"content": "To add a link, choose the plus button under the list. To move or remove one, use its **Options** menu."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**. The button may first say **Review 1 change**."
+				},
+				{
+					"heading": "next",
+					"content": "Pick your colors."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "next",
+					"content": "Next"
+				}
+			]
+		}
+	},
+	{
+		"title": "Give your posts a page",
+		"description": "Show your posts on their own page when the front page is a page you built.",
+		"url": "/guides/blog/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: posts page news"
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Pages**, **Add Page**, name it Blog, leave it empty and publish it."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Settings**, **Reading**. Pick it as **Posts page** and choose **Save Changes**."
+				},
+				{
+					"heading": "steps",
+					"content": "Open the page. It shows your posts as cards, under the title of the page."
+				},
+				{
+					"heading": "steps",
+					"content": "Add the page to your menu."
+				},
+				{
+					"heading": "steps",
+					"content": "A card shows the picture you set with **Set featured image** on the post. How many posts show on one page is under **Settings**, **Reading**."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Hide the title of a page",
+		"description": "Use this when a page has its own heading, such as a hero, and shows two.",
+		"url": "/guides/page-title/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: heading no title template"
+				},
+				{
+					"heading": "steps",
+					"content": "Open the page and choose **Page** in the sidebar."
+				},
+				{
+					"heading": "steps",
+					"content": "Beside **Template**, click **Pages**."
+				},
+				{
+					"heading": "steps",
+					"content": "In the menu, pick **Page, No Title**."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**. The title is gone from the page, and stays in your menu."
+				},
+				{
+					"heading": "steps",
+					"content": "A front page never shows its title, so it needs none of this."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Change the header",
+		"description": "Swap the header for the one with a button, and put your own words in it.",
+		"url": "/guides/header/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: button announcement search"
+				},
+				{
+					"content": "| Design | What it holds                                            |\n| ------ | -------------------------------------------------------- |\n| Header | Logo and title on the left, menu and search on the right |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Design               | What it holds                                              |\n| -------------------- | ---------------------------------------------------------- |\n| Header with a Button | A line of news on top, then logo, title, menu and a button |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Patterns**. Under **All template parts**, open **Header**."
+				},
+				{
+					"heading": "steps",
+					"content": "In the sidebar, under **Design**, click **Header with a Button**."
+				},
+				{
+					"heading": "steps",
+					"content": "With WooCommerce the list holds other designs too. The two above are the theme's own."
+				},
+				{
+					"heading": "steps",
+					"content": "Click the line of news and type your own. Select its link and the button, and give each an address."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**. The header changes on every page."
+				},
+				{
+					"heading": "steps",
+					"content": "The header stays at the top while you scroll. With WooCommerce, both designs also show the account link and the cart."
+				},
+				{
+					"heading": "steps",
+					"content": "To go back to the theme’s header, see Undo your changes."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Change the footer",
+		"description": "Pick a footer and change what it says.",
+		"url": "/guides/footer/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: credit columns"
+				},
+				{
+					"content": "| Design          | What it holds                                                                 |\n| --------------- | ----------------------------------------------------------------------------- |\n| Footer, Columns | Title and tagline, your menu, your categories, your latest posts and a credit |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Design             | What it holds    |\n| ------------------ | ---------------- |\n| Footer, Single Row | Title and credit |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Patterns**. Under **All template parts**, open **Footer**."
+				},
+				{
+					"heading": "steps",
+					"content": "In the sidebar, under **Design**, click the one you want."
+				},
+				{
+					"heading": "steps",
+					"content": "With WooCommerce the list holds other designs too. The two above are the theme's own."
+				},
+				{
+					"heading": "steps",
+					"content": "To change the credit, click **Built with WordPress** and type over it. The headings **Menu**, **Topics** and **Latest posts** are text too. If they are locked, choose **Edit pattern** first."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Make your logo larger or drop the title",
+		"description": "Set the width of your logo, or show the logo alone.",
+		"url": "/guides/logo-size/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: width drop site title"
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Patterns**. Under **All template parts**, open **Header**."
+				},
+				{
+					"heading": "steps",
+					"content": "Click your logo. In the sidebar, set **Image width**."
+				},
+				{
+					"heading": "steps",
+					"content": "If your logo holds your name, click the site title, open **Options** in the toolbar and choose **Delete**."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**."
+				},
+				{
+					"heading": "steps",
+					"content": "Until you set a width, the logo is at most 36 pixels tall."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Change the menu on phones",
+		"description": "Edit the sheet that opens from the menu button.",
+		"url": "/guides/small-screens/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: mobile sheet overlay navigation"
+				},
+				{
+					"content": "Below 960 pixels wide, the menu sits behind a button. It opens as a sheet with the site title, the menu and a search field. Below 600 pixels, the search field leaves the header and stays in the sheet."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Patterns**. Under **All template parts**, open **Navigation Overlay**."
+				},
+				{
+					"heading": "steps",
+					"content": "Add, move or change blocks, such as a button under the menu."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**."
+				},
+				{
+					"heading": "steps",
+					"content": "The menu itself is the same menu as in the header."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Change a template",
+		"description": "Change the layout of posts, pages or the shop.",
+		"url": "/guides/templates/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: layout single archive"
+				},
+				{
+					"content": "A template is the layout around your content. The change shows everywhere the template is used."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Templates**."
+				},
+				{
+					"heading": "steps",
+					"content": "Open a template and click the page to edit it."
+				},
+				{
+					"heading": "steps",
+					"content": "Click the part you want to change. If the sidebar shows **Edit pattern**, choose it to reach the blocks inside."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**."
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template   | Where it shows |\n| ---------- | -------------- |\n| Front Page | Your home page |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template | Where it shows         |\n| -------- | ---------------------- |\n| Index    | The list of your posts |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template     | Where it shows                         |\n| ------------ | -------------------------------------- |\n| All Archives | A category, a tag, a date or an author |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template       | Where it shows      |\n| -------------- | ------------------- |\n| Search Results | What a search found |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template     | Where it shows            |\n| ------------ | ------------------------- |\n| Single Posts | A post, with its comments |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template | Where it shows         |\n| -------- | ---------------------- |\n| Pages    | A page, with its title |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template       | Where it shows                                 |\n| -------------- | ---------------------------------------------- |\n| Page, No Title | A page with its own heading. You pick this one |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template  | Where it shows                 |\n| --------- | ------------------------------ |\n| Page: 404 | An address that does not exist |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "With WooCommerce there are more:"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template        | Where it shows |\n| --------------- | -------------- |\n| Product Catalog | The shop page  |",
+					"table": "table-1"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template                                             | Where it shows        |\n| ---------------------------------------------------- | --------------------- |\n| Products by Category, by Tag, by Brand, by Attribute | One group of products |",
+					"table": "table-1"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template               | Where it shows              |\n| ---------------------- | --------------------------- |\n| Product Search Results | What a product search found |",
+					"table": "table-1"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template       | Where it shows |\n| -------------- | -------------- |\n| Single Product | A product      |",
+					"table": "table-1"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template   | Where it shows |\n| ---------- | -------------- |\n| Page: Cart | The cart       |",
+					"table": "table-1"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template       | Where it shows                                |\n| -------------- | --------------------------------------------- |\n| Page: Checkout | The checkout, with a short header and no menu |",
+					"table": "table-1"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template           | Where it shows   |\n| ------------------ | ---------------- |\n| Order Confirmation | After a purchase |",
+					"table": "table-1"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template        | Where it shows       |\n| --------------- | -------------------- |\n| Page My Account | The customer account |",
+					"table": "table-1"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "| Template          | Where it shows                          |\n| ----------------- | --------------------------------------- |\n| Page: Coming soon | What visitors see before the shop opens |",
+					"table": "table-1"
+				},
+				{
+					"heading": "which-template-is-which",
+					"content": "The shop also has two template parts: **Mini-Cart**, which opens from the cart in the header, and **Checkout Header**."
+				},
+				{
+					"heading": "a-layout-for-one-category",
+					"content": "In **Templates**, choose **Add Template**, then **Category Archives**, and follow the window."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "which-template-is-which",
+					"content": "Which template is which"
+				},
+				{
+					"id": "a-layout-for-one-category",
+					"content": "A layout for one category"
+				}
+			]
+		}
+	},
+	{
+		"title": "Undo your changes to the theme",
+		"description": "Go back to the header, footer or template that comes with Base Layr.",
+		"url": "/guides/reset/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: clear customizations restore"
+				},
+				{
+					"content": "What you save in the Site Editor is kept on your site, not in the theme. An update keeps it, and does not improve it either."
+				},
+				{
+					"heading": "a-header-or-footer",
+					"content": "Go to **Appearance**, **Editor**, **Patterns** and choose **All template parts**."
+				},
+				{
+					"heading": "a-header-or-footer",
+					"content": "Open the **Actions** menu of the part and choose **Reset**."
+				},
+				{
+					"heading": "a-template",
+					"content": "Go to **Appearance**, **Editor**, **Templates**."
+				},
+				{
+					"heading": "a-template",
+					"content": "Open the **Actions** menu of the template and choose **Reset**."
+				},
+				{
+					"heading": "a-template",
+					"content": "Pages that you built from patterns are your content. A reset does not touch them."
+				}
+			],
+			"headings": [
+				{
+					"id": "a-header-or-footer",
+					"content": "A header or footer"
+				},
+				{
+					"id": "a-template",
+					"content": "A template"
+				}
+			]
+		}
+	},
+	{
+		"title": "Update the theme",
+		"description": "Put a newer Base Layr on your site.",
+		"url": "/guides/update/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: version zip replace"
+				},
+				{
+					"heading": "steps",
+					"content": "Get the new `base-layr.zip`."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Themes**, **Add Theme**, **Upload Theme**, pick the file and choose **Install Now**. WordPress shows the installed and the uploaded version."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Replace installed with uploaded**."
+				},
+				{
+					"heading": "steps",
+					"content": "Your content and your changes in the Site Editor stay. Changes you made to the theme’s files are lost, so keep those in a child theme."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Common problems",
+		"description": "What to do when something looks wrong.",
+		"url": "/guides/problems/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: help fix wrong"
+				},
+				{
+					"heading": "the-front-page-shows-my-posts-not-my-page",
+					"content": "Set it under **Settings**, **Reading**. See Build your front page."
+				},
+				{
+					"heading": "a-page-shows-two-titles",
+					"content": "Hide the title of the page."
+				},
+				{
+					"heading": "the-menu-lists-every-page",
+					"content": "Set up your menu and choose **Detach**."
+				},
+				{
+					"heading": "the-menu-in-the-editor-lists-cart-checkout-and-my-account",
+					"content": "The editor shows them. Visitors do not see them in a menu that lists your pages. After you choose **Detach** they are ordinary links, and visitors see them: remove them from the menu."
+				},
+				{
+					"heading": "there-is-a-menu-button-on-my-tablet",
+					"content": "Below 960 pixels wide, a row of links does not fit beside the rest of the header."
+				},
+				{
+					"heading": "my-logo-looks-small",
+					"content": "Set its width."
+				},
+				{
+					"heading": "my-site-name-is-cut-off",
+					"content": "The header shows three lines of it at most. Use a shorter title, or a logo that holds the name."
+				},
+				{
+					"heading": "i-picked-a-palette-and-nothing-changed",
+					"content": "Palettes use modern CSS color functions. WordPress removes them when the person saving may not post unfiltered HTML, which is the case for site administrators on a multisite network. Ask a network administrator to apply the palette."
+				},
+				{
+					"heading": "the-colors-are-wrong-in-an-old-browser",
+					"content": "The colors need Chrome or Edge 123, Firefox 120, Safari 17.5, or later."
+				},
+				{
+					"heading": "my-palette-is-gone",
+					"content": "Picking a style replaces the palette. Pick the palette again."
+				},
+				{
+					"heading": "i-cannot-move-or-delete-a-block-in-a-pattern",
+					"content": "Select the pattern and choose **Edit pattern**."
+				},
+				{
+					"heading": "a-button-does-nothing",
+					"content": "A button from a pattern has no address until you give it one."
+				},
+				{
+					"heading": "visitors-see-coming-soon",
+					"content": "That is WooCommerce. Open the shop."
+				},
+				{
+					"heading": "a-shop-section-does-not-show",
+					"content": "It has nothing to show yet. See the shop sections."
+				},
+				{
+					"heading": "an-update-did-not-change-my-header",
+					"content": "A header, footer or template that you saved stays yours. Reset it."
+				},
+				{
+					"heading": "something-else",
+					"content": "Switch off your plugins and see if the problem is still there. Then open an issue with what you did, what you expected, what happened, and your versions of WordPress, PHP and Base Layr."
+				}
+			],
+			"headings": [
+				{
+					"id": "the-front-page-shows-my-posts-not-my-page",
+					"content": "The front page shows my posts, not my page"
+				},
+				{
+					"id": "a-page-shows-two-titles",
+					"content": "A page shows two titles"
+				},
+				{
+					"id": "the-menu-lists-every-page",
+					"content": "The menu lists every page"
+				},
+				{
+					"id": "the-menu-in-the-editor-lists-cart-checkout-and-my-account",
+					"content": "The menu in the editor lists Cart, Checkout and My account"
+				},
+				{
+					"id": "there-is-a-menu-button-on-my-tablet",
+					"content": "There is a menu button on my tablet"
+				},
+				{
+					"id": "my-logo-looks-small",
+					"content": "My logo looks small"
+				},
+				{
+					"id": "my-site-name-is-cut-off",
+					"content": "My site name is cut off"
+				},
+				{
+					"id": "i-picked-a-palette-and-nothing-changed",
+					"content": "I picked a palette and nothing changed"
+				},
+				{
+					"id": "the-colors-are-wrong-in-an-old-browser",
+					"content": "The colors are wrong in an old browser"
+				},
+				{
+					"id": "my-palette-is-gone",
+					"content": "My palette is gone"
+				},
+				{
+					"id": "i-cannot-move-or-delete-a-block-in-a-pattern",
+					"content": "I cannot move or delete a block in a pattern"
+				},
+				{
+					"id": "a-button-does-nothing",
+					"content": "A button does nothing"
+				},
+				{
+					"id": "visitors-see-coming-soon",
+					"content": "Visitors see “Coming soon”"
+				},
+				{
+					"id": "a-shop-section-does-not-show",
+					"content": "A shop section does not show"
+				},
+				{
+					"id": "an-update-did-not-change-my-header",
+					"content": "An update did not change my header"
+				},
+				{
+					"id": "something-else",
+					"content": "Something else"
+				}
+			]
+		}
+	},
+	{
+		"title": "Accessibility",
+		"description": "What the theme does, what was tested, and what you need to do.",
+		"url": "/guides/accessibility/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: wcag contrast keyboard screen reader"
+				},
+				{
+					"content": "Base Layr aims for WCAG 2.2 level AA. It is tested by its author with automated tools and a scripted keyboard. It has had no audit by a specialist and no screen reader testing, and it does not carry the accessibility-ready tag. `accessibility.txt` holds the full statement: the method, the results and every known limitation."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "A skip link to the main content."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "A visible focus indicator on every element you can focus."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "A sticky header that never covers the focused element."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "Underlined links in text."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "Named navigation and search landmarks."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "Text contrast of 4.5:1 or more in every palette, in light and dark, and field edges of 3:1 or more."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "Transitions only for visitors who have not asked for reduced motion."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "Wide tables that scroll in their own box, which the keyboard can reach."
+				},
+				{
+					"heading": "limits-to-know",
+					"content": "With an accent color in dark, the fill of the primary button is low against a muted panel. The button is identified by its label."
+				},
+				{
+					"heading": "limits-to-know",
+					"content": "In browsers without the CSS property `reading-flow`, the Tab order in a narrow header does not quite follow the screen."
+				},
+				{
+					"heading": "limits-to-know",
+					"content": "Only Chromium was tested, and Windows High Contrast was not."
+				},
+				{
+					"heading": "limits-to-know",
+					"content": "Payment extensions bring fields of their own, which the theme does not style."
+				},
+				{
+					"heading": "what-is-yours-to-do",
+					"content": "Give each image a description in **Alternative text**."
+				},
+				{
+					"heading": "what-is-yours-to-do",
+					"content": "Keep one main heading per page, and do not skip heading levels. A page with the **Page, No Title** template, and a static front page, print no title, so their content needs the main heading. The two heroes, Product Hero and Shop Home Page bring one. If another pattern comes first, set its first heading to level 1."
+				},
+				{
+					"heading": "what-is-yours-to-do",
+					"content": "On a page with the **Pages** template, the title is the main heading. Set the heading of a hero on it to level 2."
+				},
+				{
+					"heading": "what-is-yours-to-do",
+					"content": "Write link and button text that makes sense on its own."
+				},
+				{
+					"heading": "what-is-yours-to-do",
+					"content": "Check the colors you choose yourself."
+				},
+				{
+					"heading": "what-is-yours-to-do",
+					"content": "In the **Single Product** template, keep the thumbnails before the large picture. The other way around, the Tab key goes in circles."
+				}
+			],
+			"headings": [
+				{
+					"id": "what-the-theme-does",
+					"content": "What the theme does"
+				},
+				{
+					"id": "limits-to-know",
+					"content": "Limits to know"
+				},
+				{
+					"id": "what-is-yours-to-do",
+					"content": "What is yours to do"
+				}
+			]
+		}
+	},
+	{
+		"title": "Light or dark, and corners",
+		"description": "Set the mode and the shape of the whole site.",
+		"url": "/styles/light-and-dark/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: mode sharp round dark"
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Styles** and choose **Browse styles**."
+				},
+				{
+					"heading": "steps",
+					"content": "Click a style. The preview changes."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**."
+				},
+				{
+					"heading": "steps",
+					"content": "| Style   | Mode  | Corners |\n| ------- | ----- | ------- |\n| Default | Light | Soft    |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Style | Mode | Corners |\n| ----- | ---- | ------- |\n| Dark  | Dark | Soft    |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Style | Mode  | Corners |\n| ----- | ----- | ------- |\n| Sharp | Light | Square  |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Style       | Mode | Corners |\n| ----------- | ---- | ------- |\n| Dark, Sharp | Dark | Square  |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Style | Mode  | Corners |\n| ----- | ----- | ------- |\n| Round | Light | Rounder |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Style       | Mode | Corners |\n| ----------- | ---- | ------- |\n| Dark, Round | Dark | Rounder |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "Picking a style replaces your palette, so pick the palette after it. The mode is the same for every visitor: it does not follow their device, and there is no switch on the site."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Pick a palette",
+		"description": "Choose the gray and the accent color of the site.",
+		"url": "/styles/palettes/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: colors gray accent blue violet rose orange emerald"
+				},
+				{
+					"content": "There are 24 palettes: the grays Neutral, Zinc, Stone and Slate, each alone or with Blue, Violet, Rose, Orange or Emerald. Neutral alone is called **Default**. The accent colors the buttons, the links in text and the focus ring."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Styles**, choose **Colors**, then **Edit palette**."
+				},
+				{
+					"heading": "steps",
+					"content": "Under **Palettes**, hold the pointer over a swatch to see its name, and click it."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**."
+				},
+				{
+					"heading": "steps",
+					"content": "Every palette works in light and in dark. Picking a palette leaves the style alone."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Use your own color",
+		"description": "Change the color of the buttons to the color of your brand.",
+		"url": "/styles/your-own-color/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: brand primary button"
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Styles**, choose **Colors**, then **Edit palette**."
+				},
+				{
+					"heading": "steps",
+					"content": "Under **Theme**, click the **Primary** circle and choose your color. It colors the buttons. The color picker opens on black, not on the color in the circle. Nothing changes until you pick or type a color."
+				},
+				{
+					"heading": "steps",
+					"content": "Click **Primary Foreground**, the text on the buttons, and check that it is easy to read."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**."
+				},
+				{
+					"heading": "steps",
+					"content": "A color you pick yourself is used in light and dark alike. Links in text and the focus ring keep the colors of your palette."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Color one section",
+		"description": "Give one part of a page a darker or softer background.",
+		"url": "/styles/sections/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: inverted muted inset background"
+				},
+				{
+					"heading": "steps",
+					"content": "Select a Group block. For a section from a pattern, choose **Edit pattern** first."
+				},
+				{
+					"heading": "steps",
+					"content": "In the sidebar, under **Styles**, pick one. Everything inside follows."
+				},
+				{
+					"heading": "steps",
+					"content": "Save the page."
+				},
+				{
+					"heading": "steps",
+					"content": "| Style             | What it does                              |\n| ----------------- | ----------------------------------------- |\n| Section, Inverted | Dark on a light site, light on a dark one |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Style          | What it does     |\n| -------------- | ---------------- |\n| Section, Muted | A soft gray band |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Style          | What it does                        |\n| -------------- | ----------------------------------- |\n| Section, Inset | A section with wide space around it |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "**Default** takes the style off."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Style one block",
+		"description": "Give a button, a card or a table another look.",
+		"url": "/styles/block-styles/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: card badge button table alert"
+				},
+				{
+					"heading": "steps",
+					"content": "Select the block. For a block inside a pattern, choose **Edit pattern** first."
+				},
+				{
+					"heading": "steps",
+					"content": "In the sidebar, under **Styles**, pick one."
+				},
+				{
+					"heading": "steps",
+					"content": "Save."
+				},
+				{
+					"heading": "steps",
+					"content": "| Block  | Styles                                             |\n| ------ | -------------------------------------------------- |\n| Button | Fill; Outline; Secondary; Ghost; Destructive; Link |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block | Styles                                                                                 |\n| ----- | -------------------------------------------------------------------------------------- |\n| Group | Card; Card, Highlighted; Frame; Hairline Grid; Panel, Muted; Alert; Alert, Destructive |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block  | Styles                                       |\n| ------ | -------------------------------------------- |\n| Column | Card; Card, Highlighted; Frame; Panel, Muted |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block     | Styles                                                                             |\n| --------- | ---------------------------------------------------------------------------------- |\n| Paragraph | Lead; Muted; Initials; Badge; Badge, Secondary; Badge, Outline; Badge, Destructive |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block   | Styles  |\n| ------- | ------- |\n| Heading | Section |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block | Styles       |\n| ----- | ------------ |\n| List  | Check; Muted |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block | Styles      |\n| ----- | ----------- |\n| Quote | Plain; Card |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block | Styles               |\n| ----- | -------------------- |\n| Table | Bordered; Comparison |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block | Styles |\n| ----- | ------ |\n| Icon  | Tile   |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block                 | Styles   |\n| --------------------- | -------- |\n| Image, Featured Image | Bordered |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block     | Styles |\n| --------- | ------ |\n| Separator | Dashed |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Block  | Styles         |\n| ------ | -------------- |\n| Search | Outline Button |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "**Fill** is the first style of a button, the one it has until you pick another."
+				},
+				{
+					"heading": "steps",
+					"content": "To see them together, add the **Component Showcase** pattern to a draft page."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add a pattern",
+		"description": "Put a ready-made section on a page.",
+		"url": "/patterns/add-a-pattern/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: inserter section"
+				},
+				{
+					"heading": "steps",
+					"content": "Open the page and choose the plus button at the top of the editor."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Patterns**, then **Base Layr**. With WooCommerce there is **Base Layr Shop** too."
+				},
+				{
+					"heading": "steps",
+					"content": "Click a pattern. It is added where your cursor was."
+				},
+				{
+					"heading": "which-pattern",
+					"content": "| You want to | Patterns |\n| ----------- | -------- |\n| Open a page | Openings |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-pattern",
+					"content": "| You want to         | Patterns |\n| ------------------- | -------- |\n| Show what you offer | Offer    |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-pattern",
+					"content": "| You want to           | Patterns |\n| --------------------- | -------- |\n| Show why to trust you | Trust    |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-pattern",
+					"content": "| You want to                       | Patterns            |\n| --------------------------------- | ------------------- |\n| Answer questions and be contacted | Contact and sign-up |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-pattern",
+					"content": "| You want to | Patterns      |\n| ----------- | ------------- |\n| Sell        | Shop sections |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-pattern",
+					"content": "**Component Showcase** holds every block style on one page. See Style one block."
+				},
+				{
+					"heading": "which-pattern",
+					"content": "The headers, footers and phone menu are patterns too. Change them in Guides."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "which-pattern",
+					"content": "Which pattern"
+				}
+			]
+		}
+	},
+	{
+		"title": "Change a pattern",
+		"description": "Put your words in a pattern, and move or remove parts of it.",
+		"url": "/patterns/change-a-pattern/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: text image move remove"
+				},
+				{
+					"heading": "change-the-words-and-links",
+					"content": "Click any text and type over it. The sidebar lists the text and buttons of the pattern."
+				},
+				{
+					"heading": "change-the-words-and-links",
+					"content": "To link a button, click it, choose **Link** in the toolbar and enter the address."
+				},
+				{
+					"heading": "change-the-words-and-links",
+					"content": "The names, prices, numbers and addresses are made up. Replace all of them."
+				},
+				{
+					"heading": "move-add-or-remove-blocks",
+					"content": "Select the pattern and choose **Edit pattern**."
+				},
+				{
+					"heading": "move-add-or-remove-blocks",
+					"content": "Change the blocks as you like, such as deleting a card or adding a column."
+				},
+				{
+					"heading": "move-add-or-remove-blocks",
+					"content": "Choose **Exit pattern**."
+				}
+			],
+			"headings": [
+				{
+					"id": "change-the-words-and-links",
+					"content": "Change the words and links"
+				},
+				{
+					"id": "move-add-or-remove-blocks",
+					"content": "Move, add or remove blocks"
+				}
+			]
+		}
+	},
+	{
+		"title": "Openings",
+		"description": "The two heroes, for the top of a page.",
+		"url": "/patterns/openings/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: hero centered split"
+				},
+				{
+					"content": "Both bring the main heading of the page. Use one per page, at the top. On a page that is not the front page, hide the page title."
+				},
+				{
+					"heading": "hero-centered",
+					"content": "A badge, a large heading, a paragraph and two buttons over a frame of example cards."
+				},
+				{
+					"heading": "hero-split",
+					"content": "Text, buttons and a check list on one side, a framed product shot on the other. Swap the cards in the frame for a picture of your own."
+				}
+			],
+			"headings": [
+				{
+					"id": "hero-centered",
+					"content": "Hero, Centered"
+				},
+				{
+					"id": "hero-split",
+					"content": "Hero, Split"
+				}
+			]
+		}
+	},
+	{
+		"title": "What you offer",
+		"description": "Patterns for features, plans and news about your product.",
+		"url": "/patterns/offer/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: bento features pricing comparison changelog"
+				},
+				{
+					"heading": "bento-grid",
+					"content": "Four features in cards of different widths, each with a small example above its title."
+				},
+				{
+					"heading": "feature-grid",
+					"content": "Six short features in a grid, each with an icon, a title and a sentence."
+				},
+				{
+					"heading": "pricing-cards",
+					"content": "Three plans, each with a price, a button and what is included. The middle one stands out."
+				},
+				{
+					"heading": "comparison-table",
+					"content": "Three plans compared line by line. On a phone the table scrolls sideways."
+				},
+				{
+					"heading": "changelog",
+					"content": "Dated entries down a line, newest first, each with a version badge."
+				}
+			],
+			"headings": [
+				{
+					"id": "bento-grid",
+					"content": "Bento Grid"
+				},
+				{
+					"id": "feature-grid",
+					"content": "Feature Grid"
+				},
+				{
+					"id": "pricing-cards",
+					"content": "Pricing Cards"
+				},
+				{
+					"id": "comparison-table",
+					"content": "Comparison Table"
+				},
+				{
+					"id": "changelog",
+					"content": "Changelog"
+				}
+			]
+		}
+	},
+	{
+		"title": "Why to trust you",
+		"description": "Patterns for numbers, customers and your team.",
+		"url": "/patterns/trust/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: stats testimonials team logos"
+				},
+				{
+					"heading": "stats-row",
+					"content": "Four large numbers, each with a label and a line of context."
+				},
+				{
+					"heading": "logo-cloud",
+					"content": "A row of customer names with small marks. Replace them with your customers’ logos."
+				},
+				{
+					"heading": "testimonial-wall",
+					"content": "Six short quotes in three columns, each with a name and a role."
+				},
+				{
+					"heading": "testimonial-large",
+					"content": "One quote set large, with the person who said it."
+				},
+				{
+					"heading": "team-grid",
+					"content": "Four people, each with initials or a photo, a name, a role and a line."
+				}
+			],
+			"headings": [
+				{
+					"id": "stats-row",
+					"content": "Stats Row"
+				},
+				{
+					"id": "logo-cloud",
+					"content": "Logo Cloud"
+				},
+				{
+					"id": "testimonial-wall",
+					"content": "Testimonial Wall"
+				},
+				{
+					"id": "testimonial-large",
+					"content": "Testimonial, Large"
+				},
+				{
+					"id": "team-grid",
+					"content": "Team Grid"
+				}
+			]
+		}
+	},
+	{
+		"title": "Contact and sign-up",
+		"description": "Patterns for questions, contact details and a next step.",
+		"url": "/patterns/contact/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: faq newsletter call to action"
+				},
+				{
+					"heading": "questions-and-answers",
+					"content": "Questions that open to show their answers, beside a button."
+				},
+				{
+					"heading": "contact",
+					"content": "Your hours, email, phone and address beside a card that sends people to the right place by topic."
+				},
+				{
+					"heading": "newsletter-band",
+					"content": "An invitation to subscribe, beside the titles of recent issues."
+				},
+				{
+					"heading": "call-to-action",
+					"content": "A closing line and two buttons."
+				},
+				{
+					"heading": "forms",
+					"content": "Contact and Newsletter Band have buttons and links, not a form. To collect anything, put the form block of a plugin in their place."
+				}
+			],
+			"headings": [
+				{
+					"id": "questions-and-answers",
+					"content": "Questions and Answers"
+				},
+				{
+					"id": "contact",
+					"content": "Contact"
+				},
+				{
+					"id": "newsletter-band",
+					"content": "Newsletter Band"
+				},
+				{
+					"id": "call-to-action",
+					"content": "Call to Action"
+				},
+				{
+					"id": "forms",
+					"content": "Forms"
+				}
+			]
+		}
+	},
+	{
+		"title": "Set up the shop",
+		"description": "Add WooCommerce. The shop takes the design of your site.",
+		"url": "/shop/set-up/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: woocommerce install products"
+				},
+				{
+					"content": "Base Layr is tested with WooCommerce 11.4.1."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Plugins**, **Add Plugin**, search for WooCommerce, choose **Install Now**, then **Activate**."
+				},
+				{
+					"heading": "steps",
+					"content": "Follow or skip WooCommerce’s own setup, and add your products."
+				},
+				{
+					"heading": "steps",
+					"content": "Open your site. The header now has an account link and the cart, and your menu has the shop."
+				},
+				{
+					"heading": "steps",
+					"content": "Open the shop page. The products are beside the filters."
+				},
+				{
+					"heading": "steps",
+					"content": "The theme needs no settings for the shop. The cart, checkout and account pages stay out of a menu that lists your pages, because the header leads to them. Without WooCommerce none of this loads."
+				},
+				{
+					"heading": "next",
+					"content": "Open the shop to visitors."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "next",
+					"content": "Next"
+				}
+			]
+		}
+	},
+	{
+		"title": "Open the shop to visitors",
+		"description": "WooCommerce hides a new shop behind a Coming soon page. You see the shop as usual, visitors do not.",
+		"url": "/shop/open-to-visitors/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: coming soon live visibility"
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **WooCommerce**, **Settings**, **Site visibility**."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Live**."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save changes**."
+				},
+				{
+					"heading": "close-it-again",
+					"content": "Choose **Coming soon** and then **Save changes**."
+				},
+				{
+					"heading": "close-it-again",
+					"content": "A window asks you to confirm. Choose **Switch**."
+				},
+				{
+					"heading": "close-it-again",
+					"content": "The **Apply to store pages only** switch under **Coming soon** decides what is hidden. When it is on, visitors still see the rest of your site. When it is off, they see the **Coming soon** page everywhere. Set it before you save."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "close-it-again",
+					"content": "Close it again"
+				}
+			]
+		}
+	},
+	{
+		"title": "Make the shop your front page",
+		"description": "Show your products, or a page about them, first.",
+		"url": "/shop/shop-front-page/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: homepage store"
+				},
+				{
+					"heading": "the-list-of-products",
+					"content": "Go to **Settings**, **Reading** and choose **A static page**."
+				},
+				{
+					"heading": "the-list-of-products",
+					"content": "Pick **Shop** as **Homepage** and choose **Save Changes**."
+				},
+				{
+					"heading": "the-list-of-products",
+					"content": "Visitors get the shop page with its filters."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "Make a new page and add the **Shop Home Page** pattern from **Base Layr Shop**."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "Publish it and pick it as **Homepage** under **Settings**, **Reading**."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "It shows one product, your categories and your newest products."
+				}
+			],
+			"headings": [
+				{
+					"id": "the-list-of-products",
+					"content": "The list of products"
+				},
+				{
+					"id": "a-home-page-for-the-shop",
+					"content": "A home page for the shop"
+				}
+			]
+		}
+	},
+	{
+		"title": "Shop sections",
+		"description": "Add products, categories and reviews to any page, and know when each section shows.",
+		"url": "/shop/shop-sections/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: featured best sellers categories reviews sale"
+				},
+				{
+					"heading": "steps",
+					"content": "Open a page, choose the plus button, then **Patterns** and **Base Layr Shop**."
+				},
+				{
+					"heading": "steps",
+					"content": "Click a pattern. It fills itself from your shop."
+				},
+				{
+					"heading": "steps",
+					"content": "Change the headings and publish."
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "A section with nothing to show stays hidden from visitors. The editor always shows it."
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern      | What it shows                              | Shows when                                                                                           |\n| ------------ | ------------------------------------------ | ---------------------------------------------------------------------------------------------------- |\n| Product Hero | One product at full size, with add to cart | A product is listed in the shop and has no password. It takes the newest featured one, or the newest |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern           | What it shows          | Shows when                                        |\n| ----------------- | ---------------------- | ------------------------------------------------- |\n| Featured Products | Four featured products | A product is marked with the star in **Products** |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern      | What it shows           | Shows when                                     |\n| ------------ | ----------------------- | ---------------------------------------------- |\n| New Arrivals | The six newest products | Always. An empty shop says **No products yet** |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern      | What it shows           | Shows when                                             |\n| ------------ | ----------------------- | ------------------------------------------------------ |\n| Best Sellers | The four that sell most | A product in the shop, not out of stock, has been sold |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern     | What it shows        | Shows when           |\n| ----------- | -------------------- | -------------------- |\n| Sale Banner | Two products on sale | A product is on sale |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern          | What it shows            | Shows when                  |\n| ---------------- | ------------------------ | --------------------------- |\n| Customer Reviews | The three latest reviews | There is an approved review |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern          | What it shows        | Shows when                                                         |\n| ---------------- | -------------------- | ------------------------------------------------------------------ |\n| Shop by Category | A band of categories | A category has products. The default one counts once you rename it |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern       | What it shows                            | Shows when                                                         |\n| ------------- | ---------------------------------------- | ------------------------------------------------------------------ |\n| Category Grid | Your four largest categories as pictures | A category has products. The default one counts once you rename it |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern              | What it shows                | Shows when |\n| -------------------- | ---------------------------- | ---------- |\n| Shipping and Returns | Three promises and questions | Always     |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern        | What it shows                                   | Shows when                     |\n| -------------- | ----------------------------------------------- | ------------------------------ |\n| Shop Home Page | Product Hero, Shop by Category and New Arrivals | Each part follows its own rule |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "A hidden section shows by itself once there is something for it. If you replace its product block or add a block of your own to it, it always shows."
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "**Category Grid** picks the categories when you add it. If you have none yet, it shows your largest ones once you do, and the editor asks you to choose a category until then. To change a choice made when you added it, delete the pattern and add it again."
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "**Shipping and Returns** holds placeholders in square brackets, such as **Free over [amount]**. Put your own terms in their place before you publish. The section always shows, brackets and all."
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "To show another product in **Product Hero**, choose **Edit pattern**, open **Document Overview** and select **Product**. Choose **Edit selected product** in the toolbar, pick a product and choose **Done**."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "when-each-shows",
+					"content": "When each shows"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add a product filter",
+		"description": "Let shoppers filter by another attribute, such as size.",
+		"url": "/shop/filters/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: attribute size color"
+				},
+				{
+					"content": "The shop page has filters for category, price, rating, availability and your first three product attributes."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Appearance**, **Editor**, **Templates** and open **Product Catalog**."
+				},
+				{
+					"heading": "steps",
+					"content": "Open **Document Overview**, open **Group**, select **Shop Products** and choose **Edit pattern**."
+				},
+				{
+					"heading": "steps",
+					"content": "In **Document Overview**, open **Shop Products** and its first **Column**, and select **Product Filters**."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose the plus button at the end of the filters and pick the filter named after your attribute, such as **Size Filter**."
+				},
+				{
+					"heading": "steps",
+					"content": "The heading of the new filter is larger than the others. Click it, and under **Font Size** choose **Small**."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Save**."
+				},
+				{
+					"heading": "steps",
+					"content": "Use a wide window. In a narrow one the editor shows the filters as a button only."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "How the theme is built",
+		"description": "Where things are, and what writes what.",
+		"url": "/developers/structure/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: files scripts generated"
+				},
+				{
+					"content": "The folder is the theme: there is no bundler."
+				},
+				{
+					"heading": "generated-files",
+					"content": "Two scripts write part of the theme:"
+				},
+				{
+					"heading": "generated-files",
+					"content": "| Script                    | Writes                                                               |\n| ------------------------- | -------------------------------------------------------------------- |\n| `bin/build-theme-json.py` | `theme.json`, `styles/*.json`, `styles/colors/` and `styles/blocks/` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "generated-files",
+					"content": "| Script                  | Writes                                                                                                                                      |\n| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| `bin/build-patterns.py` | Every section pattern in `patterns/`, and the product cards in `patterns/hidden-shop-products.php` and `patterns/hidden-single-product.php` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "generated-files",
+					"content": "Do not edit those by hand. Change the script, then run `npm run build`, or both scripts with Python 3 and nothing else. The scripts do not delete files that they no longer write."
+				},
+				{
+					"heading": "generated-files",
+					"content": "Written by hand: `style.css`, `assets/css/`, `functions.php`, `inc/`, `templates/`, `parts/`, the rest of the two shop files, and the headers, footers, navigation overlay, component showcase and `hidden-*` patterns. `npm run test:generated` fails when a generated file differs from what the scripts write."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**A color, font, size, space or block style:** `bin/build-theme-json.py`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**The blocks on a page:** the pattern behind the template. Most templates are one line that points to a `hidden-*` pattern."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**A section pattern:** its function in `bin/build-patterns.py`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**What `theme.json` cannot express:** `style.css` and `assets/css/`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**PHP:** `functions.php`. Each function is only defined if it does not exist yet."
+				},
+				{
+					"heading": "colors",
+					"content": "Each color of a palette holds its light and dark value in one CSS `light-dark()` function. A style sets `settings.custom.colorScheme`, which `style.css` passes to `color-scheme`. The **Section, Inverted** style flips it, and everything inside follows."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "| File                  | What it holds                                                                                                                                                                                            |\n| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `inc/woocommerce.php` | Loaded with WooCommerce: theme support, the stylesheets, the templates for the account page and for a shop used as the homepage, hiding of empty shop sections, and a few additions to the account pages |",
+					"table": "table-1"
+				},
+				{
+					"heading": "woocommerce",
+					"content": "| File                     | What it holds                                                                                            |\n| ------------------------ | -------------------------------------------------------------------------------------------------------- |\n| `inc/no-woocommerce.php` | Loaded without it: takes the shop patterns and templates out, apart from templates the site owner edited |",
+					"table": "table-1"
+				},
+				{
+					"heading": "woocommerce",
+					"content": "| File                         | What it holds                                                      |\n| ---------------------------- | ------------------------------------------------------------------ |\n| `assets/css/woocommerce.css` | Header links, mini cart, notices and product blocks. On every page |",
+					"table": "table-1"
+				},
+				{
+					"heading": "woocommerce",
+					"content": "| File                                  | What it holds                                              |\n| ------------------------------------- | ---------------------------------------------------------- |\n| `assets/css/woocommerce-checkout.css` | Cart, checkout and order confirmation. On those pages only |",
+					"table": "table-1"
+				},
+				{
+					"heading": "woocommerce",
+					"content": "| File                                 | What it holds                                                                                                                                                            |\n| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| `assets/css/woocommerce-account.css` | The account, and the forms, tables and addresses WooCommerce prints there and on order pages. On the account, cart and checkout pages, and where an order can be tracked |",
+					"table": "table-1"
+				},
+				{
+					"heading": "woocommerce",
+					"content": "`templates/single-product.html` names the header and footer itself. WooCommerce wraps the rest of that template in a group, and the header has to stay outside it to stick to the top. In `patterns/hidden-single-product.php` the thumbnails come before the large picture. The other way around, the Tab key goes in circles between the two."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "The sections of the shop patterns that need something from the shop carry the class `base-layr-shop-section`. `inc/woocommerce.php` leaves such a section out while there is nothing for it. A section in which the site owner replaced the shop block, or added a block, always shows."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "`style.css` and `assets/css/` have no comments. These are the reasons a rule does not show:"
+				},
+				{
+					"heading": "stylesheets",
+					"content": "Shop selectors start with `:root` where they have to outrank a WooCommerce rule, whatever order the stylesheets load in."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "Core makes menu links inherit the color of the Navigation block. The color rules for hovered, focused and current links repeat `.wp-block-navigation-item__content` to outrank it. Other links inherit, so the block’s color settings work. Submenus are the exception: they have their own background, so when only the menu’s text color is set, their links use the `popover-foreground` color."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "Buttons and fields show focus with a shadow and keep a transparent outline. Forced-colors mode drops the shadow and paints the outline."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The logo and site title in the header take at most 40% of the row from 600px, and the title shows three lines at most, so that a long name leaves the search, account, cart and menu in reach."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "Below 960px the menu button comes last in the header, by `order`. `reading-flow` makes the Tab key follow, in the browsers that have it."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The header has no backdrop filter while the small-screen menu is open. A filter would confine the fixed sheet to the header’s box."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The indent of lists and the line of quotes are set here because `theme.json` can only say left or right, not the side reading starts from."
+				},
+				{
+					"heading": "checks",
+					"content": "The README lists the commands, the tests and how releases work."
+				}
+			],
+			"headings": [
+				{
+					"id": "generated-files",
+					"content": "Generated files"
+				},
+				{
+					"id": "where-to-look",
+					"content": "Where to look"
+				},
+				{
+					"id": "colors",
+					"content": "Colors"
+				},
+				{
+					"id": "woocommerce",
+					"content": "WooCommerce"
+				},
+				{
+					"id": "stylesheets",
+					"content": "Stylesheets"
+				},
+				{
+					"id": "checks",
+					"content": "Checks"
+				}
+			]
+		}
+	},
+	{
+		"title": "Make the zip",
+		"description": "Build base-layr.zip from the source code.",
+		"url": "/developers/make-the-zip/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: build archive release"
+				},
+				{
+					"content": "You need Node, `rsync` and `zip`."
+				},
+				{
+					"heading": "steps",
+					"content": "Copy the repository and open a terminal in its folder."
+				},
+				{
+					"heading": "steps",
+					"content": "Run:"
+				},
+				{
+					"heading": "steps",
+					"content": "Take `release/base-layr.zip`. The command lists the files in it."
+				},
+				{
+					"heading": "steps",
+					"content": "The zip leaves out what `.distignore` lists. Then install it."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Make a child theme",
+		"description": "Change Base Layr for one site, and keep getting its updates.",
+		"url": "/developers/child-theme/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: css functions override"
+				},
+				{
+					"content": "Styles, menus, templates and patterns can all be changed in the editor. Use a child theme to keep changes in files, or to add code."
+				},
+				{
+					"heading": "1-two-files",
+					"content": "Make a folder in `wp-content/themes/`, such as `harbor-weekly`, with a `style.css`:"
+				},
+				{
+					"heading": "1-two-files",
+					"content": "Base Layr loads its own stylesheet, but not yours. Add a `functions.php`:"
+				},
+				{
+					"heading": "1-two-files",
+					"content": "Activate it under **Appearance**, **Themes**. Base Layr must stay installed."
+				},
+				{
+					"heading": "2-settings",
+					"content": "Add a `theme.json` with only what you change. A list of presets replaces the whole list, so give every size. This makes the corners tighter:"
+				},
+				{
+					"heading": "2-settings",
+					"content": "A style that you pick in the editor comes after this file, so **Sharp** and **Round** bring their own corners."
+				},
+				{
+					"heading": "3-a-palette-of-your-own",
+					"content": "Copy a file from `styles/colors/` of Base Layr to `styles/` in the child theme under a new file name, such as `harbor.json`. Change its `title` and colors. It appears beside the other palettes. Colors are written as `light-dark(light, dark)`. The colors under `settings.custom.color` belong to the palette too: links, the focus ring and field edges."
+				},
+				{
+					"heading": "4-templates-parts-and-patterns",
+					"content": "A file with the same path wins over the one in Base Layr, such as `templates/page.html` or `parts/header.html`. A pattern wins when it has the same `Slug`: a copy of `patterns/newsletter.php` with the slug `base-layr/newsletter` replaces the newsletter band."
+				},
+				{
+					"heading": "4-templates-parts-and-patterns",
+					"content": "Change as few files as you can. A file that you copy no longer gets the fixes of Base Layr."
+				},
+				{
+					"heading": "5-php",
+					"content": "Each function in `functions.php` and `inc/` is only defined if it does not exist yet, and a child theme loads first. So you can write your own version under the same name."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "1-two-files",
+					"content": "1. Two files"
+				},
+				{
+					"id": "2-settings",
+					"content": "2. Settings"
+				},
+				{
+					"id": "3-a-palette-of-your-own",
+					"content": "3. A palette of your own"
+				},
+				{
+					"id": "4-templates-parts-and-patterns",
+					"content": "4. Templates, parts and patterns"
+				},
+				{
+					"id": "5-php",
+					"content": "5. PHP"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add a palette to the theme",
+		"description": "Add a gray or an accent color. For one site, use a child theme instead.",
+		"url": "/developers/new-palette/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: color json contrast"
+				},
+				{
+					"content": "A palette is a gray with an accent. Each new one is combined with all of the other kind."
+				},
+				{
+					"heading": "steps",
+					"content": "In `bin/build-theme-json.py`, add an entry to `ACCENTS`, or a gray to `BASES`. Every pair is the light side, then the dark side. An accent has these:"
+				},
+				{
+					"heading": "steps",
+					"content": "| Key     | Color    |\n| ------- | -------- |\n| `title` | Its name |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Key       | Color               |\n| --------- | ------------------- |\n| `primary` | The fill of buttons |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Key     | Color                                           |\n| ------- | ----------------------------------------------- |\n| `paper` | The text on that fill, one value for both sides |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Key    | Color                  |\n| ------ | ---------------------- |\n| `text` | Links and link buttons |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "| Key    | Color          |\n| ------ | -------------- |\n| `ring` | The focus ring |",
+					"table": "table-0"
+				},
+				{
+					"heading": "steps",
+					"content": "Delete the palette files, because they are numbered in order and a new entry renames others. Then build:"
+				},
+				{
+					"heading": "steps",
+					"content": "Check the contrast. This needs `npm install` and `npx playwright install chromium`, and no WordPress."
+				},
+				{
+					"heading": "steps",
+					"content": "Update the texts that list palettes."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add a style or a block style",
+		"description": "Extend what the editor offers. For one site, use a child theme instead.",
+		"url": "/developers/new-style/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: variation json"
+				},
+				{
+					"content": "Both are made in `bin/build-theme-json.py`."
+				},
+				{
+					"heading": "a-style",
+					"content": "A style sets light or dark and the corners."
+				},
+				{
+					"heading": "a-style",
+					"content": "Add corners to `CORNERS`, which writes a light and a dark style for each. For any other style, call `style()` with a file name, a title and its settings."
+				},
+				{
+					"heading": "a-style",
+					"content": "Run `npm run build`."
+				},
+				{
+					"heading": "a-style",
+					"content": "Run `npm run test:contrast`."
+				},
+				{
+					"heading": "a-block-style",
+					"content": "Call `variation()`, with a basic style before its variants. The editor lists block styles by file name, and the files are numbered in the order of the calls."
+				},
+				{
+					"heading": "a-block-style",
+					"content": "When numbers move, delete `styles/blocks/*.json`."
+				},
+				{
+					"heading": "a-block-style",
+					"content": "Run `npm run build`."
+				},
+				{
+					"heading": "a-block-style",
+					"content": "CSS that `theme.json` cannot hold goes in `style.css`."
+				}
+			],
+			"headings": [
+				{
+					"id": "a-style",
+					"content": "A style"
+				},
+				{
+					"id": "a-block-style",
+					"content": "A block style"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add a pattern to the theme",
+		"description": "Add a section that every site with the theme gets.",
+		"url": "/developers/new-pattern/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: php register"
+				},
+				{
+					"heading": "steps",
+					"content": "Write a function in `bin/build-patterns.py` with the blocks of `bin/block_markup.py`. Return `section_pattern()`, or `shop_pattern()` when it needs WooCommerce."
+				},
+				{
+					"heading": "steps",
+					"content": "Add the function to `PATTERNS`."
+				},
+				{
+					"heading": "steps",
+					"content": "Run `npm run build`."
+				},
+				{
+					"heading": "steps",
+					"content": "Run `npm run test:blocks` and `npm run test:layout`. Both need the test site."
+				},
+				{
+					"heading": "steps",
+					"content": "To write a pattern by hand instead, give it a name that starts with `hidden-`, `header` or `footer`, or add its name to the list in `bin/check-generated.sh`."
+				},
+				{
+					"heading": "steps",
+					"content": "WordPress caches the patterns of a theme by version. While you work, set `WP_DEVELOPMENT_MODE` to `theme`, or run `wp eval 'wp_get_theme()->delete_pattern_cache();'`."
+				},
+				{
+					"heading": "update-the-texts",
+					"content": "Some texts count or name what the theme holds: the description in `style.css`, the lists in `readme.txt`, these pages, and `accessibility.txt` once it is tested."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "update-the-texts",
+					"content": "Update the texts"
+				}
+			]
+		}
+	},
+	{
+		"title": "Changelog",
+		"description": "What changed in each version.",
+		"url": "/changelog/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: version release"
+				}
+			],
+			"headings": []
+		}
+	}
+]

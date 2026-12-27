@@ -1,0 +1,35 @@
+---
+title: "Accessibility"
+description: "What the theme does, what was tested, and what you need to do."
+path: "guides/accessibility"
+source: "docs/guides/accessibility.md"
+---
+
+Base Layr aims for WCAG 2.2 level AA. It is tested by its author with automated tools and a scripted keyboard. It has had no audit by a specialist and no screen reader testing, and it does not carry the accessibility-ready tag. [`accessibility.txt`](https://github.com/thomasguillot/base-layr/blob/main/accessibility.txt) holds the full statement: the method, the results and every known limitation.
+
+## What the theme does
+
+- A skip link to the main content.
+- A visible focus indicator on every element you can focus.
+- A sticky header that never covers the focused element.
+- Underlined links in text.
+- Named navigation and search landmarks.
+- Text contrast of 4.5:1 or more in every palette, in light and dark, and field edges of 3:1 or more.
+- Transitions only for visitors who have not asked for reduced motion.
+- Wide tables that scroll in their own box, which the keyboard can reach.
+
+## Limits to know
+
+- With an accent color in dark, the fill of the primary button is low against a muted panel. The button is identified by its label.
+- In browsers without the CSS property `reading-flow`, the Tab order in a narrow header does not quite follow the screen.
+- Only Chromium was tested, and Windows High Contrast was not.
+- Payment extensions bring fields of their own, which the theme does not style.
+
+## What is yours to do
+
+- Give each image a description in **Alternative text**.
+- Keep one main heading per page, and do not skip heading levels. A page with the **Page, No Title** template, and a static front page, print no title, so their content needs the main heading. The two heroes, Product Hero and Shop Home Page bring one. If another pattern comes first, set its first heading to level 1.
+- On a page with the **Pages** template, the title is the main heading. Set the heading of a hero on it to level 2.
+- Write link and button text that makes sense on its own.
+- Check the colors you choose yourself.
+- In the **Single Product** template, keep the thumbnails before the large picture. The other way around, the Tab key goes in circles.
