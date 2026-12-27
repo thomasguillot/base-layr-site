@@ -428,19 +428,15 @@
 				},
 				{
 					"heading": "if-your-header-has-no-icon",
-					"content": "Open **Header**. In the sidebar, under **Design**, click **Header** or **Header with a Button** again."
+					"content": "Open **Header** and click the search field. In **Header with a Button**, add a Search block where you want the icon."
 				},
 				{
 					"heading": "if-your-header-has-no-icon",
-					"content": "Your menu, logo and title are still there. Your own line of news, the button and other blocks you added are not, so put them back."
+					"content": "In the sidebar, open **Styles**, the half-filled circle, and choose **Icon**."
 				},
 				{
 					"heading": "if-your-header-has-no-icon",
 					"content": "Choose **Save**."
-				},
-				{
-					"heading": "if-your-header-has-no-icon",
-					"content": "It is not enough to choose the **Icon** style for the old field. That field is hidden on phones, and so is an icon made from it."
 				},
 				{
 					"heading": "if-your-header-has-no-icon",
@@ -859,10 +855,6 @@
 					"content": "You saved the header with an earlier version. Get the icon."
 				},
 				{
-					"heading": "there-is-no-search-on-phones",
-					"content": "The icon was made from the field of an earlier header, which is hidden on phones. Pick the design of the header again."
-				},
-				{
 					"heading": "the-search-shows-no-results-while-i-type",
 					"content": "The search box asks your site through the WordPress REST API. Some security plugins close it to visitors. Allow `wp/v2/search` in the plugin, and with WooCommerce `wc/store/v1/products`. Pressing Enter works either way."
 				},
@@ -935,10 +927,6 @@
 				{
 					"id": "my-header-has-a-search-field-not-an-icon",
 					"content": "My header has a search field, not an icon"
-				},
-				{
-					"id": "there-is-no-search-on-phones",
-					"content": "There is no search on phones"
 				},
 				{
 					"id": "the-search-shows-no-results-while-i-type",
@@ -2102,7 +2090,7 @@
 				},
 				{
 					"heading": "motion",
-					"content": "`assets/js/back-to-top.js` is a script module for the **Back to top** link. It loads only on pages whose footer has a link to `#` or `#top`: `base_layr_enqueue_back_to_top()` in `functions.php` looks for one. The browser makes its own jump first, so the address and the keyboard focus are as without the script. The script then covers the last two screens in the time `large`. A wheel, a touch or a key stops it. With less motion, only the jump is left."
+					"content": "`assets/js/back-to-top.js` is a script module for the **Back to top** link. It loads only on pages whose footer has a link to `#` or `#top`: `base_layr_enqueue_back_to_top()` in `functions.php` looks for one. The browser makes its own jump first, so the address is as without the script. The next press of the Tab key goes to the first link of the page. The script then covers the last two screens in the time `large`. A wheel, a touch or a key stops it. With less motion, only the jump is left."
 				},
 				{
 					"heading": "woocommerce",

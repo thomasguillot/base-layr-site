@@ -859,7 +859,7 @@ header:has(.wp-block-search.is-style-icon:not([class*="wp-block-hidden-"])) .bas
 	-webkit-line-clamp: 3;
 }
 
-.base-layr-header-search {
+.base-layr-header-search:not(.is-style-icon) {
 	flex: 0 10 220px;
 	min-width: 8rem;
 }
@@ -974,7 +974,7 @@ header:has(.wp-block-search.is-style-icon:not([class*="wp-block-hidden-"])) .bas
 		margin-inline-start: auto;
 	}
 
-	.base-layr-header-search {
+	.base-layr-header-search:not(.is-style-icon) {
 		display: none;
 	}
 

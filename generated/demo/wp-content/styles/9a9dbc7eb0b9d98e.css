@@ -303,6 +303,7 @@ html:has(.base-layr-search[data-scrollbar][open]) {
 
 .block-editor-block-list__block.is-style-icon:not(.is-selected) .wp-block-search__inside-wrapper {
 	width: 2.375rem !important;
+	min-width: 0 !important;
 	gap: 0;
 	padding: 0;
 	border: 0;
