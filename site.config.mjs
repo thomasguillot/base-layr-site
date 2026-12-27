@@ -3,10 +3,8 @@ import { defineSite } from 'documentation-site/config';
 // The name, the address, the tagline and the port are in family.json, which the other sites have too.
 export default defineSite( {
 	slug: 'base-layr',
-	kind: 'theme',
 	repository: 'https://github.com/thomasguillot/base-layr',
 	scheme: 'light',
-	icon: { color: '#171717', path: 'M9 7h4v14h10v4H9z' },
 	social: 'Base Layr: The parts of a product site, above cards with a schedule, an invoice and figures',
 	readers: 'For the people who fill the pages, and for those who build on the theme.',
 	alone: 'It works without WooCommerce, and has a shop when it is there.',
