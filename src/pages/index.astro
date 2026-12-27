@@ -1,0 +1,23 @@
+---
+import '../../generated/styles/choices.css';
+import ThemeHome from 'documentation-site/components/ThemeHome.astro';
+import { choices, product, site } from 'documentation-site/site';
+import stage from '../stage.css?raw';
+
+const patterns = product.patterns.filter( ( { categories } ) => categories.includes( site.slug ) );
+const figures: [ number, string ][] = [
+	[ patterns.length, 'patterns for pages and shops' ],
+	[ choices!.styles.length, 'styles' ],
+	[ choices!.palettes.length, 'palettes' ],
+];
+---
+
+<ThemeHome title="The parts of a product site" page="a theme for software products and small shops" description="Base Layr is a WordPress theme for small software products and small shops, with patterns for heroes, features, pricing, changelogs and a store." figures={ figures } layout={ stage } alt="Cards made with the theme: the jobs of a day with their status, a paid invoice, a sum for the month and two notices.">
+	Base Layr is a WordPress theme for people who sell a small software product, a service or a few goods. It has the sections such a site needs, ready to fill in, in a plain design that takes your color.
+	<Fragment slot="facts">
+		<div><h3>Plain on purpose</h3><p>It starts in black, white and gray. Pick a palette, or give the buttons the color of your brand, and every pattern follows. <a href="/styles/your-own-color/">Use your own color</a></p></div>
+		<div><h3>With a shop</h3><p>Add WooCommerce, and the shop, product, cart, checkout and account pages take the same design. The theme needs no settings for it. <a href="/shop/set-up/">Set up the shop</a></p></div>
+		<div><h3>Easy to read</h3><p>Text has a contrast of 4.5:1 or more in every palette, in light and dark. <a href="/guides/accessibility/">What was tested</a></p></div>
+		<div><h3>Yours to change</h3><p>Sections can move, change or go, one by one. <a href="/patterns/change-a-pattern/">Change a pattern</a></p></div>
+	</Fragment>
+</ThemeHome>
