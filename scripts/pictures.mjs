@@ -24,11 +24,10 @@ writeFileSync( join( release, 'style.css' ), readFileSync( join( release, 'style
 const zip = join( work, 'zip/base-layr.zip' );
 execFileSync( 'zip', [ '-rqX', zip, 'base-layr' ], { cwd: join( work, 'zip' ) } );
 
-// The logo that a person uploads. It has no words, because the title of the site is beside it.
+// The logo that a person uploads: the mark of this website. Only the pictures of pages about the logo show it.
 const assets = join( work, 'assets' );
 mkdirSync( assets );
-const wave = ( y ) => `<path d="M8 ${ y }q22-18 44 0t44 0t44 0t44 0" fill="none" stroke="#2a7f8f" stroke-width="10" stroke-linecap="round"/>`;
-await sharp( Buffer.from( `<svg xmlns="http://www.w3.org/2000/svg" width="192" height="72">${ wave( 22 ) }${ wave( 50 ) }</svg>` ) ).png().toFile( join( assets, 'base-layr-logo.png' ) );
+await sharp( join( root, 'mark.svg' ), { density: 72 * 16 } ).png().toFile( join( assets, 'base-layr-logo.png' ) );
 
 const activate = { step: 'activateTheme', themeFolderName: 'base-layr' };
 const php = ( code ) => ( { step: 'runPHP', code: '<?php require "/wordpress/wp-load.php"; ' + code } );
@@ -430,12 +429,24 @@ async function editors() {
 		return clip( page, 640, 64, 640, 532 );
 	} ) );
 
+	const resetHeader = () => change( ( page, rest ) => rest( '/wp/v2/template-parts/base-layr//header?force=true', 'DELETE' ).catch( () => {} ) );
+	/** Saves the header with another Site Logo block, or with none. In the editor the block draws a gray box when there is no logo. */
+	const logoBlock = ( block ) => change( async ( page, rest ) => {
+		const { content } = await rest( '/wp/v2/template-parts/base-layr//header?context=edit' );
+		await rest( '/wp/v2/template-parts/base-layr//header', 'POST', { content: content.raw.replace( /<!-- wp:site-logo[^>]*\/-->/, block ) } );
+	} );
+	// Without a width, a square logo leaves a gap in the editor that the site does not have. 36 is the height it has there.
+	const LOGO = '<!-- wp:site-logo {"width":36} /-->';
+
 	await logo( true );
+	await logoBlock( LOGO );
 	await picture( 'name-and-logo-1', () => admin( async ( page ) => {
 		await editor( page, '/wp-admin/site-editor.php?p=/identity' );
 		await pause( page, 3000 );
 		return clip( page, 300, 16, 964, 540 );
 	} ) );
+	await logo( false );
+	await logoBlock( '' );
 	await picture( 'templates-1', () => admin( async ( page ) => {
 		await editor( page, '/wp-admin/site-editor.php?p=/template' );
 		await pause( page, 8000 );
@@ -448,6 +459,9 @@ async function editors() {
 		await pause( page, 5000 );
 		return side;
 	};
+	await resetHeader();
+	await logo( true );
+	await logoBlock( LOGO );
 	await picture( 'header-1', () => admin( async ( page ) => {
 		const side = await part( page, 'header' );
 		await side.getByRole( 'option', { name: 'Header with a Button' } ).hover();
@@ -457,11 +471,18 @@ async function editors() {
 	await picture( 'logo-size-1', () => admin( async ( page ) => {
 		await part( page, 'header' );
 		await select( page, 'core/site-logo' );
+		// Twice the height a logo has without a width, so that the change is easy to see.
+		await page.evaluate( () => {
+			const store = window.wp.data.select( 'core/block-editor' );
+			window.wp.data.dispatch( 'core/block-editor' ).updateBlockAttributes( store.getSelectedBlockClientId(), { width: 72 } );
+		} );
 		const side = await sidebar( page, 'Block' );
 		await pause( page, 1500 );
 		const end = await side.getByText( 'Image width' ).boundingBox();
 		return clip( page, 0, 64, 1440, Math.ceil( end.y ) + 72 - 64 );
 	}, 640, 1440 ) );
+	await resetHeader();
+	await logo( false );
 	await picture( 'footer-1', () => admin( async ( page ) => {
 		await part( page, 'footer' );
 		return clip( page, 0, 64, 1440, 516 );
@@ -483,14 +504,16 @@ async function editors() {
 		} );
 		await pause( page, 2000 );
 	} );
-	const resetHeader = () => change( ( page, rest ) => rest( '/wp/v2/template-parts/base-layr//header?force=true', 'DELETE' ).catch( () => {} ) );
 	if ( [ 'header-2', 'reset-1' ].some( wanted ) ) {
 		await changeHeader();
+		await logo( true );
 		await picture( 'header-2', () => guest( async ( page ) => {
 			await show( page, '/' );
 			const box = await page.locator( 'header' ).first().boundingBox();
 			return clip( page, 0, 0, DESKTOP, Math.ceil( box.height ) );
 		} ) );
+		await logo( false );
+		await logoBlock( '' );
 		await picture( 'reset-1', () => admin( async ( page ) => {
 			await editor( page, '/wp-admin/site-editor.php?p=/pattern&postType=wp_template_part' );
 			await pause( page, 5000 );
@@ -503,6 +526,7 @@ async function editors() {
 		} ) );
 		await resetHeader();
 	}
+	await logoBlock( '' );
 	await picture( 'light-and-dark-1', () => admin( async ( page ) => {
 		await editor( page, '/wp-admin/site-editor.php?p=/styles' );
 		await page.getByRole( 'button', { name: 'Browse styles' } ).click();
@@ -531,7 +555,7 @@ async function editors() {
 		await pause( page, 1500 );
 		return clip( page, 0, 16, 680, 680 );
 	} ) );
-	await logo( false );
+	await resetHeader();
 }
 
 async function shop() {
