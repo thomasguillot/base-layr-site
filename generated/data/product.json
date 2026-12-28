@@ -234,7 +234,7 @@
 		{
 			"slug": "page-services",
 			"title": "Services Page",
-			"description": "A page for what you do: three services, each beside a picture, the steps from the first call to the last day, questions and a closing call to action. The drawings are placeholders: select one and choose Replace.",
+			"description": "A page for what you do: three services, each beside a picture, the steps from the first call to the last day, questions and a closing call to action. The pictures are placeholders: select one and choose Replace.",
 			"categories": [
 				"base-layr"
 			],
@@ -243,7 +243,7 @@
 		{
 			"slug": "page-work",
 			"title": "Work Page",
-			"description": "A page for your projects: three of them with large pictures, a quote on an inverted section, a picture beside a few words and a closing call to action. The drawings are placeholders: select one and choose Replace.",
+			"description": "A page for your projects: three of them with large pictures, a quote on an inverted section, a picture beside a few words and a closing call to action. The pictures are placeholders: select one and choose Replace.",
 			"categories": [
 				"base-layr"
 			],
@@ -263,7 +263,7 @@
 		{
 			"slug": "selected-work",
 			"title": "Selected Work",
-			"description": "Three projects with large pictures: one across the whole width, then two of different shapes. The drawings are placeholders: select one and choose Replace.",
+			"description": "Three projects with large pictures: one across the whole width, then two of different shapes. The pictures are placeholders: select one and choose Replace.",
 			"categories": [
 				"base-layr",
 				"portfolio",
@@ -462,7 +462,7 @@
 		{
 			"slug": "text-picture",
 			"title": "Text and Picture",
-			"description": "A heading, a paragraph and a button beside a large picture. The drawing is a placeholder: select it and choose Replace. Show media on left puts the picture on the other side.",
+			"description": "A heading, a paragraph and a button beside a large picture. The picture is a placeholder: select it and choose Replace. Show media on left puts the picture on the other side.",
 			"categories": [
 				"base-layr",
 				"about",
@@ -499,7 +499,7 @@
 			"version": "1.1.0",
 			"changes": [
 				"A new page offers full pages to start from, such as Home Page, About Page, Services Page, Work Page, Pricing Page, Contact Page and Event Page.",
-				"New patterns: Text and Picture, Steps, Selected Work and Latest Posts. Their pictures are drawings that follow light and dark, until you replace them with your own.",
+				"New patterns: Text and Picture, Steps, Selected Work and Latest Posts. Their pictures show made-up work, such as a book, a poster and business cards, and follow light and dark, until you replace them with your own.",
 				"The button of Latest Posts finds the page of your posts by itself, and does not show while there is none.",
 				"A shop has six home pages to start from: Shop Home Page, which leads with one product and a button to its page, and Story, Index, Letter, Price List and Newest Largest.",
 				"Category Grid fills its row when your shop has fewer than four categories.",

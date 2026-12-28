@@ -130,7 +130,11 @@
 				},
 				{
 					"heading": "the-quick-way",
-					"content": "Type a title, such as Home, and change the text. Give each button a link."
+					"content": "Type a title, such as Home, above the pattern. It names the page for you, and visitors do not see it. You do not need another template."
+				},
+				{
+					"heading": "the-quick-way",
+					"content": "Change the text. Give each button a link."
 				},
 				{
 					"heading": "the-quick-way",
@@ -138,7 +142,7 @@
 				},
 				{
 					"heading": "the-quick-way",
-					"content": "Home Page is a whole page with its own main heading, so no page title shows above it. If the window does not open, you find it in the list of patterns under **Base Layr**."
+					"content": "Home Page is a whole page with its own main heading. If the window does not open, you find it in the list of patterns under **Base Layr**."
 				},
 				{
 					"heading": "section-by-section",
@@ -302,7 +306,13 @@
 					"content": "Keywords: heading no title template"
 				},
 				{
-					"content": "A page that opens with a full-width section shows no title when that section has a heading of its own, such as a hero, Team Grid or Pricing Cards. You do nothing for it. The page still uses your **Pages** template, with what you changed there, and the editor still shows the title, so that you can name the page."
+					"content": "You do not need **Page, No Title** for a page from the window **Choose a pattern**. The editor still shows the title above the pattern, because that is the place to name the page. Visitors do not see it: the pattern has a heading of its own."
+				},
+				{
+					"content": "This goes for every page in that window, also those for a shop, while the pattern comes first on the page and keeps its heading. Only **Shop Home Page** shows the title while WooCommerce is turned off."
+				},
+				{
+					"content": "It also goes for a page of your own that opens with a full-width section with a heading, such as a hero, Team Grid or Pricing Cards. The page still uses your **Pages** template, with what you changed there."
 				},
 				{
 					"content": "When the heading of the section is level 1, it is the main heading of the page."
@@ -1489,7 +1499,11 @@
 				},
 				{
 					"heading": "full-pages",
-					"content": "A new page opens the window **Choose a pattern**. Click a page to start from it. They are under **Base Layr** in the list of patterns too."
+					"content": "A new page opens the window **Choose a pattern**. Click a page to start from it. The editor still shows the title of the page above the pattern. Visitors do not see it, so leave the template as it is."
+				},
+				{
+					"heading": "full-pages",
+					"content": "These pages are under **Base Layr** in the list of patterns too."
 				},
 				{
 					"heading": "full-pages",
@@ -1528,7 +1542,7 @@
 				},
 				{
 					"heading": "full-pages",
-					"content": "Services Page and Work Page hold gray drawings. Put your pictures in their place."
+					"content": "Services Page and Work Page hold gray placeholder pictures. Put your pictures in their place."
 				},
 				{
 					"heading": "full-pages",
@@ -1536,7 +1550,7 @@
 				},
 				{
 					"heading": "full-pages",
-					"content": "Each of these pages brings the main heading of the page, so no page title shows above it. Home Page makes a good front page."
+					"content": "Each of these pages brings the main heading of the page. Home Page makes a good front page."
 				},
 				{
 					"heading": "full-pages",
@@ -1578,7 +1592,7 @@
 				},
 				{
 					"heading": "change-the-words-and-links",
-					"content": "The names, prices, numbers and addresses are made up. Replace all of them. A gray drawing holds the place for a picture of yours."
+					"content": "The names, prices, numbers and addresses are made up. Replace all of them. A gray picture holds the place for a picture of yours."
 				},
 				{
 					"heading": "move-add-or-remove-blocks",
@@ -1707,10 +1721,10 @@
 		"structuredData": {
 			"contents": [
 				{
-					"content": "Keywords: image photo text and picture selected work portfolio projects latest posts replace drawing placeholder"
+					"content": "Keywords: image photo text and picture selected work portfolio projects latest posts replace placeholder mockup"
 				},
 				{
-					"content": "The pictures in these patterns are gray drawings that hold the place for yours. They are part of the theme and follow light and dark."
+					"content": "The pictures in these patterns hold the place for yours. They show the made-up work of a design studio, are part of the theme and follow light and dark. The words in them are in English only."
 				},
 				{
 					"heading": "text-and-picture",
@@ -1758,7 +1772,7 @@
 				},
 				{
 					"heading": "put-your-picture-in",
-					"content": "Click the drawing."
+					"content": "Click the picture."
 				},
 				{
 					"heading": "put-your-picture-in",
@@ -1770,7 +1784,7 @@
 				},
 				{
 					"heading": "put-your-picture-in",
-					"content": "The picture is cropped to the shape of the drawing. A drawing that you leave in is described as a placeholder to people who use a screen reader, so replace all of them before you publish."
+					"content": "The picture is cropped to the shape of the placeholder. One that you leave in is described as a placeholder to people who use a screen reader, so replace all of them before you publish. Do not choose **Upload to Media Library** for a placeholder: the copy no longer follows light and dark on a colored section."
 				}
 			],
 			"headings": [
@@ -2112,6 +2126,10 @@
 				},
 				{
 					"heading": "a-home-page-for-the-shop",
+					"content": "Type a title above the pattern, such as Shop home. Only you see it there, so keep the template that is set."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
 					"content": "Change the words. Put your own in place of those in square brackets."
 				},
 				{
@@ -2166,7 +2184,7 @@
 				},
 				{
 					"heading": "a-home-page-for-the-shop",
-					"content": "All six bring the main heading of the page, so no page title shows above it. Shop Home Page needs a product to lead with. It has none in a shop without products, or when its product becomes private, a draft or goes to the trash. Then the page title is the main heading for screen readers. As your homepage it has no main heading then, until you publish the product or pick another one as below."
+					"content": "All six bring the main heading of the page. Shop Home Page needs a product to lead with. It has none in a shop without products, or when its product becomes private, a draft or goes to the trash. Then the page title is the main heading for screen readers. As your homepage it has no main heading then, until you publish the product or pick another one as below."
 				},
 				{
 					"heading": "a-home-page-for-the-shop",
@@ -2447,7 +2465,7 @@
 				},
 				{
 					"heading": "where-to-look",
-					"content": "**A drawing in a pattern:** `assets/pictures/`."
+					"content": "**A picture in a pattern:** `assets/pictures/`, made by `bin/pictures/`."
 				},
 				{
 					"heading": "where-to-look",
@@ -2517,8 +2535,47 @@
 					"content": "`assets/js/back-to-top.js` is a script module for the **Back to top** link. It loads only on pages whose footer has a link to `#` or `#top`: `base_layr_enqueue_back_to_top()` in `functions.php` looks for one. The browser makes its own jump first, so the address is as without the script. The next press of the Tab key goes to the first link of the page. The script then covers the last two screens in the time `large`. A wheel, a touch or a key stops it. With less motion, only the jump is left."
 				},
 				{
-					"heading": "drawings",
-					"content": "The patterns with pictures use the SVG files in `assets/pictures/`. Each is drawn in one middle gray, `#808080`, at different strengths and without a background, so it takes its tone from what is behind it: dark on light, and light on dark. A shape in front is cut out of the ones behind it with a mask, or they would show through. The small picture mark in the corner says that the drawing is a placeholder."
+					"heading": "pictures-in-patterns",
+					"content": "The patterns with pictures use the AVIF files in `assets/pictures/`: made-up work of a design studio, in gray."
+				},
+				{
+					"heading": "pictures-in-patterns",
+					"content": "Each file holds two scenes, one by day and one by evening. The pixels are partly transparent, and mixed so that the day shows on white and the evening on the background of the style Dark. A rule in `style.css` puts one of these two behind the picture, whatever color the section or the palette has. It follows `color-scheme`, so a picture in an inverted section switches too. The two colors are values and not presets, because any other color would show a mix of both scenes. When you replace a picture, its address changes and the rule no longer applies."
+				},
+				{
+					"heading": "pictures-in-patterns",
+					"content": "Outside the theme, such as in a feed reader or on paper, the picture shows on whatever is behind it. White gives the day and black the evening."
+				},
+				{
+					"heading": "pictures-in-patterns",
+					"content": "`bin/pictures/` makes the files:"
+				},
+				{
+					"heading": "pictures-in-patterns",
+					"content": "| File         | What it holds                                                          |\n| ------------ | ---------------------------------------------------------------------- |\n| `scenes.mjs` | What is in each picture, the light, the camera and the printed artwork |",
+					"table": "table-2"
+				},
+				{
+					"heading": "pictures-in-patterns",
+					"content": "| File          | What it holds                                            |\n| ------------- | -------------------------------------------------------- |\n| `tracer.glsl` | The program for the graphics card that follows the light |",
+					"table": "table-2"
+				},
+				{
+					"heading": "pictures-in-patterns",
+					"content": "| File         | What it holds                                                         |\n| ------------ | --------------------------------------------------------------------- |\n| `render.mjs` | Renders both scenes, puts them into one file and keeps it below 56 KB |",
+					"table": "table-2"
+				},
+				{
+					"heading": "pictures-in-patterns",
+					"content": "It needs the Chromium that `npx playwright install chromium` installs, a graphics card and `avifenc` of libavif. A picture takes one to five minutes. With `--quick` it takes seconds, comes out small and rough, and goes to a temporary folder:"
+				},
+				{
+					"heading": "pictures-in-patterns",
+					"content": "The words in a picture are part of it and cannot be translated, so keep them few."
+				},
+				{
+					"heading": "pictures-in-patterns",
+					"content": "The SVG files in the same folder are the drawings of the first release of 1.1.0, before these pictures replaced them. No pattern uses them, but pages made with that release point to them, so they stay."
 				},
 				{
 					"heading": "latest-posts",
@@ -2531,17 +2588,17 @@
 				{
 					"heading": "page-titles",
 					"content": "| The section           | The title    |\n| --------------------- | ------------ |\n| Has a level 1 heading | Is taken out |",
-					"table": "table-2"
+					"table": "table-3"
 				},
 				{
 					"heading": "page-titles",
 					"content": "| The section                   | The title                                                                       |\n| ----------------------------- | ------------------------------------------------------------------------------- |\n| Starts with a level 2 heading | Gets the class `screen-reader-text` and loses its link, if it is level 1 itself |",
-					"table": "table-2"
+					"table": "table-3"
 				},
 				{
 					"heading": "page-titles",
 					"content": "| The section | The title |\n| ----------- | --------- |\n| Has neither | Stays     |",
-					"table": "table-2"
+					"table": "table-3"
 				},
 				{
 					"heading": "page-titles",
@@ -2562,32 +2619,32 @@
 				{
 					"heading": "woocommerce",
 					"content": "| File                  | What it holds                                                                                                                                                                                            |\n| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `inc/woocommerce.php` | Loaded with WooCommerce: theme support, the stylesheets, the templates for the account page and for a shop used as the homepage, hiding of empty shop sections, and a few additions to the account pages |",
-					"table": "table-3"
+					"table": "table-4"
 				},
 				{
 					"heading": "woocommerce",
 					"content": "| File                     | What it holds                                                                                                                                                            |\n| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| `inc/no-woocommerce.php` | Loaded without it: takes the shop patterns and templates out, apart from templates the site owner edited, and the shop sections and lists of products out of saved pages |",
-					"table": "table-3"
+					"table": "table-4"
 				},
 				{
 					"heading": "woocommerce",
 					"content": "| File                    | What it holds                                                                                   |\n| ----------------------- | ----------------------------------------------------------------------------------------------- |\n| `inc/shop-sections.php` | Always loaded: tells a shop section as the pattern made it from one that the site owner changed |",
-					"table": "table-3"
+					"table": "table-4"
 				},
 				{
 					"heading": "woocommerce",
 					"content": "| File                         | What it holds                                                                              |\n| ---------------------------- | ------------------------------------------------------------------------------------------ |\n| `assets/css/woocommerce.css` | Account and cart links in the header, mini cart, notices and product blocks. On every page |",
-					"table": "table-3"
+					"table": "table-4"
 				},
 				{
 					"heading": "woocommerce",
 					"content": "| File                                  | What it holds                                              |\n| ------------------------------------- | ---------------------------------------------------------- |\n| `assets/css/woocommerce-checkout.css` | Cart, checkout and order confirmation. On those pages only |",
-					"table": "table-3"
+					"table": "table-4"
 				},
 				{
 					"heading": "woocommerce",
 					"content": "| File                                 | What it holds                                                                                                                                                            |\n| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| `assets/css/woocommerce-account.css` | The account, and the forms, tables and addresses WooCommerce prints there and on order pages. On the account, cart and checkout pages, and where an order can be tracked |",
-					"table": "table-3"
+					"table": "table-4"
 				},
 				{
 					"heading": "woocommerce",
@@ -2716,8 +2773,8 @@
 					"content": "Motion"
 				},
 				{
-					"id": "drawings",
-					"content": "Drawings"
+					"id": "pictures-in-patterns",
+					"content": "Pictures in patterns"
 				},
 				{
 					"id": "latest-posts",

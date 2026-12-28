@@ -75,7 +75,7 @@ export default defineSite( {
 				{ text: 'Change a pattern', href: '/patterns/change-a-pattern/', doc: 'patterns/change-a-pattern.md', keywords: 'text image move remove' },
 				{ text: 'Openings', href: '/patterns/openings/', doc: 'patterns/openings.md', keywords: 'hero centered split' },
 				{ text: 'What you offer', href: '/patterns/offer/', doc: 'patterns/offer.md', keywords: 'bento features steps process pricing comparison changelog' },
-				{ text: 'Pictures and posts', href: '/patterns/pictures/', doc: 'patterns/pictures.md', keywords: 'image photo text and picture selected work portfolio projects latest posts replace drawing placeholder' },
+				{ text: 'Pictures and posts', href: '/patterns/pictures/', doc: 'patterns/pictures.md', keywords: 'image photo text and picture selected work portfolio projects latest posts replace placeholder mockup' },
 				{ text: 'Why to trust you', href: '/patterns/trust/', doc: 'patterns/trust.md', keywords: 'stats testimonials team logos' },
 				{ text: 'Contact and sign-up', href: '/patterns/contact/', doc: 'patterns/contact.md', keywords: 'faq newsletter call to action' },
 				{ text: 'Change event dates', href: '/patterns/event-page/', doc: 'patterns/event-page.md', keywords: 'event page date add remove cross out sold out tickets play workshop market open day' },
