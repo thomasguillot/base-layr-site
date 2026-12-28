@@ -403,10 +403,16 @@ async function editors() {
 	} ) );
 	await picture( 'pictures-5', () => admin( async ( page ) => {
 		await withPattern( page, 'Text and Picture', 'Services', { search: true } );
+		// The editor leaves an empty line in the text while this block is selected, so the picture goes left and the text stays out of the crop.
+		await select( page, 'core/media-text' );
+		await page.evaluate( () => {
+			const store = window.wp.data.select( 'core/block-editor' );
+			window.wp.data.dispatch( 'core/block-editor' ).updateBlockAttributes( store.getSelectedBlockClientId(), { mediaPosition: 'left' } );
+		} );
 		await canvas( page ).locator( '.wp-block-media-text img' ).click();
 		await page.mouse.move( 1270, 890 );
 		await pause( page, 3000 );
-		return around( page, toolbar( page ), canvas( page ).locator( '.wp-block-media-text' ) );
+		return around( page, toolbar( page ), canvas( page ).locator( '.wp-block-media-text__media' ) );
 	} ) );
 	await picture( 'page-title-1', () => admin( async ( page ) => {
 		await editor( page, '/wp-admin/post-new.php?post_type=page' );

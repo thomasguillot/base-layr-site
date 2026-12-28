@@ -70,7 +70,7 @@ Spacefast is the host. `sf` is its command line tool: `npx spacefast`, signed in
 
    ```sh
    cd dist
-   sf publish . --prebuilt --team thomasguillot --slug base-layr-wp --name "Base Layr" --access private --spa false --message "Base Layr 1.0.2" --no-open --wait --yes
+   sf publish . --prebuilt --team thomasguillot --slug base-layr-wp --name "Base Layr" --access private --spa false --message "First version of the site" --no-open --wait --yes
    ```
 
 3. The first time, before the Space is public, turn off everything that Spacefast adds to the pages. The footer says that the site does not track, and Stats sets cookies. Call `updateSpace` of the Spacefast API, or the tool of that name in its MCP server, with the id of the Space:
