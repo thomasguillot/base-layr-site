@@ -17,7 +17,9 @@ export default defineSite( {
 	sources: {
 		'base-layr': { repository: 'https://github.com/thomasguillot/base-layr.git' },
 	},
-	demos: [ { href: '/demo/', blueprint: 'blueprint.json' } ],
+	demos: [ { blueprint: 'blueprint.json' }, { blueprint: 'blueprint-shop.json', text: 'Try it with a shop' } ],
+	// The static copy of the demo was under /demo/.
+	moved: { '/demo': '/', '/demo/*': '/' },
 	// What the home page shows of the theme: live parts, and patterns as pictures with the most useful first.
 	parts: {
 		stage: [ { pattern: 'hero', select: [ '.is-style-frame' ] } ],

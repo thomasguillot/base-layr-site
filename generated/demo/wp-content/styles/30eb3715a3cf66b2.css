@@ -1,8 +1,0 @@
-
-:root :where(.wp-block-search.is-style-icon--3 .wp-block-search__button){background-color:transparent;color:inherit;}:root :where(.wp-block-search.is-style-icon--3 .wp-block-search__button:hover){background-color:var(--wp--custom--color--ghost-hover);color:var(--wp--preset--color--accent-foreground);}
-:root :where(p.is-style-muted--5){color: var(--wp--preset--color--muted-foreground);font-size: var(--wp--preset--font-size--sm);line-height: 1.5;}
-:root :where(.wp-block-separator.is-style-dashed--6){border-top-style:dashed;}
-:root :where(p.is-style-muted--7){color: var(--wp--preset--color--muted-foreground);font-size: var(--wp--preset--font-size--sm);line-height: 1.5;}
-:root :where(p.is-style-muted--8){color: var(--wp--preset--color--muted-foreground);font-size: var(--wp--preset--font-size--sm);line-height: 1.5;}
-:root :where(p.is-style-muted--9){color: var(--wp--preset--color--muted-foreground);font-size: var(--wp--preset--font-size--sm);line-height: 1.5;}
-/*# sourceURL=block-style-variation-styles-inline-css */
