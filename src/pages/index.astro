@@ -4,7 +4,8 @@ import ThemeHome from 'documentation-site/components/ThemeHome.astro';
 import { choices, product, site } from 'documentation-site/site';
 import stage from '../stage.css?raw';
 
-const patterns = product.patterns.filter( ( { categories } ) => categories.includes( site.slug ) );
+// Shop patterns have a category of their own.
+const patterns = product.patterns.filter( ( { categories } ) => categories.some( ( category: string ) => category === site.slug || category === site.slug + '-shop' ) );
 const figures: [ number, string ][] = [
 	[ patterns.length, 'patterns for pages and shops' ],
 	[ choices!.styles.length, 'styles' ],

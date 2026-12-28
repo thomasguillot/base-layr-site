@@ -10,15 +10,7 @@
 				},
 				{
 					"heading": "try-it-first",
-					"content": "Both links open a made-up web studio in your browser, without installing anything. Nothing you do there is kept."
-				},
-				{
-					"heading": "try-it-first",
-					"content": "Base Layr"
-				},
-				{
-					"heading": "try-it-first",
-					"content": "Base Layr with a shop, with WooCommerce and twelve products. It takes longer to start."
+					"content": "Try Base Layr in WordPress. It opens WordPress Playground, another website, with a made-up web agency and its shop. There is nothing to install."
 				},
 				{
 					"heading": "before-you-start",
@@ -133,40 +125,56 @@
 					"content": "Keywords: homepage static page patterns"
 				},
 				{
-					"heading": "steps",
-					"content": "Go to **Pages**, **Add Page** and type a title, such as Home."
+					"heading": "the-quick-way",
+					"content": "Go to **Pages**, **Add Page**. In the window **Choose a pattern**, click **Home Page**."
 				},
 				{
-					"heading": "steps",
+					"heading": "the-quick-way",
+					"content": "Type a title, such as Home, and change the text. Give each button a link."
+				},
+				{
+					"heading": "the-quick-way",
+					"content": "Choose **Publish**, then **Publish** again, and set the page as your homepage as in steps 7 and 8 below."
+				},
+				{
+					"heading": "the-quick-way",
+					"content": "Home Page is a whole page with its own main heading, so no page title shows above it. If the window does not open, you find it in the list of patterns under **Base Layr**."
+				},
+				{
+					"heading": "section-by-section",
+					"content": "Go to **Pages**, **Add Page**, close the window **Choose a pattern** and type a title, such as Home."
+				},
+				{
+					"heading": "section-by-section",
 					"content": "Choose the plus button at the top of the editor, then **Patterns** and **Base Layr**. The patterns show as small previews."
 				},
 				{
-					"heading": "steps",
+					"heading": "section-by-section",
 					"content": "Click **Hero, Centered** or **Hero, Split**. It appears on the page."
 				},
 				{
-					"heading": "steps",
-					"content": "Add more sections under it from the same list. See the patterns."
+					"heading": "section-by-section",
+					"content": "Add more sections under it from the same list, such as **Selected Work** or **Latest Posts**. See the patterns."
 				},
 				{
-					"heading": "steps",
+					"heading": "section-by-section",
 					"content": "Change the text. The words, names and prices are examples. Give each button a link."
 				},
 				{
-					"heading": "steps",
+					"heading": "section-by-section",
 					"content": "Choose **Publish**, then **Publish** again."
 				},
 				{
-					"heading": "steps",
+					"heading": "section-by-section",
 					"content": "Go to **Settings**, **Reading**. Under **Your homepage displays**, choose **A static page**, pick your page as **Homepage** and choose **Save Changes**."
 				},
 				{
-					"heading": "steps",
+					"heading": "section-by-section",
 					"content": "Open your site. Your page is the front page, with no page title above it."
 				},
 				{
-					"heading": "steps",
-					"content": "The front page never shows a page title, so start it with a heading. The two heroes bring one."
+					"heading": "section-by-section",
+					"content": "The front page never shows a page title, so start it with a heading. The two heroes and Home Page bring one."
 				},
 				{
 					"heading": "next",
@@ -175,8 +183,12 @@
 			],
 			"headings": [
 				{
-					"id": "steps",
-					"content": "Steps"
+					"id": "the-quick-way",
+					"content": "The quick way"
+				},
+				{
+					"id": "section-by-section",
+					"content": "Section by section"
 				},
 				{
 					"id": "next",
@@ -265,6 +277,10 @@
 				},
 				{
 					"heading": "steps",
+					"content": "To show the three newest posts on another page, add the pattern Latest Posts. Its button leads to this page by itself."
+				},
+				{
+					"heading": "steps",
 					"content": "A card shows the picture you set with **Set featured image** on the post. How many posts show on one page is under **Settings**, **Reading**."
 				}
 			],
@@ -278,12 +294,24 @@
 	},
 	{
 		"title": "Hide the title of a page",
-		"description": "Use this when a page has its own heading, such as a hero, and shows two.",
+		"description": "A page that opens with a full-width section shows no title when that section has a heading of its own, such as a hero, Team Grid or Pricing Cards. You do nothing for it. The page still uses your Pages template, with what you changed there, and the editor still shows the title, so that you can name the page.",
 		"url": "/guides/page-title/",
 		"structuredData": {
 			"contents": [
 				{
 					"content": "Keywords: heading no title template"
+				},
+				{
+					"content": "When the heading of the section is level 1, it is the main heading of the page."
+				},
+				{
+					"content": "When it is level 2, as in most patterns, the title stays in the page as its main heading for screen readers and search engines, but it does not show."
+				},
+				{
+					"content": "The title shows when the page starts with ordinary text, with anything else that is not full width, such as a widget, or with a section without such a heading, like Logo Cloud or a picture. It also shows when the section has a picture, another heading or more than 80 characters of text above its heading, and when the heading is hidden on some screen sizes."
+				},
+				{
+					"content": "Use these steps when a page has its own heading further down, and shows two."
 				},
 				{
 					"heading": "steps",
@@ -304,12 +332,28 @@
 				{
 					"heading": "steps",
 					"content": "A front page never shows its title, so it needs none of this."
+				},
+				{
+					"heading": "show-the-title-again",
+					"content": "Put an ordinary paragraph or heading before the first section, such as a line that says what the page is about. The title then shows above it. An empty paragraph and a **Spacer** do not count."
+				},
+				{
+					"heading": "show-the-title-again",
+					"content": "If the heading of that section is level 1, set it to level 2, so that the page has one main heading."
+				},
+				{
+					"heading": "show-the-title-again",
+					"content": "You can also do it for all pages. In the **Pages** template, put a block between the title and the content."
 				}
 			],
 			"headings": [
 				{
 					"id": "steps",
 					"content": "Steps"
+				},
+				{
+					"id": "show-the-title-again",
+					"content": "Show the title again"
 				}
 			]
 		}
@@ -660,7 +704,7 @@
 				},
 				{
 					"heading": "which-template-is-which",
-					"content": "| Template       | Where it shows                                 |\n| -------------- | ---------------------------------------------- |\n| Page, No Title | A page with its own heading. You pick this one |",
+					"content": "| Template       | Where it shows                                              |\n| -------------- | ----------------------------------------------------------- |\n| Page, No Title | A page with its own heading further down. You pick this one |",
 					"table": "table-0"
 				},
 				{
@@ -1049,15 +1093,19 @@
 				},
 				{
 					"heading": "what-is-yours-to-do",
-					"content": "Keep one main heading per page, and do not skip heading levels. A page with the **Page, No Title** template, and a static front page, print no title, so their content needs the main heading. The two heroes, Product Hero and Shop Home Page bring one. If another pattern comes first, set its first heading to level 1."
+					"content": "Keep one main heading per page, and do not skip heading levels. A page with the **Page, No Title** template, and a static front page, print no title, so their content needs the main heading. The two heroes, the full pages, Product Hero and the six Shop Home Page patterns bring one. If another pattern comes first there, set its first heading to level 1."
 				},
 				{
 					"heading": "what-is-yours-to-do",
-					"content": "On a page with the **Pages** template, the title is the main heading. Set the heading of a hero on it to level 2."
+					"content": "A page that opens with a full-width section with a level 1 heading prints no title. On all other pages with the **Pages** template, the title is the main heading, also where only screen readers get it. Set the heading of a hero further down to level 2."
 				},
 				{
 					"heading": "what-is-yours-to-do",
 					"content": "Write link and button text that makes sense on its own."
+				},
+				{
+					"heading": "what-is-yours-to-do",
+					"content": "In **Event Page**, keep the weekday, the month and the number of a date in one heading, and say in words when a date is sold out or over."
 				},
 				{
 					"heading": "what-is-yours-to-do",
@@ -1384,7 +1432,7 @@
 		"structuredData": {
 			"contents": [
 				{
-					"content": "Keywords: inserter section"
+					"content": "Keywords: inserter section full page choose a pattern home about services work pricing contact event"
 				},
 				{
 					"heading": "steps",
@@ -1392,7 +1440,7 @@
 				},
 				{
 					"heading": "steps",
-					"content": "Choose **Patterns**, then **Base Layr**. With WooCommerce there is **Base Layr Shop** too."
+					"content": "Choose **Patterns**, then **Base Layr**. With WooCommerce the shop patterns are under **Base Layr Shop**."
 				},
 				{
 					"heading": "steps",
@@ -1405,7 +1453,12 @@
 				},
 				{
 					"heading": "which-pattern",
-					"content": "| You want to         | Patterns |\n| ------------------- | -------- |\n| Show what you offer | Offer    |",
+					"content": "| You want to                           | Patterns |\n| ------------------------------------- | -------- |\n| Show what you offer, and how it works | Offer    |",
+					"table": "table-0"
+				},
+				{
+					"heading": "which-pattern",
+					"content": "| You want to                                  | Patterns           |\n| -------------------------------------------- | ------------------ |\n| Show pictures, projects or your newest posts | Pictures and posts |",
 					"table": "table-0"
 				},
 				{
@@ -1430,6 +1483,61 @@
 				{
 					"heading": "which-pattern",
 					"content": "The headers, footers and phone menu are patterns too. Change them in Guides."
+				},
+				{
+					"heading": "full-pages",
+					"content": "A new page opens the window **Choose a pattern**. Click a page to start from it. They are under **Base Layr** in the list of patterns too."
+				},
+				{
+					"heading": "full-pages",
+					"content": "| Pattern   | Sections                                                                |\n| --------- | ----------------------------------------------------------------------- |\n| Home Page | A hero, customer logos, features, a quote, numbers and a call to action |",
+					"table": "table-1"
+				},
+				{
+					"heading": "full-pages",
+					"content": "| Pattern    | Sections                                                |\n| ---------- | ------------------------------------------------------- |\n| About Page | The team, numbers, customer quotes and a call to action |",
+					"table": "table-1"
+				},
+				{
+					"heading": "full-pages",
+					"content": "| Pattern       | Sections                                                                           |\n| ------------- | ---------------------------------------------------------------------------------- |\n| Services Page | Three services beside pictures, the steps of a job, questions and a call to action |",
+					"table": "table-1"
+				},
+				{
+					"heading": "full-pages",
+					"content": "| Pattern   | Sections                                                                                |\n| --------- | --------------------------------------------------------------------------------------- |\n| Work Page | Three projects with large pictures, a quote, a picture beside text and a call to action |",
+					"table": "table-1"
+				},
+				{
+					"heading": "full-pages",
+					"content": "| Pattern      | Sections                                            |\n| ------------ | --------------------------------------------------- |\n| Pricing Page | Plans, a comparison, questions and a call to action |",
+					"table": "table-1"
+				},
+				{
+					"heading": "full-pages",
+					"content": "| Pattern      | Sections                                    |\n| ------------ | ------------------------------------------- |\n| Contact Page | Contact details, questions and a newsletter |",
+					"table": "table-1"
+				},
+				{
+					"heading": "full-pages",
+					"content": "| Pattern    | Sections                                                                                                     |\n| ---------- | ------------------------------------------------------------------------------------------------------------ |\n| Event Page | One event with every date as a very large number, its time and its tickets, and what a visitor needs to know |",
+					"table": "table-1"
+				},
+				{
+					"heading": "full-pages",
+					"content": "Services Page and Work Page hold gray drawings. Put your pictures in their place."
+				},
+				{
+					"heading": "full-pages",
+					"content": "Event Page suits a play, a workshop, a market or an open day. Change its dates for yours."
+				},
+				{
+					"heading": "full-pages",
+					"content": "Each of these pages brings the main heading of the page, so no page title shows above it. Home Page makes a good front page."
+				},
+				{
+					"heading": "full-pages",
+					"content": "With WooCommerce the window offers six home pages for a shop too: Shop Home Page and its versions Story, Index, Letter, Price List and Newest Largest. You find them under **Base Layr Shop**. They bring the main heading of the page as well."
 				}
 			],
 			"headings": [
@@ -1440,6 +1548,10 @@
 				{
 					"id": "which-pattern",
 					"content": "Which pattern"
+				},
+				{
+					"id": "full-pages",
+					"content": "Full pages"
 				}
 			]
 		}
@@ -1463,7 +1575,7 @@
 				},
 				{
 					"heading": "change-the-words-and-links",
-					"content": "The names, prices, numbers and addresses are made up. Replace all of them."
+					"content": "The names, prices, numbers and addresses are made up. Replace all of them. A gray drawing holds the place for a picture of yours."
 				},
 				{
 					"heading": "move-add-or-remove-blocks",
@@ -1500,7 +1612,7 @@
 					"content": "Keywords: hero centered split"
 				},
 				{
-					"content": "Both bring the main heading of the page. Use one per page, at the top. On a page that is not the front page, hide the page title."
+					"content": "Both bring the main heading of the page. Use one per page, at the top. A page that starts with one shows no title above it."
 				},
 				{
 					"heading": "hero-centered",
@@ -1530,7 +1642,7 @@
 		"structuredData": {
 			"contents": [
 				{
-					"content": "Keywords: bento features pricing comparison changelog"
+					"content": "Keywords: bento features steps process pricing comparison changelog"
 				},
 				{
 					"heading": "bento-grid",
@@ -1539,6 +1651,10 @@
 				{
 					"heading": "feature-grid",
 					"content": "Six short features in a grid, each with an icon, a title and a sentence."
+				},
+				{
+					"heading": "steps",
+					"content": "How it works, in four numbered steps from the first call to the last day. Each has a name, how long it takes and a line of text."
 				},
 				{
 					"heading": "pricing-cards",
@@ -1563,6 +1679,10 @@
 					"content": "Feature Grid"
 				},
 				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
 					"id": "pricing-cards",
 					"content": "Pricing Cards"
 				},
@@ -1573,6 +1693,99 @@
 				{
 					"id": "changelog",
 					"content": "Changelog"
+				}
+			]
+		}
+	},
+	{
+		"title": "Pictures and posts",
+		"description": "Patterns with large pictures, and your newest posts.",
+		"url": "/patterns/pictures/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: image photo text and picture selected work portfolio projects latest posts replace drawing placeholder"
+				},
+				{
+					"content": "The pictures in these patterns are gray drawings that hold the place for yours. They are part of the theme and follow light and dark."
+				},
+				{
+					"heading": "text-and-picture",
+					"content": "A heading, a paragraph and a button beside a picture."
+				},
+				{
+					"heading": "text-and-picture",
+					"content": "To put the picture on the other side:"
+				},
+				{
+					"heading": "text-and-picture",
+					"content": "Select the pattern and choose **Edit pattern**."
+				},
+				{
+					"heading": "text-and-picture",
+					"content": "Click the picture and choose **Show media on left** in the toolbar. **Show media on right** turns it back."
+				},
+				{
+					"heading": "text-and-picture",
+					"content": "Choose **Exit pattern**."
+				},
+				{
+					"heading": "text-and-picture",
+					"content": "Add the pattern twice and turn one of the two, and the pictures take turns. On a phone the picture always comes above its text."
+				},
+				{
+					"heading": "text-and-picture",
+					"content": "When a page starts with this pattern and the picture is on the left, the page title shows."
+				},
+				{
+					"heading": "selected-work",
+					"content": "Three projects with large pictures: one across the whole width, then two of different shapes. Each has a title with a link, a line of text and a year."
+				},
+				{
+					"heading": "latest-posts",
+					"content": "Your three newest posts as cards, the way the blog page shows them, and a button to all of them."
+				},
+				{
+					"heading": "latest-posts",
+					"content": "You do not need to link the button. It leads to your **Posts page**, or to the homepage when that shows your latest posts. It does not show on your site while you have no posts, or no page for them. To send people somewhere else, give the button a link of your own."
+				},
+				{
+					"heading": "latest-posts",
+					"content": "Without any posts, the section says that new ones will show there."
+				},
+				{
+					"heading": "put-your-picture-in",
+					"content": "Click the drawing."
+				},
+				{
+					"heading": "put-your-picture-in",
+					"content": "Choose **Replace** in the toolbar, then **Open Media Library**, and pick or upload a picture."
+				},
+				{
+					"heading": "put-your-picture-in",
+					"content": "Write what it shows under **Alternative Text** on the right, and choose **Select**."
+				},
+				{
+					"heading": "put-your-picture-in",
+					"content": "The picture is cropped to the shape of the drawing. A drawing that you leave in is described as a placeholder to people who use a screen reader, so replace all of them before you publish."
+				}
+			],
+			"headings": [
+				{
+					"id": "text-and-picture",
+					"content": "Text and Picture"
+				},
+				{
+					"id": "selected-work",
+					"content": "Selected Work"
+				},
+				{
+					"id": "latest-posts",
+					"content": "Latest Posts"
+				},
+				{
+					"id": "put-your-picture-in",
+					"content": "Put your picture in"
 				}
 			]
 		}
@@ -1593,6 +1806,14 @@
 				{
 					"heading": "logo-cloud",
 					"content": "A row of customer names with small marks. Replace them with your customers’ logos."
+				},
+				{
+					"heading": "logo-cloud",
+					"content": "When the plugin Simple Logo Gallery is active, the pattern inserts a Simple Logo Gallery block with six placeholder logos instead. Without the plugin it inserts the names, each with an icon. You do not need the plugin."
+				},
+				{
+					"heading": "logo-cloud",
+					"content": "A page that already has the pattern keeps what it has when you turn the plugin on or off. With the plugin turned off, the logos of the gallery do not show. The line of text stays."
 				},
 				{
 					"heading": "testimonial-wall",
@@ -1681,6 +1902,87 @@
 				{
 					"id": "forms",
 					"content": "Forms"
+				}
+			]
+		}
+	},
+	{
+		"title": "Change the dates of Event Page",
+		"description": "Put your dates on the page, add or remove one, and cross out what is sold out or over.",
+		"url": "/patterns/event-page/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: event page date add remove cross out sold out tickets play workshop market open day"
+				},
+				{
+					"content": "Four dates come with the pattern. One to six look best. They share the row in equal parts, and on a phone two of them stand side by side."
+				},
+				{
+					"heading": "change-a-date",
+					"content": "Double-click the large number and type yours, in one or two digits. The bold part of the heading is what shows large, so keep the number **Bold**."
+				},
+				{
+					"heading": "change-a-date",
+					"content": "Change the weekday and the month before it. Leave them in the same heading: people who use a screen reader hear the whole date."
+				},
+				{
+					"heading": "change-a-date",
+					"content": "Change the time and the text of the link below. The link names its date too, because it is often read on its own."
+				},
+				{
+					"heading": "change-a-date",
+					"content": "To link it, select its text, choose **Link** in the toolbar and enter the address of your ticket page."
+				},
+				{
+					"heading": "add-or-remove-a-date",
+					"content": "Select the pattern and choose **Edit pattern**."
+				},
+				{
+					"heading": "add-or-remove-a-date",
+					"content": "Click the date, then the first icon of the toolbar, **Stack**. That selects all of the date."
+				},
+				{
+					"heading": "add-or-remove-a-date",
+					"content": "Choose **Options** in the toolbar, then **Duplicate** or **Delete**."
+				},
+				{
+					"heading": "add-or-remove-a-date",
+					"content": "Choose **Exit pattern**."
+				},
+				{
+					"heading": "cross-out-a-date",
+					"content": "Double-click the number."
+				},
+				{
+					"heading": "cross-out-a-date",
+					"content": "Choose **More** in the toolbar, then **Strikethrough**. The number turns gray with a line through it. The same steps turn it back."
+				},
+				{
+					"heading": "cross-out-a-date",
+					"content": "Replace the link with words such as Sold out or Over. Not every screen reader says that a number is crossed out."
+				},
+				{
+					"heading": "after-the-event",
+					"content": "The page does not know what day it is. Cross out each date once it is over. After the last one, put next year's dates in, or take the page off your site: open **Page** in the sidebar, click what stands beside **Status** and pick **Draft**."
+				}
+			],
+			"headings": [
+				{
+					"id": "change-a-date",
+					"content": "Change a date"
+				},
+				{
+					"id": "add-or-remove-a-date",
+					"content": "Add or remove a date"
+				},
+				{
+					"id": "cross-out-a-date",
+					"content": "Cross out a date"
+				},
+				{
+					"id": "after-the-event",
+					"content": "After the event"
 				}
 			]
 		}
@@ -1787,7 +2089,7 @@
 		"structuredData": {
 			"contents": [
 				{
-					"content": "Keywords: homepage store"
+					"content": "Keywords: homepage store landing story index letter price list newest"
 				},
 				{
 					"heading": "the-list-of-products",
@@ -1803,7 +2105,11 @@
 				},
 				{
 					"heading": "a-home-page-for-the-shop",
-					"content": "Make a new page and add the **Shop Home Page** pattern from **Base Layr Shop**."
+					"content": "Go to **Pages**, **Add Page**. In the window **Choose a pattern**, click one of the six pages below."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "Change the words. Put your own in place of those in square brackets."
 				},
 				{
 					"heading": "a-home-page-for-the-shop",
@@ -1811,7 +2117,85 @@
 				},
 				{
 					"heading": "a-home-page-for-the-shop",
-					"content": "It shows one product, your categories and your newest products."
+					"content": "Start with what matters most to the people who visit:"
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "| They come for | Pattern        | What it shows                                                                    |\n| ------------- | -------------- | -------------------------------------------------------------------------------- |\n| One product   | Shop Home Page | That product with a button to its page, your categories and your newest products |",
+					"table": "table-0"
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "| They come for | Pattern                        | What it shows                                                                                                              |\n| ------------- | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |\n| What is new   | Shop Home Page, Newest Largest | Your ten newest products as pictures from edge to edge. The newest fills the window, and the others get smaller row by row |",
+					"table": "table-0"
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "| They come for    | Pattern               | What it shows                                                                                                     |\n| ---------------- | --------------------- | ----------------------------------------------------------------------------------------------------------------- |\n| A name they know | Shop Home Page, Index | Every product from A to Z in very large letters, with its price and a small picture. What is out of stock says so |",
+					"table": "table-0"
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "| They come for               | Pattern                    | What it shows                                                                                            |\n| --------------------------- | -------------------------- | -------------------------------------------------------------------------------------------------------- |\n| The same order as last time | Shop Home Page, Price List | What you have in stock by category on one sheet, with its number, price and a way to buy it. No pictures |",
+					"table": "table-0"
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "| They come for          | Pattern               | What it shows                                                           |\n| ---------------------- | --------------------- | ----------------------------------------------------------------------- |\n| You, and what you make | Shop Home Page, Story | Words about you beside four of your products, then shipping and returns |",
+					"table": "table-0"
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "| They come for          | Pattern                | What it shows                                                                                                       |\n| ---------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------- |\n| You, in your own words | Shop Home Page, Letter | A letter from you, with your newest products, your best seller and your categories as words in it, and prices below |",
+					"table": "table-0"
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "Without good pictures, pick Index, Letter or Price List. With fewer than five products, pick Story or Letter."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "Price List suits a small shop, with up to about 100 products. It puts them on one page, which gets heavy with more. With several hundred products, pick Index, which shares them out over pages."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "With many products, start with Shop Home Page and add **Category Grid**, **Sale Banner**, **Best Sellers** or **Customer Reviews** from Shop sections."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "All six bring the main heading of the page, so no page title shows above it. Shop Home Page needs a product to lead with. It has none in a shop without products, or when its product becomes private, a draft or goes to the trash. Then the page title is the main heading for screen readers. As your homepage it has no main heading then, until you publish the product or pick another one as below."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "**Shop Home Page** picks your newest featured product, or the newest one. To show another, open **Document Overview** and select **Product**. Choose **Edit selected product** in the toolbar, pick a product and choose **Done**."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "**Shop Home Page, Story** shows the first four products in the order of your shop. To change the order, go to **Products**, **All Products** and choose **Sorting**."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "**Shop Home Page, Newest Largest** shows pictures in their full shape only in the first row. The others are cut to a square, so keep what matters in the middle. On a phone the names are below the pictures."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "**Shop Home Page, Index** shows 30 products, and links to the next ones when you have more. Short names work best. To leave out what is out of stock, go to **WooCommerce**, **Settings**, **Products**, **Inventory** and turn on **Hide out of stock items from the catalog**."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "**Shop Home Page, Letter** changes with your shop: a new product, a new name or another best seller shows in it by itself. Write your own words around those sentences, not about one product in them. A sentence stays hidden from visitors while your shop has nothing for it, such as a first sale. The editor always shows it."
+				},
+				{
+					"heading": "a-home-page-for-the-shop",
+					"content": "**Shop Home Page, Price List** has a list for each category you have when you add it, for the eight largest when you have more, and names them as your shop does. A category includes the ones below it. Products of all other categories, also of one you add later, show under **Everything else**. To pick the largest categories again, add the pattern again. A product in two categories has a line in both. The number is the SKU of the product, and a product without one shows none. What is out of stock is left out until it is back. A list holds up to 100 products. The button **See all products** below the lists leads to the shop, which has the rest and what is out of stock. It does not show while there is nothing to order."
+				},
+				{
+					"heading": "why-the-editor-shows-fewer-products",
+					"content": "In **Price List** and **Index** the editor shows only the first products of a list: two for each category, and ten in Index. That keeps the window **Choose a pattern** and the editor fast. Visitors see up to 100 in each list of Price List, and 30 on a page of Index. The name of the list in **Document Overview** says so."
+				},
+				{
+					"heading": "why-the-editor-shows-fewer-products",
+					"content": "To show visitors another number, select the list of products and change **Products per page** in its settings. Visitors then see that many, and so does the editor. To show exactly two in Price List or ten in Index, also remove `base-layr-price-list` or `base-layr-index-list` under **Advanced**, **Additional CSS class(es)**."
 				}
 			],
 			"headings": [
@@ -1822,6 +2206,10 @@
 				{
 					"id": "a-home-page-for-the-shop",
 					"content": "A home page for the shop"
+				},
+				{
+					"id": "why-the-editor-shows-fewer-products",
+					"content": "Why the editor shows fewer products"
 				}
 			]
 		}
@@ -1898,7 +2286,32 @@
 				},
 				{
 					"heading": "when-each-shows",
-					"content": "| Pattern        | What it shows                                   | Shows when                     |\n| -------------- | ----------------------------------------------- | ------------------------------ |\n| Shop Home Page | Product Hero, Shop by Category and New Arrivals | Each part follows its own rule |",
+					"content": "| Pattern        | What it shows                                                                                      | Shows when                     |\n| -------------- | -------------------------------------------------------------------------------------------------- | ------------------------------ |\n| Shop Home Page | Product Hero with a View product button in place of add to cart, Shop by Category and New Arrivals | Each part follows its own rule |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern               | What it shows                                                  | Shows when                                     |\n| --------------------- | -------------------------------------------------------------- | ---------------------------------------------- |\n| Shop Home Page, Story | Words about you beside four products, and Shipping and Returns | Always. An empty shop says **No products yet** |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern               | What it shows                                                  | Shows when                                     |\n| --------------------- | -------------------------------------------------------------- | ---------------------------------------------- |\n| Shop Home Page, Index | Every product by name, 30 on a page, also what is out of stock | Always. An empty shop says **No products yet** |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern                | What it shows                                                                                                  | Shows when                                                                |\n| ---------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |\n| Shop Home Page, Letter | A letter with your newest products, best seller and categories in it, and the four newest products with prices | Always. Each sentence about the shop shows once there is something for it |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern                    | What it shows                                                  | Shows when                                                                                                     |\n| -------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |\n| Shop Home Page, Price List | What is in stock by category, and what to know before an order | Always. A category without products stays hidden. With nothing in stock it says **Nothing to order right now** |",
+					"table": "table-0"
+				},
+				{
+					"heading": "when-each-shows",
+					"content": "| Pattern                        | What it shows                       | Shows when                                     |\n| ------------------------------ | ----------------------------------- | ---------------------------------------------- |\n| Shop Home Page, Newest Largest | The ten newest products as pictures | Always. An empty shop says **No products yet** |",
 					"table": "table-0"
 				},
 				{
@@ -1907,11 +2320,15 @@
 				},
 				{
 					"heading": "when-each-shows",
+					"content": "While WooCommerce is turned off, these sections do not show on the site. If you added a block of your own to a section, or replaced its product block, the section stays, without its products, categories and reviews. What you put inside a product goes with it. A heading with a button to the shop does not show when its products are gone, and neither does the button alone."
+				},
+				{
+					"heading": "when-each-shows",
 					"content": "**Category Grid** picks the categories when you add it. If you have none yet, it shows your largest ones once you do, and the editor asks you to choose a category until then. To change a choice made when you added it, delete the pattern and add it again."
 				},
 				{
 					"heading": "when-each-shows",
-					"content": "**Shipping and Returns** holds placeholders in square brackets, such as **Free over [amount]**. Put your own terms in their place before you publish. The section always shows, brackets and all."
+					"content": "**Shipping and Returns** holds placeholders in square brackets, such as **Free over [amount]**. Put your own terms in their place before you publish. The section always shows, brackets and all. **Shop Home Page, Story** has the same ones, and more for the words about you. Index, Letter and Price List have some too."
 				},
 				{
 					"heading": "when-each-shows",
@@ -2002,7 +2419,7 @@
 				},
 				{
 					"heading": "generated-files",
-					"content": "| Script                  | Writes                                                                                                                                      |\n| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |\n| `bin/build-patterns.py` | Every section pattern in `patterns/`, and the product cards in `patterns/hidden-shop-products.php` and `patterns/hidden-single-product.php` |",
+					"content": "| Script                  | Writes                                                                                                                                               |\n| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `bin/build-patterns.py` | Every section and page pattern in `patterns/`, and the product cards in `patterns/hidden-shop-products.php` and `patterns/hidden-single-product.php` |",
 					"table": "table-0"
 				},
 				{
@@ -2024,6 +2441,10 @@
 				{
 					"heading": "where-to-look",
 					"content": "**A section pattern:** its function in `bin/build-patterns.py`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**A drawing in a pattern:** `assets/pictures/`."
 				},
 				{
 					"heading": "where-to-look",
@@ -2093,29 +2514,77 @@
 					"content": "`assets/js/back-to-top.js` is a script module for the **Back to top** link. It loads only on pages whose footer has a link to `#` or `#top`: `base_layr_enqueue_back_to_top()` in `functions.php` looks for one. The browser makes its own jump first, so the address is as without the script. The next press of the Tab key goes to the first link of the page. The script then covers the last two screens in the time `large`. A wheel, a touch or a key stops it. With less motion, only the jump is left."
 				},
 				{
-					"heading": "woocommerce",
-					"content": "| File                  | What it holds                                                                                                                                                                                            |\n| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `inc/woocommerce.php` | Loaded with WooCommerce: theme support, the stylesheets, the templates for the account page and for a shop used as the homepage, hiding of empty shop sections, and a few additions to the account pages |",
+					"heading": "drawings",
+					"content": "The patterns with pictures use the SVG files in `assets/pictures/`. Each is drawn in one middle gray, `#808080`, at different strengths and without a background, so it takes its tone from what is behind it: dark on light, and light on dark. A shape in front is cut out of the ones behind it with a mask, or they would show through. The small picture mark in the corner says that the drawing is a placeholder."
+				},
+				{
+					"heading": "latest-posts",
+					"content": "`base_layr_link_to_posts()` in `functions.php` links the button of the pattern when a page is shown, or leaves it out. The page for posts is often chosen after the pattern is added, so a saved link would go wrong. It looks for the class `base-layr-all-posts` and leaves a button with a link of its own alone. A child theme can replace `base_layr_posts_url()` to send it elsewhere."
+				},
+				{
+					"heading": "page-titles",
+					"content": "`base_layr_leave_out_page_title()` in `inc/page-title.php` looks at the finished markup of the `main` group of a page. It acts when the title comes first in it, the content comes next, and the content opens with a full-width section:"
+				},
+				{
+					"heading": "page-titles",
+					"content": "| The section           | The title    |\n| --------------------- | ------------ |\n| Has a level 1 heading | Is taken out |",
 					"table": "table-2"
 				},
 				{
-					"heading": "woocommerce",
-					"content": "| File                     | What it holds                                                                                            |\n| ------------------------ | -------------------------------------------------------------------------------------------------------- |\n| `inc/no-woocommerce.php` | Loaded without it: takes the shop patterns and templates out, apart from templates the site owner edited |",
+					"heading": "page-titles",
+					"content": "| The section                   | The title                                                                       |\n| ----------------------------- | ------------------------------------------------------------------------------- |\n| Starts with a level 2 heading | Gets the class `screen-reader-text` and loses its link, if it is level 1 itself |",
 					"table": "table-2"
+				},
+				{
+					"heading": "page-titles",
+					"content": "| The section | The title |\n| ----------- | --------- |\n| Has neither | Stays     |",
+					"table": "table-2"
+				},
+				{
+					"heading": "page-titles",
+					"content": "In the first two cases the padding at the top of the group goes too. `base_layr_opening_heading_level()` finds the heading. A level 2 heading is that of the section when no picture, no other heading and at most 80 characters come before it, and when it is not in a list, such as the title of a post. The picture of a Cover block is behind the heading, so it does not count as before it. A heading hidden on some screen sizes does not count."
+				},
+				{
+					"heading": "page-titles",
+					"content": "Before the section only what shows nothing may come: something hidden everywhere, an empty paragraph, a Spacer block, a script, a style or a full-width block without text or a picture. Before any other element the title stays, also when the element is empty, because a script or a stylesheet can fill it."
+				},
+				{
+					"heading": "page-titles",
+					"content": "The template stays the same, also a changed one, one picked by hand or one of a child theme. In any other arrangement the title stays, because two main headings are better than none. `style.css` hides the title without the block library too, and takes away the gap below it."
+				},
+				{
+					"heading": "page-titles",
+					"content": "Where the title does show above a full-width section, `style.css` gives it the wide width, unless the title is set to full width."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "| File                  | What it holds                                                                                                                                                                                            |\n| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `inc/woocommerce.php` | Loaded with WooCommerce: theme support, the stylesheets, the templates for the account page and for a shop used as the homepage, hiding of empty shop sections, and a few additions to the account pages |",
+					"table": "table-3"
+				},
+				{
+					"heading": "woocommerce",
+					"content": "| File                     | What it holds                                                                                                                                                            |\n| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| `inc/no-woocommerce.php` | Loaded without it: takes the shop patterns and templates out, apart from templates the site owner edited, and the shop sections and lists of products out of saved pages |",
+					"table": "table-3"
+				},
+				{
+					"heading": "woocommerce",
+					"content": "| File                    | What it holds                                                                                   |\n| ----------------------- | ----------------------------------------------------------------------------------------------- |\n| `inc/shop-sections.php` | Always loaded: tells a shop section as the pattern made it from one that the site owner changed |",
+					"table": "table-3"
 				},
 				{
 					"heading": "woocommerce",
 					"content": "| File                         | What it holds                                                                              |\n| ---------------------------- | ------------------------------------------------------------------------------------------ |\n| `assets/css/woocommerce.css` | Account and cart links in the header, mini cart, notices and product blocks. On every page |",
-					"table": "table-2"
+					"table": "table-3"
 				},
 				{
 					"heading": "woocommerce",
 					"content": "| File                                  | What it holds                                              |\n| ------------------------------------- | ---------------------------------------------------------- |\n| `assets/css/woocommerce-checkout.css` | Cart, checkout and order confirmation. On those pages only |",
-					"table": "table-2"
+					"table": "table-3"
 				},
 				{
 					"heading": "woocommerce",
 					"content": "| File                                 | What it holds                                                                                                                                                            |\n| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| `assets/css/woocommerce-account.css` | The account, and the forms, tables and addresses WooCommerce prints there and on order pages. On the account, cart and checkout pages, and where an order can be tracked |",
-					"table": "table-2"
+					"table": "table-3"
 				},
 				{
 					"heading": "woocommerce",
@@ -2123,7 +2592,27 @@
 				},
 				{
 					"heading": "woocommerce",
-					"content": "The sections of the shop patterns that need something from the shop carry the class `base-layr-shop-section`. `inc/woocommerce.php` leaves such a section out while there is nothing for it. A section in which the site owner replaced the shop block, or added a block, always shows."
+					"content": "The sections of the shop patterns that need something from the shop carry the class `base-layr-shop-section`. `inc/woocommerce.php` leaves such a section out while there is nothing for it. A section in which the site owner replaced the shop block, or added a block, always shows. The sentences of `shop-home-letter.php` work the same way. Without WooCommerce, `inc/no-woocommerce.php` leaves out every such section that the site owner did not change, apart from an h1 in it. In a changed one only the blocks with products, categories and reviews go. A section of a shop pattern that is always there with WooCommerce, but means nothing without it, has the class too."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "A group with the class `base-layr-shop-heading` and buttons with the class `base-layr-shop-link` also go without WooCommerce, when they still lead to the shop page and stand beside a list that is gone. In a changed sentence of a letter the words of the theme before the list go. They are repeated in `base_layr_mark_words_about_shop()`, so change them in both places."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "Shop Home Page, Price List knows the categories of the moment it was added. Its last list has every product outside of them. The query says so twice, because WordPress reads `taxQuery` on the site, and the editor of WooCommerce passes `product_cat_exclude` on to the REST API."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "The blocks of WooCommerce make two requests in the editor for every product, and two for every list. The window **Choose a pattern** shows all shop home pages at once, so their lists are saved with few products, and Price List gives a list to eight categories at most. `base_layr_show_whole_list()` raises the number when the page renders, for lists with the class `base-layr-price-list` or `base-layr-index-list` that still have the number they were saved with: 2 becomes 100, and 10 becomes 30. When you change a number in `bin/build-patterns.py`, change it there as well."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "Two more functions keep Price List fast for visitors. `base_layr_prime_product_pictures()` reads all pictures of a list at once, because WooCommerce hands them to its scripts one by one, also when no picture shows. `base_layr_render_terms_once()` sets `skip_inner_blocks` for the Term Template block. Without it, WordPress renders what is inside once more, and throws it away."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "A picture with the class `base-layr-small-picture` stands beside the name of its product. `inc/woocommerce.php` empties its alternative text, and takes the placeholder of WooCommerce out."
 				},
 				{
 					"heading": "stylesheets",
@@ -2151,6 +2640,30 @@
 				},
 				{
 					"heading": "stylesheets",
+					"content": "The editor shows the message for a shop without products below every list of products. The rule for `base-layr-product-list` hides it there while the list has products, unless the message is selected, so that it can still be changed."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "A list or a category without products in `base-layr-price-columns` is hidden by the stylesheet and not in PHP, so that the editor and the window **Choose a pattern** leave it out too. It shows while it is selected. With no product in any list, the heading above the message is hidden as well."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The small pictures of `base-layr-index` and `base-layr-enclosed` have the width of the picture on their wrapper too, so that the lines stay in their columns without a picture."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The editor keeps a hidden copy of the first product in every list. Rules that count products look for `[style*=\"none\"]` to leave it out."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The rows of `base-layr-newest` hold one, two, three and four products. With 4, 7 or 8 products the last one would be alone or too large, so the rows are shared out differently."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The commas and the full stop in `base-layr-letter-line` come from the stylesheet, because the number of products changes."
+				},
+				{
+					"heading": "stylesheets",
 					"content": "The header rules for `base-layr-header-search` and `base-layr-header-shop` are for headers saved with an earlier version, which have a search field."
 				},
 				{
@@ -2160,6 +2673,14 @@
 				{
 					"heading": "stylesheets",
 					"content": "The header has no backdrop filter while the small-screen menu is open. A filter would confine the fixed sheet to the header’s box."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The editor shows the message for a list without posts below the posts as well. The rule for `base-layr-latest-posts` hides it there, like the one for `base-layr-product-list` in a shop."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "In `base-layr-dates` the bold part of a heading is the large number, so that the date stays one heading that reads as a sentence. Its size follows the width of its column. The blocks of a date share six rows with the dates beside it, which keeps the numbers level when a month takes two lines."
 				},
 				{
 					"heading": "stylesheets",
@@ -2190,6 +2711,18 @@
 				{
 					"id": "motion",
 					"content": "Motion"
+				},
+				{
+					"id": "drawings",
+					"content": "Drawings"
+				},
+				{
+					"id": "latest-posts",
+					"content": "Latest Posts"
+				},
+				{
+					"id": "page-titles",
+					"content": "Page titles"
 				},
 				{
 					"id": "woocommerce",
@@ -2502,7 +3035,7 @@
 				},
 				{
 					"heading": "steps",
-					"content": "Write a function in `bin/build-patterns.py` with the blocks of `bin/block_markup.py`. Return `section_pattern()`, or `shop_pattern()` when it needs WooCommerce."
+					"content": "Write a function in `bin/build-patterns.py` with the blocks of `bin/block_markup.py`. Return `section_pattern()`, or `shop_pattern()` when it needs WooCommerce. For a whole page made of sections, return `full_page()`."
 				},
 				{
 					"heading": "steps",

@@ -1,6 +1,6 @@
 {
 	"name": "Base Layr",
-	"version": "1.0.2",
+	"version": "1.1.0",
 	"requires": "7.2",
 	"tested": "7.2",
 	"php": "8.3",
@@ -147,6 +147,16 @@
 			"inserter": true
 		},
 		{
+			"slug": "latest-posts",
+			"title": "Latest Posts",
+			"description": "Your three newest posts as cards, with a button to all of them. The button finds the page of your posts by itself, and does not show while there is none.",
+			"categories": [
+				"base-layr",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
 			"slug": "logo-cloud",
 			"title": "Logo Cloud",
 			"description": "A line of text over a row of customer names with small marks. Replace them with your customers' logos.",
@@ -177,6 +187,69 @@
 			"inserter": true
 		},
 		{
+			"slug": "page-about",
+			"title": "About Page",
+			"description": "A page about your company: the team, numbers, what customers say and a closing call to action.",
+			"categories": [
+				"base-layr"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-contact",
+			"title": "Contact Page",
+			"description": "A page to get in touch: contact details, common questions and a newsletter sign-up.",
+			"categories": [
+				"base-layr"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-event",
+			"title": "Event Page",
+			"description": "A page for one event: every date is a very large number with its time and its tickets. Duplicate a date, or delete one. A date that is sold out or over is crossed out.",
+			"categories": [
+				"base-layr"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-home",
+			"title": "Home Page",
+			"description": "A front page: a hero, customer logos, features, a quote, numbers and a closing call to action. Its heading is the title of the page.",
+			"categories": [
+				"base-layr"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-pricing",
+			"title": "Pricing Page",
+			"description": "A page for your plans: pricing cards, a comparison table, questions and a closing call to action.",
+			"categories": [
+				"base-layr"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-services",
+			"title": "Services Page",
+			"description": "A page for what you do: three services, each beside a picture, the steps from the first call to the last day, questions and a closing call to action. The drawings are placeholders: select one and choose Replace.",
+			"categories": [
+				"base-layr"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-work",
+			"title": "Work Page",
+			"description": "A page for your projects: three of them with large pictures, a quote on an inverted section, a picture beside a few words and a closing call to action. The drawings are placeholders: select one and choose Replace.",
+			"categories": [
+				"base-layr"
+			],
+			"inserter": true
+		},
+		{
 			"slug": "pricing",
 			"title": "Pricing Cards",
 			"description": "Three plans as cards with a price, a button and what is included. The middle plan is highlighted.",
@@ -188,11 +261,21 @@
 			"inserter": true
 		},
 		{
+			"slug": "selected-work",
+			"title": "Selected Work",
+			"description": "Three projects with large pictures: one across the whole width, then two of different shapes. The drawings are placeholders: select one and choose Replace.",
+			"categories": [
+				"base-layr",
+				"portfolio",
+				"featured"
+			],
+			"inserter": true
+		},
+		{
 			"slug": "shop-best-sellers",
 			"title": "Best Sellers",
 			"description": "The four products that sell most, in one row on a muted section. Shows once something is sold.",
 			"categories": [
-				"base-layr",
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -200,9 +283,8 @@
 		{
 			"slug": "shop-categories",
 			"title": "Category Grid",
-			"description": "Your largest product categories as pictures with their names, two or four in a row.",
+			"description": "Your largest product categories as pictures with their names, up to four in a row.",
 			"categories": [
-				"base-layr",
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -212,7 +294,6 @@
 			"title": "Shop by Category",
 			"description": "A band of product categories with their descriptions and the number of products in each, divided by hairlines.",
 			"categories": [
-				"base-layr",
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -222,7 +303,6 @@
 			"title": "Featured Products",
 			"description": "Four products you marked as featured, under a heading and a line of text. Shows once a product is featured.",
 			"categories": [
-				"base-layr",
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -232,7 +312,51 @@
 			"title": "Shipping and Returns",
 			"description": "Three promises about shipping and returns above a list of questions that open to show their answers. The text in brackets is a placeholder: put your own terms there before you publish.",
 			"categories": [
-				"base-layr",
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-home-index",
+			"title": "Shop Home Page, Index",
+			"description": "A front page for a store whose names speak for themselves: every product from A to Z in very large letters, with its price and a small picture. The text in brackets is a placeholder: put your own words there before you publish.",
+			"categories": [
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-home-letter",
+			"title": "Shop Home Page, Letter",
+			"description": "A front page that is a letter from you. Your newest products, the one that sells most and your categories are words in it and stay up to date, with prices below. The text in brackets is a placeholder: put your own words there before you publish.",
+			"categories": [
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-home-newest",
+			"title": "Shop Home Page, Newest Largest",
+			"description": "A front page for a store with something new every few weeks. The newest product fills the window, and the ones before it get smaller row by row, from edge to edge.",
+			"categories": [
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-home-price-list",
+			"title": "Shop Home Page, Price List",
+			"description": "A front page for a small store people come back to: what you have in stock on one sheet, by category, without pictures. Every line has the number, name and price of a product, and a way to buy it. A list holds up to 100 products, and a button leads to the whole shop. The text in brackets is a placeholder: put your own terms there before you publish.",
+			"categories": [
+				"base-layr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-home-story",
+			"title": "Shop Home Page, Story",
+			"description": "A front page for a small store: who you are and what you sell stay beside a list of your products, with shipping and returns below. The text in brackets is a placeholder: put your own words there before you publish.",
+			"categories": [
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -240,9 +364,8 @@
 		{
 			"slug": "shop-home",
 			"title": "Shop Home Page",
-			"description": "A front page for a store: one product at full size, the categories and the newest products. Add the other shop patterns when you need them.",
+			"description": "A front page for a store that leads with one product: its picture, name and price with a button to its page, then the categories and the newest products.",
 			"categories": [
-				"base-layr",
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -252,7 +375,6 @@
 			"title": "New Arrivals",
 			"description": "The six newest products in three columns, with a link to the whole shop.",
 			"categories": [
-				"base-layr",
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -262,7 +384,6 @@
 			"title": "Product Hero",
 			"description": "One product at full size: a large picture beside its name, price, summary and add to cart. Starts with your newest featured product; to pick another, edit the pattern and choose Edit selected product on its Product block. Its name is the title of the page.",
 			"categories": [
-				"base-layr",
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -272,7 +393,6 @@
 			"title": "Customer Reviews",
 			"description": "The three latest product reviews as cards, with the product each one is about. Shows once there is a review.",
 			"categories": [
-				"base-layr",
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -282,7 +402,6 @@
 			"title": "Sale Banner",
 			"description": "An inverted section for the products on sale, beside two of them. Shows only while something is on sale.",
 			"categories": [
-				"base-layr",
 				"base-layr-shop"
 			],
 			"inserter": true
@@ -295,6 +414,17 @@
 				"base-layr",
 				"about",
 				"featured"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "steps",
+			"title": "Steps",
+			"description": "How it works, in four numbered steps from the first call to the last day, each with how long it takes, on a muted section.",
+			"categories": [
+				"base-layr",
+				"services",
+				"about"
 			],
 			"inserter": true
 		},
@@ -328,6 +458,18 @@
 				"testimonials"
 			],
 			"inserter": true
+		},
+		{
+			"slug": "text-picture",
+			"title": "Text and Picture",
+			"description": "A heading, a paragraph and a button beside a large picture. The drawing is a placeholder: select it and choose Replace. Show media on left puts the picture on the other side.",
+			"categories": [
+				"base-layr",
+				"about",
+				"featured",
+				"services"
+			],
+			"inserter": true
 		}
 	],
 	"templates": [
@@ -353,6 +495,21 @@
 		"taxonomy-product_tag"
 	],
 	"changelog": [
+		{
+			"version": "1.1.0",
+			"changes": [
+				"A new page offers full pages to start from, such as Home Page, About Page, Services Page, Work Page, Pricing Page, Contact Page and Event Page.",
+				"New patterns: Text and Picture, Steps, Selected Work and Latest Posts. Their pictures are drawings that follow light and dark, until you replace them with your own.",
+				"The button of Latest Posts finds the page of your posts by itself, and does not show while there is none.",
+				"A shop has six home pages to start from: Shop Home Page, which leads with one product and a button to its page, and Story, Index, Letter, Price List and Newest Largest.",
+				"Category Grid fills its row when your shop has fewer than four categories.",
+				"While WooCommerce is turned off, shop sections on your pages do not show, instead of showing the title of the page as a product. What you added to them yourself stays.",
+				"Shop patterns are listed under Base Layr Shop only, no longer under Base Layr too.",
+				"A page that starts with a full-width section with a heading of its own shows no page title above it. This changes pages you already have too.",
+				"The page title lines up with a full-width section below it.",
+				"With the plugin Simple Logo Gallery active, the Logo Cloud pattern inserts its block with six placeholder logos."
+			]
+		},
 		{
 			"version": "1.0.2",
 			"changes": [

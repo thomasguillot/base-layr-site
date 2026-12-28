@@ -229,6 +229,10 @@ async function studio() {
 		await editor( page, '/wp-admin/post-new.php?post_type=page' );
 		await noSidebar( page );
 		await page.evaluate( () => window.wp.data.dispatch( 'core/editor' ).editPost( { title: 'Home' } ) );
+		// With seven full pages to draw, the window Choose a pattern can open after the editor has settled.
+		const close = page.locator( '.editor-start-page-options__modal' ).getByLabel( 'Close' );
+		await close.click( { timeout: 30000 } ).catch( () => {} );
+		await pause( page );
 		await patternsTab( page, 'Base Layr' );
 		return clip( page, 0, 64, 640, 532 );
 	} ) );
@@ -277,6 +281,9 @@ async function studio() {
 	] ) {
 		await picture( name, () => pattern( slug, { style: slug === 'newsletter' ? '#shot{padding-block:32px}' : '' } ) );
 	}
+	for ( const [ name, slug ] of [ [ 'offer-6', 'steps' ], [ 'pictures-1.jpg', 'text-picture' ], [ 'pictures-3.jpg', 'selected-work' ], [ 'pictures-4.jpg', 'latest-posts' ] ] ) {
+		await picture( name, () => pattern( slug ) );
+	}
 	await picture( 'block-styles-2', () => pattern( 'components', { until: '#shot h2:has-text("Frames")' } ) );
 	await picture( 'light-and-dark-2', async () => {
 		const card = { width: 640, until: '#shot .is-style-card >> nth=1', gap: 16 };
@@ -304,7 +311,7 @@ async function studio() {
 
 async function editors() {
 	/** A new page with one pattern, added as a person adds it. */
-	const withPattern = async ( page, pattern, title ) => {
+	const withPattern = async ( page, pattern, title, { search = false } = {} ) => {
 		await editor( page, '/wp-admin/post-new.php?post_type=page' );
 		await noSidebar( page );
 		await page.evaluate( ( value ) => {
@@ -313,7 +320,14 @@ async function editors() {
 			window.wp.data.dispatch( 'core/block-editor' ).insertBlock( spacer );
 			window.wp.data.dispatch( 'core/block-editor' ).selectBlock( spacer.clientId );
 		}, title );
+		// The window Choose a pattern can open late on the first editor of a site.
+		await page.locator( '.editor-start-page-options__modal' ).getByLabel( 'Close' ).click( { timeout: 20000 } ).catch( () => {} );
 		await patternsTab( page, 'Base Layr' );
+		// The list draws its previews bit by bit, so a pattern far down is found by its name.
+		if ( search ) {
+			await page.getByRole( 'searchbox', { name: 'Search' } ).fill( pattern );
+			await pause( page, 3000 );
+		}
 		await page.getByRole( 'option', { name: pattern, exact: true } ).click();
 		await pause( page, 2500 );
 		await page.getByRole( 'button', { name: 'Block Inserter', exact: true } ).click();
@@ -369,6 +383,30 @@ async function editors() {
 		await side.getByRole( 'radio', { name: 'Section, Muted' } ).click();
 		await still( page );
 		return clip( page, 0, 64, DESKTOP, 618 );
+	} ) );
+	/** The block and its toolbar, with room around them. */
+	const around = async ( page, ...locators ) => {
+		const boxes = await Promise.all( locators.map( ( locator ) => locator.boundingBox() ) );
+		const left = Math.floor( Math.min( ...boxes.map( ( { x } ) => x ) ) ) - 24;
+		const top = Math.floor( Math.min( ...boxes.map( ( { y } ) => y ) ) ) - 24;
+		return clip( page, left, top, Math.ceil( Math.max( ...boxes.map( ( { x, width } ) => x + width ) ) ) + 24 - left, Math.ceil( Math.max( ...boxes.map( ( { y, height } ) => y + height ) ) ) + 24 - top );
+	};
+	const toolbar = ( page ) => page.getByRole( 'toolbar', { name: 'Block tools' } );
+	await picture( 'pictures-2', () => admin( async ( page ) => {
+		await withPattern( page, 'Text and Picture', 'Services', { search: true } );
+		await editPattern( page );
+		await select( page, 'core/media-text' );
+		await still( page );
+		await toolbar( page ).getByRole( 'button', { name: 'Show media on left' } ).hover();
+		await pause( page );
+		return around( page, page.getByRole( 'tooltip' ), toolbar( page ), canvas( page ).locator( '.wp-block-media-text' ) );
+	} ) );
+	await picture( 'pictures-5', () => admin( async ( page ) => {
+		await withPattern( page, 'Text and Picture', 'Services', { search: true } );
+		await canvas( page ).locator( '.wp-block-media-text img' ).click();
+		await page.mouse.move( 1270, 890 );
+		await pause( page, 3000 );
+		return around( page, toolbar( page ), canvas( page ).locator( '.wp-block-media-text' ) );
 	} ) );
 	await picture( 'page-title-1', () => admin( async ( page ) => {
 		await editor( page, '/wp-admin/post-new.php?post_type=page' );
@@ -603,7 +641,7 @@ async function shop() {
 const SITE_PICTURES = [
 	[ 'new', [ 'install-', 'update-' ], fresh ],
 	[ 'pages', [ 'menu-' ], menus ],
-	[ 'studio', [ 'front-page-', 'blog-', 'small-screens-', 'contact-', 'offer-', 'openings-', 'trust-', 'block-styles-', 'light-and-dark-', 'palettes-', 'add-a-pattern-', 'change-a-pattern-', 'sections-', 'page-title-', 'name-and-logo-', 'templates-', 'header-', 'logo-size-', 'footer-', 'reset-', 'light-and-dark-1', 'palettes-1', 'your-own-color-', 'block-styles-1' ], async () => {
+	[ 'studio', [ 'pictures-', 'front-page-', 'blog-', 'small-screens-', 'contact-', 'offer-', 'openings-', 'trust-', 'block-styles-', 'light-and-dark-', 'palettes-', 'add-a-pattern-', 'change-a-pattern-', 'sections-', 'page-title-', 'name-and-logo-', 'templates-', 'header-', 'logo-size-', 'footer-', 'reset-', 'light-and-dark-1', 'palettes-1', 'your-own-color-', 'block-styles-1' ], async () => {
 		await studio();
 		await editors();
 	} ],

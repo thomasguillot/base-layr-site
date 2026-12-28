@@ -14,7 +14,7 @@ Two scripts write part of the theme:
 | Script | Writes |
 | --- | --- |
 | `bin/build-theme-json.py` | `theme.json`, `styles/*.json`, `styles/colors/` and `styles/blocks/` |
-| `bin/build-patterns.py` | Every section pattern in `patterns/`, and the product cards in `patterns/hidden-shop-products.php` and `patterns/hidden-single-product.php` |
+| `bin/build-patterns.py` | Every section and page pattern in `patterns/`, and the product cards in `patterns/hidden-shop-products.php` and `patterns/hidden-single-product.php` |
 
 Do not edit those by hand. Change the script, then run `npm run build`, or both scripts with Python 3 and nothing else. The scripts do not delete files that they no longer write.
 
@@ -25,6 +25,7 @@ Written by hand: `style.css`, `assets/css/`, `assets/js/`, `functions.php`, `inc
 - **A color, font, size, space or block style:** `bin/build-theme-json.py`.
 - **The blocks on a page:** the pattern behind the template. Most templates are one line that points to a `hidden-*` pattern.
 - **A section pattern:** its function in `bin/build-patterns.py`.
+- **A drawing in a pattern:** `assets/pictures/`.
 - **What `theme.json` cannot express:** `style.css` and `assets/css/`.
 - **PHP:** `functions.php` and `inc/`. Each function is only defined if it does not exist yet.
 
@@ -83,19 +84,56 @@ Times and curves are in `MOTION` in `bin/build-theme-json.py`, which writes them
 
 `assets/js/back-to-top.js` is a script module for the **Back to top** link. It loads only on pages whose footer has a link to `#` or `#top`: `base_layr_enqueue_back_to_top()` in `functions.php` looks for one. The browser makes its own jump first, so the address is as without the script. The next press of the Tab key goes to the first link of the page. The script then covers the last two screens in the time `large`. A wheel, a touch or a key stops it. With less motion, only the jump is left.
 
+## Drawings
+
+The patterns with pictures use the SVG files in `assets/pictures/`. Each is drawn in one middle gray, `#808080`, at different strengths and without a background, so it takes its tone from what is behind it: dark on light, and light on dark. A shape in front is cut out of the ones behind it with a mask, or they would show through. The small picture mark in the corner says that the drawing is a placeholder.
+
+## Latest Posts
+
+`base_layr_link_to_posts()` in `functions.php` links the button of the pattern when a page is shown, or leaves it out. The page for posts is often chosen after the pattern is added, so a saved link would go wrong. It looks for the class `base-layr-all-posts` and leaves a button with a link of its own alone. A child theme can replace `base_layr_posts_url()` to send it elsewhere.
+
+## Page titles
+
+`base_layr_leave_out_page_title()` in `inc/page-title.php` looks at the finished markup of the `main` group of a page. It acts when the title comes first in it, the content comes next, and the content opens with a full-width section:
+
+| The section | The title |
+| --- | --- |
+| Has a level 1 heading | Is taken out |
+| Starts with a level 2 heading | Gets the class `screen-reader-text` and loses its link, if it is level 1 itself |
+| Has neither | Stays |
+
+In the first two cases the padding at the top of the group goes too. `base_layr_opening_heading_level()` finds the heading. A level 2 heading is that of the section when no picture, no other heading and at most 80 characters come before it, and when it is not in a list, such as the title of a post. The picture of a Cover block is behind the heading, so it does not count as before it. A heading hidden on some screen sizes does not count.
+
+Before the section only what shows nothing may come: something hidden everywhere, an empty paragraph, a Spacer block, a script, a style or a full-width block without text or a picture. Before any other element the title stays, also when the element is empty, because a script or a stylesheet can fill it.
+
+The template stays the same, also a changed one, one picked by hand or one of a child theme. In any other arrangement the title stays, because two main headings are better than none. `style.css` hides the title without the block library too, and takes away the gap below it.
+
+Where the title does show above a full-width section, `style.css` gives it the wide width, unless the title is set to full width.
+
 ## WooCommerce
 
 | File | What it holds |
 | --- | --- |
 | `inc/woocommerce.php` | Loaded with WooCommerce: theme support, the stylesheets, the templates for the account page and for a shop used as the homepage, hiding of empty shop sections, and a few additions to the account pages |
-| `inc/no-woocommerce.php` | Loaded without it: takes the shop patterns and templates out, apart from templates the site owner edited |
+| `inc/no-woocommerce.php` | Loaded without it: takes the shop patterns and templates out, apart from templates the site owner edited, and the shop sections and lists of products out of saved pages |
+| `inc/shop-sections.php` | Always loaded: tells a shop section as the pattern made it from one that the site owner changed |
 | `assets/css/woocommerce.css` | Account and cart links in the header, mini cart, notices and product blocks. On every page |
 | `assets/css/woocommerce-checkout.css` | Cart, checkout and order confirmation. On those pages only |
 | `assets/css/woocommerce-account.css` | The account, and the forms, tables and addresses WooCommerce prints there and on order pages. On the account, cart and checkout pages, and where an order can be tracked |
 
 `templates/single-product.html` names the header and footer itself. WooCommerce wraps the rest of that template in a group, and the header has to stay outside it to stick to the top. In `patterns/hidden-single-product.php` the thumbnails come before the large picture. The other way around, the Tab key goes in circles between the two.
 
-The sections of the shop patterns that need something from the shop carry the class `base-layr-shop-section`. `inc/woocommerce.php` leaves such a section out while there is nothing for it. A section in which the site owner replaced the shop block, or added a block, always shows.
+The sections of the shop patterns that need something from the shop carry the class `base-layr-shop-section`. `inc/woocommerce.php` leaves such a section out while there is nothing for it. A section in which the site owner replaced the shop block, or added a block, always shows. The sentences of `shop-home-letter.php` work the same way. Without WooCommerce, `inc/no-woocommerce.php` leaves out every such section that the site owner did not change, apart from an h1 in it. In a changed one only the blocks with products, categories and reviews go. A section of a shop pattern that is always there with WooCommerce, but means nothing without it, has the class too.
+
+A group with the class `base-layr-shop-heading` and buttons with the class `base-layr-shop-link` also go without WooCommerce, when they still lead to the shop page and stand beside a list that is gone. In a changed sentence of a letter the words of the theme before the list go. They are repeated in `base_layr_mark_words_about_shop()`, so change them in both places.
+
+Shop Home Page, Price List knows the categories of the moment it was added. Its last list has every product outside of them. The query says so twice, because WordPress reads `taxQuery` on the site, and the editor of WooCommerce passes `product_cat_exclude` on to the REST API.
+
+The blocks of WooCommerce make two requests in the editor for every product, and two for every list. The window **Choose a pattern** shows all shop home pages at once, so their lists are saved with few products, and Price List gives a list to eight categories at most. `base_layr_show_whole_list()` raises the number when the page renders, for lists with the class `base-layr-price-list` or `base-layr-index-list` that still have the number they were saved with: 2 becomes 100, and 10 becomes 30. When you change a number in `bin/build-patterns.py`, change it there as well.
+
+Two more functions keep Price List fast for visitors. `base_layr_prime_product_pictures()` reads all pictures of a list at once, because WooCommerce hands them to its scripts one by one, also when no picture shows. `base_layr_render_terms_once()` sets `skip_inner_blocks` for the Term Template block. Without it, WordPress renders what is inside once more, and throws it away.
+
+A picture with the class `base-layr-small-picture` stands beside the name of its product. `inc/woocommerce.php` empties its alternative text, and takes the placeholder of WooCommerce out.
 
 ## Stylesheets
 
@@ -106,9 +144,17 @@ The sections of the shop patterns that need something from the shop carry the cl
 - Buttons and fields show focus with a shadow and keep a transparent outline. Forced-colors mode drops the shadow and paints the outline.
 - The logo and site title in the header take at most 40% of the row from 600px, and the title shows three lines at most, so that a long name leaves the search, account, cart and menu in reach.
 - The search field in the small-screen menu has the class `base-layr-sheet-search`. It is hidden while the header has a search icon, and shows for a header saved without one.
+- The editor shows the message for a shop without products below every list of products. The rule for `base-layr-product-list` hides it there while the list has products, unless the message is selected, so that it can still be changed.
+- A list or a category without products in `base-layr-price-columns` is hidden by the stylesheet and not in PHP, so that the editor and the window **Choose a pattern** leave it out too. It shows while it is selected. With no product in any list, the heading above the message is hidden as well.
+- The small pictures of `base-layr-index` and `base-layr-enclosed` have the width of the picture on their wrapper too, so that the lines stay in their columns without a picture.
+- The editor keeps a hidden copy of the first product in every list. Rules that count products look for `[style*="none"]` to leave it out.
+- The rows of `base-layr-newest` hold one, two, three and four products. With 4, 7 or 8 products the last one would be alone or too large, so the rows are shared out differently.
+- The commas and the full stop in `base-layr-letter-line` come from the stylesheet, because the number of products changes.
 - The header rules for `base-layr-header-search` and `base-layr-header-shop` are for headers saved with an earlier version, which have a search field.
 - Below 960px the menu button comes last in the header, by `order`. `reading-flow` makes the Tab key follow, in the browsers that have it.
 - The header has no backdrop filter while the small-screen menu is open. A filter would confine the fixed sheet to the header’s box.
+- The editor shows the message for a list without posts below the posts as well. The rule for `base-layr-latest-posts` hides it there, like the one for `base-layr-product-list` in a shop.
+- In `base-layr-dates` the bold part of a heading is the large number, so that the date stays one heading that reads as a sentence. Its size follows the width of its column. The blocks of a date share six rows with the dates beside it, which keeps the numbers level when a month takes two lines.
 - The indent of lists and the line of quotes are set here because `theme.json` can only say left or right, not the side reading starts from.
 
 ## Checks

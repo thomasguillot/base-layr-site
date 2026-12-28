@@ -28,9 +28,9 @@ export default defineSite( {
 			{ pattern: 'hero-split', text: 'Say what the product is, beside a picture of it.', href: '/patterns/openings/' },
 			{ pattern: 'bento', text: 'Show what it does, one card for each feature.', href: '/patterns/offer/' },
 			{ pattern: 'pricing', text: 'Put your plans side by side, with one picked out.', href: '/patterns/offer/' },
-			{ pattern: 'comparison', text: 'Answer which plan has what.', href: '/patterns/offer/' },
+			{ pattern: 'selected-work', text: 'Show your projects with large pictures.', href: '/patterns/pictures/' },
 			{ pattern: 'testimonial-wall', text: 'Let customers say it.', href: '/patterns/trust/' },
-			{ pattern: 'changelog', text: 'Tell people what is new in each version.', href: '/patterns/offer/' },
+			{ pattern: 'page-event', text: 'Start a whole page for one event and its dates.', href: '/patterns/event-page/' },
 		],
 	},
 	docs: [
@@ -72,12 +72,14 @@ export default defineSite( {
 		{
 			title: 'Patterns',
 			pages: [
-				{ text: 'Add a pattern', href: '/patterns/add-a-pattern/', doc: 'patterns/add-a-pattern.md', keywords: 'inserter section' },
+				{ text: 'Add a pattern', href: '/patterns/add-a-pattern/', doc: 'patterns/add-a-pattern.md', keywords: 'inserter section full page choose a pattern home about services work pricing contact event' },
 				{ text: 'Change a pattern', href: '/patterns/change-a-pattern/', doc: 'patterns/change-a-pattern.md', keywords: 'text image move remove' },
 				{ text: 'Openings', href: '/patterns/openings/', doc: 'patterns/openings.md', keywords: 'hero centered split' },
-				{ text: 'What you offer', href: '/patterns/offer/', doc: 'patterns/offer.md', keywords: 'bento features pricing comparison changelog' },
+				{ text: 'What you offer', href: '/patterns/offer/', doc: 'patterns/offer.md', keywords: 'bento features steps process pricing comparison changelog' },
+				{ text: 'Pictures and posts', href: '/patterns/pictures/', doc: 'patterns/pictures.md', keywords: 'image photo text and picture selected work portfolio projects latest posts replace drawing placeholder' },
 				{ text: 'Why to trust you', href: '/patterns/trust/', doc: 'patterns/trust.md', keywords: 'stats testimonials team logos' },
 				{ text: 'Contact and sign-up', href: '/patterns/contact/', doc: 'patterns/contact.md', keywords: 'faq newsletter call to action' },
+				{ text: 'Change event dates', href: '/patterns/event-page/', doc: 'patterns/event-page.md', keywords: 'event page date add remove cross out sold out tickets play workshop market open day' },
 			],
 		},
 		{
@@ -85,7 +87,7 @@ export default defineSite( {
 			pages: [
 				{ text: 'Set up the shop', href: '/shop/set-up/', doc: 'shop/set-up.md', keywords: 'woocommerce install products' },
 				{ text: 'Open the shop to visitors', href: '/shop/open-to-visitors/', doc: 'shop/open-to-visitors.md', keywords: 'coming soon live visibility' },
-				{ text: 'Make the shop your front page', href: '/shop/shop-front-page/', doc: 'shop/shop-front-page.md', keywords: 'homepage store' },
+				{ text: 'Make the shop your front page', href: '/shop/shop-front-page/', doc: 'shop/shop-front-page.md', keywords: 'homepage store landing story index letter price list newest' },
 				{ text: 'Shop sections', href: '/shop/shop-sections/', doc: 'shop/shop-sections.md', keywords: 'featured best sellers categories reviews sale' },
 				{ text: 'Add a product filter', href: '/shop/filters/', doc: 'shop/filters.md', keywords: 'attribute size color' },
 			],

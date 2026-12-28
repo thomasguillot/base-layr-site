@@ -1,11 +1,18 @@
 ---
 title: "Hide the title of a page"
-description: "Use this when a page has its own heading, such as a hero, and shows two."
+description: "A page that opens with a full-width section shows no title when that section has a heading of its own, such as a hero, Team Grid or Pricing Cards. You do nothing for it. The page still uses your Pages template, with what you changed there, and the editor still shows the title, so that you can name the page."
 path: "guides/page-title"
 source: "docs/guides/page-title.md"
 ---
 
 import Shot from 'documentation-site/slots/Shot.astro';
+
+- When the heading of the section is level 1, it is the main heading of the page.
+- When it is level 2, as in most patterns, the title stays in the page as its main heading for screen readers and search engines, but it does not show.
+
+The title shows when the page starts with ordinary text, with anything else that is not full width, such as a widget, or with a section without such a heading, like Logo Cloud or a picture. It also shows when the section has a picture, another heading or more than 80 characters of text above its heading, and when the heading is hidden on some screen sizes.
+
+Use these steps when a page has its own heading further down, and shows two.
 
 ## Steps
 
@@ -18,3 +25,11 @@ import Shot from 'documentation-site/slots/Shot.astro';
 4. Choose **Save**. The title is gone from the page, and stays in your menu.
 
 A front page never shows its title, so it needs none of this.
+
+## Show the title again
+
+Put an ordinary paragraph or heading before the first section, such as a line that says what the page is about. The title then shows above it. An empty paragraph and a **Spacer** do not count.
+
+If the heading of that section is level 1, set it to level 2, so that the page has one main heading.
+
+You can also do it for all pages. In the **Pages** template, put a block between the title and the content.
