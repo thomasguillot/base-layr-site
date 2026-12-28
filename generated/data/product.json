@@ -169,7 +169,7 @@
 		{
 			"slug": "navigation-overlay",
 			"title": "Navigation Overlay",
-			"description": "The small-screen menu as a sheet: the site title and a close button, the menu as a column of ghost items, and a search field, which shows when the header has no search icon.",
+			"description": "The small-screen menu as a sheet: the site title and a close button, the menu as a list, and a search field, which shows when the header has no search icon.",
 			"categories": [
 				"navigation"
 			],
@@ -319,7 +319,7 @@
 		{
 			"slug": "shop-home-index",
 			"title": "Shop Home Page, Index",
-			"description": "A front page for a store whose names speak for themselves: every product from A to Z in very large letters, with its price and a small picture. The text in brackets is a placeholder: put your own words there before you publish.",
+			"description": "A front page for a shop whose product names say enough: every product from A to Z in very large letters, with its price and a small picture. The text in brackets is a placeholder: put your own words there before you publish.",
 			"categories": [
 				"base-layr-shop"
 			],
@@ -337,7 +337,7 @@
 		{
 			"slug": "shop-home-newest",
 			"title": "Shop Home Page, Newest Largest",
-			"description": "A front page for a store with something new every few weeks. The newest product fills the window, and the ones before it get smaller row by row, from edge to edge.",
+			"description": "A front page for a shop with something new every few weeks. The newest product fills the window, and the ones before it get smaller row by row, from edge to edge.",
 			"categories": [
 				"base-layr-shop"
 			],
@@ -346,7 +346,7 @@
 		{
 			"slug": "shop-home-price-list",
 			"title": "Shop Home Page, Price List",
-			"description": "A front page for a small store people come back to: what you have in stock on one sheet, by category, without pictures. Every line has the number, name and price of a product, and a way to buy it. A list holds up to 100 products, and a button leads to the whole shop. The text in brackets is a placeholder: put your own terms there before you publish.",
+			"description": "A front page for a small shop people come back to: what you have in stock on one sheet, by category, without pictures. Every line has the number, name and price of a product, and a way to buy it. A list holds up to 100 products, and a button leads to the whole shop. The text in brackets is a placeholder: put your own terms there before you publish.",
 			"categories": [
 				"base-layr-shop"
 			],
@@ -355,7 +355,7 @@
 		{
 			"slug": "shop-home-story",
 			"title": "Shop Home Page, Story",
-			"description": "A front page for a small store: who you are and what you sell stay beside a list of your products, with shipping and returns below. The text in brackets is a placeholder: put your own words there before you publish.",
+			"description": "A front page for a small shop: who you are and what you sell stay beside a list of your products, with shipping and returns below. The text in brackets is a placeholder: put your own words there before you publish.",
 			"categories": [
 				"base-layr-shop"
 			],
@@ -364,7 +364,7 @@
 		{
 			"slug": "shop-home",
 			"title": "Shop Home Page",
-			"description": "A front page for a store that leads with one product: its picture, name and price with a button to its page, then the categories and the newest products.",
+			"description": "A front page for a shop that leads with one product: its picture, name and price with a button to its page, then the categories and the newest products.",
 			"categories": [
 				"base-layr-shop"
 			],
@@ -507,7 +507,13 @@
 				"Shop patterns are listed under Base Layr Shop only, no longer under Base Layr too.",
 				"A page that starts with a full-width section with a heading of its own shows no page title above it. This changes pages you already have too.",
 				"The page title lines up with a full-width section below it.",
-				"With the plugin Simple Logo Gallery active, the Logo Cloud pattern inserts its block with six placeholder logos."
+				"With the plugin Simple Logo Gallery active, the Logo Cloud pattern inserts its block with six placeholder logos.",
+				"The screenshot shows the homepage of the demo.",
+				"The checkout, the order confirmation and the product page use the words of WooCommerce, such as Order details and You may also like.",
+				"A search without results suggests another word in the search box too, and the coming soon page no longer promises a day.",
+				"On a phone, the heading of the coming soon page no longer touches the edges of the screen.",
+				"The search box no longer offers to show all results when it finds nothing.",
+				"The sample texts of the patterns agree with each other and are in US English throughout."
 			]
 		},
 		{
