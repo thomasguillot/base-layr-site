@@ -1,6 +1,6 @@
 {
 	"name": "Base Layr",
-	"version": "1.1.0",
+	"version": "1.1.1",
 	"requires": "7.2",
 	"tested": "7.2",
 	"php": "8.3",
@@ -495,6 +495,13 @@
 		"taxonomy-product_tag"
 	],
 	"changelog": [
+		{
+			"version": "1.1.1",
+			"changes": [
+				"In the Site Editor, the headers show a logo without a set width at the size it has on your site. A square or tall logo no longer has an empty box around it that pushes the site title away. Set the first width under Image width in the sidebar: the handles to drag show after that.",
+				"The readme links to the documentation."
+			]
+		},
 		{
 			"version": "1.1.0",
 			"changes": [

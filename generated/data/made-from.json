@@ -1,11 +1,11 @@
 {
 	"parts": {
-		"base-layr": "fcfbd7a 2026-12-28"
+		"base-layr": "b522df7 2026-12-29"
 	},
 	"generate": {
-		"base-layr": "fcfbd7a 2026-12-28"
+		"base-layr": "b522df7 2026-12-29"
 	},
 	"docs": {
-		"base-layr": "fcfbd7a 2026-12-28"
+		"base-layr": "b522df7 2026-12-29"
 	}
 }

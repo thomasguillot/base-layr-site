@@ -15,7 +15,7 @@ export default defineSite( {
 	note: 'The companies and products on these pages are made up.',
 	menu: { text: 'Styles', href: '/styles/light-and-dark/' },
 	sources: {
-		'base-layr': { repository: 'https://github.com/thomasguillot/base-layr.git' },
+		'base-layr': { repository: 'https://github.com/thomasguillot/base-layr.git', ref: '1.1.1' },
 	},
 	demos: [ { blueprint: 'blueprint.json' } ],
 	// The static copy of the demo was under /demo/.

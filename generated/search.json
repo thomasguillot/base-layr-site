@@ -609,7 +609,7 @@
 				},
 				{
 					"heading": "steps",
-					"content": "Until you set a width, the logo is at most 36 pixels tall."
+					"content": "Until you set a width, the logo is at most 36 pixels tall and has no handles to drag. After that, you can also drag its handles to change the size."
 				}
 			],
 			"headings": [
@@ -2693,6 +2693,10 @@
 				{
 					"heading": "stylesheets",
 					"content": "The logo and site title in the header take at most 40% of the row from 600px, and the title shows three lines at most, so that a long name leaves the search, account, cart and menu in reach."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The editor puts the logo in a box to resize it by, 120 pixels wide with a height to match while no width is set. The theme shows such a logo at most 36 pixels tall, so the rule for `components-resizable-box__container` lets the box follow the picture. Its size is an inline style, so the rule needs `!important`. WordPress counts a drag from those 120 pixels, not from the size on the screen, so the handles of the box are hidden until **Image width** has set a width. From then on the box keeps that size and its handles show."
 				},
 				{
 					"heading": "stylesheets",
