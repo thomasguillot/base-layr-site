@@ -7,7 +7,7 @@ export default defineSite( {
 	scheme: 'light',
 	social: 'Base Layr: The parts of a product site, above cards with a schedule, an invoice and figures',
 	readers: 'For the people who fill the pages, and for those who build on the theme.',
-	alone: 'It works without WooCommerce, and has a shop when it is there.',
+	alone: 'It works without WooCommerce. The shop needs WooCommerce 11.4 or later.',
 	license: 'GPL',
 	free: true,
 	avoid: [ '—' ],
