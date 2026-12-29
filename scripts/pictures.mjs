@@ -435,11 +435,7 @@ async function editors() {
 		const { content } = await rest( '/wp/v2/template-parts/base-layr//header?context=edit' );
 		await rest( '/wp/v2/template-parts/base-layr//header', 'POST', { content: content.raw.replace( /<!-- wp:site-logo[^>]*\/-->/, block ) } );
 	} );
-	// Without a width, a square logo leaves a gap in the editor that the site does not have. 36 is the height it has there.
-	const LOGO = '<!-- wp:site-logo {"width":36} /-->';
-
 	await logo( true );
-	await logoBlock( LOGO );
 	await picture( 'name-and-logo-1', () => admin( async ( page ) => {
 		await editor( page, '/wp-admin/site-editor.php?p=/identity' );
 		await pause( page, 3000 );
@@ -461,7 +457,6 @@ async function editors() {
 	};
 	await resetHeader();
 	await logo( true );
-	await logoBlock( LOGO );
 	await picture( 'header-1', () => admin( async ( page ) => {
 		const side = await part( page, 'header' );
 		await side.getByRole( 'option', { name: 'Header with a Button' } ).hover();
