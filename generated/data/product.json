@@ -39,7 +39,7 @@
 		{
 			"slug": "components",
 			"title": "Component Showcase",
-			"description": "The theme's block styles, side by side: buttons, badges, cards, alerts, frames, icons, text styles, lists, quotes, separators, tables, search and details.",
+			"description": "The theme's block styles, side by side: buttons, badges, cards, alerts, frames, icons, pictures, sections, text styles, lists, quotes, separators, tables, search and details.",
 			"categories": [
 				"base-layr"
 			],
@@ -48,7 +48,7 @@
 		{
 			"slug": "contact",
 			"title": "Contact",
-			"description": "Contact details beside a card that sends people to the right place by topic. The card has room for a form block if you use one.",
+			"description": "Contact details beside a card that sends people to the right place by topic. The card has room for a form block if you use one. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr",
 				"contact"
@@ -69,7 +69,7 @@
 		{
 			"slug": "faq",
 			"title": "Questions and Answers",
-			"description": "A heading and a contact button beside a list of questions that open to show their answers.",
+			"description": "A heading and a contact button beside a list of questions that open to show their answers. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr",
 				"text",
@@ -127,7 +127,7 @@
 		{
 			"slug": "hero-split",
 			"title": "Hero, Split",
-			"description": "Text and buttons on one side, a framed product shot on the other. Swap the cards in the frame for an image of your own. Its heading is the title of the page.",
+			"description": "Text and buttons on one side, a framed product shot on the other. Swap the cards in the frame for an image of your own. Its heading is the title of the page. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr",
 				"banner",
@@ -198,7 +198,7 @@
 		{
 			"slug": "page-contact",
 			"title": "Contact Page",
-			"description": "A page to get in touch: contact details, common questions and a newsletter sign-up.",
+			"description": "A page to get in touch: contact details, common questions and a newsletter sign-up. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr"
 			],
@@ -225,7 +225,7 @@
 		{
 			"slug": "page-pricing",
 			"title": "Pricing Page",
-			"description": "A page for your plans: pricing cards, a comparison table, questions and a closing call to action.",
+			"description": "A page for your plans: pricing cards, a comparison table, questions and a closing call to action. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr"
 			],
@@ -234,7 +234,7 @@
 		{
 			"slug": "page-services",
 			"title": "Services Page",
-			"description": "A page for what you do: three services, each beside a picture, the steps from the first call to the last day, questions and a closing call to action. The pictures are placeholders: select one and choose Replace.",
+			"description": "A page for what you do: three services, each beside a picture, the steps from the first call to the last day, questions and a closing call to action. The pictures are placeholders: select one and choose Replace. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr"
 			],
@@ -243,7 +243,7 @@
 		{
 			"slug": "page-work",
 			"title": "Work Page",
-			"description": "A page for your projects: three of them with large pictures, a quote on an inverted section, a picture beside a few words and a closing call to action. The pictures are placeholders: select one and choose Replace.",
+			"description": "A page for your projects: three of them with large pictures, a quote on an inverted section, a picture beside a few words and a closing call to action. The pictures are placeholders: select one and choose Replace. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr"
 			],
@@ -252,7 +252,7 @@
 		{
 			"slug": "pricing",
 			"title": "Pricing Cards",
-			"description": "Three plans as cards with a price, a button and what is included. The middle plan is highlighted.",
+			"description": "Three plans as cards with a price, a button and what is included. The middle plan is highlighted. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr",
 				"call-to-action",
@@ -420,7 +420,7 @@
 		{
 			"slug": "steps",
 			"title": "Steps",
-			"description": "How it works, in four numbered steps from the first call to the last day, each with how long it takes, on a muted section.",
+			"description": "How it works, in four numbered steps from the first call to the last day, each with how long it takes, on a muted section. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr",
 				"services",
@@ -462,7 +462,7 @@
 		{
 			"slug": "text-picture",
 			"title": "Text and Picture",
-			"description": "A heading, a paragraph and a button beside a large picture. The picture is a placeholder: select it and choose Replace. Show media on left puts the picture on the other side.",
+			"description": "A heading, a paragraph and a button beside a large picture. The picture is a placeholder: select it and choose Replace. Show media on left puts the picture on the other side. The text is a sample. Replace all of it before you publish, above all what is in brackets.",
 			"categories": [
 				"base-layr",
 				"about",
@@ -499,6 +499,15 @@
 			"version": "1.1.1",
 			"changes": [
 				"In the Site Editor, the headers show a logo without a set width at the size it has on your site. A square or tall logo no longer has an empty box around it that pushes the site title away. Set the first width under Image width in the sidebar: the handles to drag show after that.",
+				"On a phone with larger text, the headers show the title of the site again, every button stays on the screen, and the header scrolls away with the page.",
+				"With larger text, the shop, the cart, the checkout, the order confirmation and the account no longer scroll sideways. Prices, buttons and tables stack where they do not fit, also in the cart that opens beside a page, and the text of the cart grows with the rest.",
+				"On a narrow phone, a long price no longer pushes the cart sideways, and the cart that opens beside a page no longer cuts it off.",
+				"With reduced motion set on the device, the label of Add to cart changes without sliding, and nothing else of WooCommerce moves.",
+				"Product Hero and Shop Home Page lead with a product that can be bought. One that is sold out or has no price shows only when nothing else is left.",
+				"While WooCommerce is turned off, what you put in a shop section or beside a product yourself stays on the page, also a text or a link you changed. Version 1.1.0 left it out.",
+				"Header with a Button holds a placeholder instead of made-up news.",
+				"Words that would bind you are in brackets in the sample texts, so that you do not publish them by accident: in Hero, Split, Steps, Text and Picture, Pricing Cards, Questions and Answers, Contact, and the Services, Work, Pricing and Contact pages.",
+				"Component Showcase holds every block style.",
 				"The readme links to the documentation."
 			]
 		},

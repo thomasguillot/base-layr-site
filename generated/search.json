@@ -84,11 +84,11 @@
 				},
 				{
 					"heading": "steps",
-					"content": "Fill in **Site title** and **Site tagline**. The title shows in the header and the footer, the tagline in the footer."
+					"content": "Fill in **Site Title** and **Site Tagline**. The title shows in the header and the footer, the tagline in the footer."
 				},
 				{
 					"heading": "steps",
-					"content": "Under **Site logo**, choose **Choose logo** and pick or upload a picture. It shows before the title in the header and at the checkout."
+					"content": "Under **Site Logo**, choose **Choose logo** and pick or upload a picture. It shows before the title in the header and at the checkout."
 				},
 				{
 					"heading": "steps",
@@ -402,7 +402,7 @@
 				},
 				{
 					"heading": "steps",
-					"content": "Click the line of news and type your own. Select its link and the button, and give each an address."
+					"content": "Click **[Your news in one line.]** and type your own. Select its link and the button, and give each an address."
 				},
 				{
 					"heading": "steps",
@@ -410,7 +410,7 @@
 				},
 				{
 					"heading": "steps",
-					"content": "The header stays at the top while you scroll. With WooCommerce, both designs also show the account link and the cart, before the search icon."
+					"content": "The header stays at the top while you scroll, apart from phones with larger text, where it would cover too much. With WooCommerce, both designs also show the account link and the cart, before the search icon."
 				},
 				{
 					"heading": "the-search",
@@ -1592,7 +1592,7 @@
 				},
 				{
 					"heading": "change-the-words-and-links",
-					"content": "The names, prices, numbers and addresses are made up. Replace all of them. A gray picture holds the place for a picture of yours."
+					"content": "The names, prices, numbers and addresses are made up. Replace all of them. Terms that would bind you are in square brackets, such as **We reply [the same working day]**. Put your own there and take the brackets out: visitors see them until you do. A gray picture holds the place for a picture of yours."
 				},
 				{
 					"heading": "move-add-or-remove-blocks",
@@ -2014,7 +2014,7 @@
 					"content": "Keywords: woocommerce install products"
 				},
 				{
-					"content": "Base Layr is tested with WooCommerce 11.4.1."
+					"content": "The shop needs WooCommerce 11.4 or later. Older versions are not supported, so update WooCommerce first if yours is older. Base Layr is tested with 11.4.1."
 				},
 				{
 					"heading": "steps",
@@ -2184,11 +2184,11 @@
 				},
 				{
 					"heading": "a-home-page-for-the-shop",
-					"content": "All six bring the main heading of the page. Shop Home Page needs a product to lead with. It has none in a shop without products, or when its product becomes private, a draft or goes to the trash. Then the page title is the main heading for screen readers. As your homepage it has no main heading then, until you publish the product or pick another one as below."
+					"content": "All six bring the main heading of the page. Shop Home Page needs a product to lead with. It has none in a shop without products or with nothing to sell while the shop hides what is out of stock, or when its product becomes private, a draft or goes to the trash. Then the page title is the main heading for screen readers. As your homepage it has no main heading then, until you publish the product or pick another one as below."
 				},
 				{
 					"heading": "a-home-page-for-the-shop",
-					"content": "**Shop Home Page** picks your newest featured product, or the newest one. To show another, open **Document Overview** and select **Product**. Choose **Edit selected product** in the toolbar, pick a product and choose **Done**."
+					"content": "**Shop Home Page** picks your newest featured product, or the newest one, and passes over what is sold out. To show another, open **Document Overview** and select **Product**. Choose **Edit selected product** in the toolbar, pick a product and choose **Done**."
 				},
 				{
 					"heading": "a-home-page-for-the-shop",
@@ -2262,7 +2262,7 @@
 				},
 				{
 					"heading": "when-each-shows",
-					"content": "| Pattern      | What it shows                              | Shows when                                                                                           |\n| ------------ | ------------------------------------------ | ---------------------------------------------------------------------------------------------------- |\n| Product Hero | One product at full size, with add to cart | A product is listed in the shop and has no password. It takes the newest featured one, or the newest |",
+					"content": "| Pattern      | What it shows                              | Shows when                                                                                                                                                                                                                                                                             |\n| ------------ | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Product Hero | One product at full size, with add to cart | A product is listed in the shop and has no password. It takes the newest featured one that can be bought, or else the newest that can. One that is sold out or has no price shows only when nothing else is left. A sold out one never does while your shop hides what is out of stock |",
 					"table": "table-0"
 				},
 				{
@@ -2341,7 +2341,7 @@
 				},
 				{
 					"heading": "when-each-shows",
-					"content": "While WooCommerce is turned off, these sections do not show on the site. If you added a block of your own to a section, or replaced its product block, the section stays, without its products, categories and reviews. What you put inside a product goes with it. A heading with a button to the shop does not show when its products are gone, and neither does the button alone."
+					"content": "While WooCommerce is turned off, products, categories and reviews do not show on saved pages, and neither does the message for a list without products. What you put there yourself stays. A shop section that has only the texts of the theme goes whole. When something of your own is in it, such as a block, or a text or a link you changed, its headings and texts stay with it, and only the buttons **See all products** and **Shop the sale** go. In a page made with version 1.0.1 or 1.0.2, that is **See everything**."
 				},
 				{
 					"heading": "when-each-shows",
@@ -2628,7 +2628,7 @@
 				},
 				{
 					"heading": "woocommerce",
-					"content": "| File                    | What it holds                                                                                   |\n| ----------------------- | ----------------------------------------------------------------------------------------------- |\n| `inc/shop-sections.php` | Always loaded: tells a shop section as the pattern made it from one that the site owner changed |",
+					"content": "| File                    | What it holds                                                                                               |\n| ----------------------- | ----------------------------------------------------------------------------------------------------------- |\n| `inc/shop-sections.php` | For `inc/woocommerce.php`: tells a shop section as the pattern made it from one that the site owner changed |",
 					"table": "table-4"
 				},
 				{
@@ -2652,11 +2652,27 @@
 				},
 				{
 					"heading": "woocommerce",
-					"content": "The sections of the shop patterns that need something from the shop carry the class `base-layr-shop-section`. `inc/woocommerce.php` leaves such a section out while there is nothing for it. A section in which the site owner replaced the shop block, or added a block, always shows. The sentences of `shop-home-letter.php` work the same way. Without WooCommerce, `inc/no-woocommerce.php` leaves out every such section that the site owner did not change, apart from an h1 in it. In a changed one only the blocks with products, categories and reviews go. A section of a shop pattern that is always there with WooCommerce, but means nothing without it, has the class too."
+					"content": "The sections of the shop patterns that need something from the shop carry the class `base-layr-shop-section`. `inc/woocommerce.php` leaves such a section out while there is nothing for it. A section in which the site owner replaced the shop block, or added a block, always shows. The sentences of `shop-home-letter.php` work the same way. A section of a shop pattern that is always there with WooCommerce, but means nothing without it, has the class too."
 				},
 				{
 					"heading": "woocommerce",
-					"content": "A group with the class `base-layr-shop-heading` and buttons with the class `base-layr-shop-link` also go without WooCommerce, when they still lead to the shop page and stand beside a list that is gone. In a changed sentence of a letter the words of the theme before the list go. They are repeated in `base_layr_mark_words_about_shop()`, so change them in both places."
+					"content": "Without WooCommerce, WordPress prints what is inside a list of products once, with the title of the page as the name. So `inc/no-woocommerce.php` takes the products out of saved pages. The rule: when in doubt, a block stays. A text of the theme that is left is a small mistake, and words of a person that are gone are a large one."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "In a list of products or a product, only the blocks that show the product go, a text bound to data of the post, the message for no results, and the boxes that are empty then. A box with a background picture, a label or a title is not empty, and one with only a color or a gradient is. A box of a plugin always stays, because the theme does not know what is in its attributes. When one of several columns is left, its blocks take the place of the columns. With a look of their own the boxes stay, and the column gets the whole width. It looks into the blocks of WooCommerce and into patterns too."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "Texts are compared with those of the theme in two places only: in a section of a shop pattern, and in the product `base-layr-product-main` for **The one to start with**. A section has the class `base-layr-shop-section`, or holds a list beside a `base-layr-shop-heading` or `base-layr-shop-link`. When nothing of somebody else is in such a part, its texts go. When something is, its headings and paragraphs stay, and only the buttons that lead to the shop go. A button that somebody pointed to another address stays, and so does a text of the theme that holds a link. Only the path of an address counts, because a site can move to another domain. A block with bindings is never judged by its saved text."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "A page that shows its title nowhere else keeps it as the one main heading, in the place of the product. When it is one too many, the shop section around it goes too, unless something else is in it. A main heading of the theme stays too."
+				},
+				{
+					"heading": "woocommerce",
+					"content": "The texts are in `base_layr_shop_words()`, because the patterns call WooCommerce. When you change a text in a shop pattern, add the new one there and keep the old one: pages have it saved."
 				},
 				{
 					"heading": "woocommerce",
@@ -2693,6 +2709,38 @@
 				{
 					"heading": "stylesheets",
 					"content": "The logo and site title in the header take at most 40% of the row from 600px, and the title shows three lines at most, so that a long name leaves the search, account, cart and menu in reach."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "Below 600px the title keeps room for a word of usual length: `5rem` in Header, and its longest word in Header with a Button. What does not fit beside it goes below it. In Header that happens with larger text only, because at 320px and the usual size there is room for more than `5rem`. The padding of the icons is counted from the width of the window, so that they stay in one row."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The checkout header goes in two rows below `19.99em`. An `em` in a media query is the text size set in the browser, so that is 320px at the usual size, and 640px at 200%. The headers scroll away with the page there, because they are higher with large text, and would cover much of a phone and the link that has the focus."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "Tables, the cart and the account change to one column by the width in `em` as well as in pixels, such as `(max-width: 781px), (max-width: 48.8125em)`. Both are the same width with text of the usual size. `base_layr_smallscreen_breakpoint()` does that for the stylesheet of WooCommerce for small screens."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The lines of the cart stack by the width of the box they are in, because the cart that opens beside a page is as narrow on a wide screen. WooCommerce has such a box around the cart already, and a second one inside it would change its own rules. The box has to be narrower than `27rem` and than `60rem` less 690 pixels. The second limit is just less than on a phone of 320 pixels with text of the usual size, and grows fast with larger text. Below `12.5rem` the picture stands above the rest. Beside the card with the totals, from `920px`, the lines get only a part of that box, and the summary of the checkout is always 360 pixels wide. So there the lines of the cart stack when the box is narrower than `44rem`, and those of the summary when it is narrower than `100rem` less 690 pixels. Only larger text makes it that narrow. A large price has more than 5rem to spare just above `44rem`, on Linux too. A scrollbar takes room from the box, so the limits on a phone are those of the box too, without its 48 pixels of padding. Between 324 and 342 pixels the lines change only while one of them has a sale badge, and never below `12.5rem`."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The field for the number in the cart has a width. Without one the browser chooses, and Chrome on Linux takes 21 pixels more than on a Mac."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "`--wp--preset--font-size--small` is set in the cart and the checkout. WooCommerce uses that size, WordPress has it as 13 pixels, and in `rem` it grows with the text size of the browser."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The rule for less motion names every element with a class that contains `wc-block-`, because WooCommerce adds new ones often. Its animations are short and not off: WooCommerce waits for the end of the one on Add to cart before it changes the label."
+				},
+				{
+					"heading": "stylesheets",
+					"content": "The bar with the number of products and the sorting menu wraps by the stylesheet as well as in the pattern, for a Product Catalog template that was saved before."
 				},
 				{
 					"heading": "stylesheets",
@@ -2744,6 +2792,10 @@
 				},
 				{
 					"heading": "stylesheets",
+					"content": "`base-layr-timeline` is the group of entries in Changelog. The line and the dots beside them are drawn on the last column of each entry, so an entry has to be a Columns block directly inside the group."
+				},
+				{
+					"heading": "stylesheets",
 					"content": "In `base-layr-dates` the bold part of a heading is the large number, so that the date stays one heading that reads as a sentence. Its size follows the width of its column. The blocks of a date share six rows with the dates beside it, which keeps the numbers level when a month takes two lines."
 				},
 				{
@@ -2752,7 +2804,7 @@
 				},
 				{
 					"heading": "checks",
-					"content": "The README lists the commands, the tests and how releases work."
+					"content": "Install, build and check lists the commands and tests, and the README says how releases work."
 				}
 			],
 			"headings": [
@@ -3020,7 +3072,7 @@
 				},
 				{
 					"heading": "steps",
-					"content": "Update the texts that list palettes."
+					"content": "Update the texts that list palettes. The row about palettes under What changes together names them."
 				}
 			],
 			"headings": [
@@ -3098,42 +3150,140 @@
 					"content": "Keywords: php register"
 				},
 				{
-					"heading": "steps",
-					"content": "Write a function in `bin/build-patterns.py` with the blocks of `bin/block_markup.py`. Return `section_pattern()`, or `shop_pattern()` when it needs WooCommerce. For a whole page made of sections, return `full_page()`."
+					"heading": "look-for-a-similar-one-first",
+					"content": "Read the list in `PATTERNS` at the end of `bin/build-patterns.py`, and the pages in `docs/patterns/` and Shop sections. When a pattern does nearly the same, change that one, or add a block style, instead of a second one beside it. Open an issue when you are not sure."
 				},
 				{
-					"heading": "steps",
-					"content": "Add the function to `PATTERNS`."
+					"heading": "write-it",
+					"content": "Write a function in `bin/build-patterns.py` and add it to `PATTERNS`. Copy the pattern that is most like yours: `text_picture()` is a short one."
 				},
 				{
-					"heading": "steps",
-					"content": "Run `npm run build`."
+					"heading": "write-it",
+					"content": "**Which helper.** Return `section_pattern()`, or `shop_pattern()` when it needs WooCommerce. For a whole page made of sections, return `full_page()`, or `shop_page()` for a shop."
 				},
 				{
-					"heading": "steps",
-					"content": "Run `npm run test:blocks` and `npm run test:layout`. Both need the test site."
+					"heading": "write-it",
+					"content": "**Shop.** Use `from_shop=True` in `section()` around the blocks of WooCommerce when the section means nothing without them, and add every new text in it to `base_layr_shop_words()` in `inc/no-woocommerce.php`."
 				},
 				{
-					"heading": "steps",
+					"heading": "write-it",
+					"content": "**Blocks.** Build them with the helpers in `bin/block_markup.py`, with `section()` around them. They make every text translatable."
+				},
+				{
+					"heading": "write-it",
+					"content": "**Heading.** A section without a heading is fine. When it has one, it is level 2, and what is under it uses level 3. Only a pattern that opens a page has a level 1 heading."
+				},
+				{
+					"heading": "write-it",
+					"content": "**Category.** The script puts the pattern under Base Layr. Add one to three of these, the best one first: `banner` for what opens a page, `featured`, `services`, `about`, `team`, `testimonials`, `portfolio`, `posts`, `text`, `contact` and `call-to-action`. They are categories of WordPress, and their names show in the inserter. Pick what somebody would look under. A pattern of `shop_pattern()`, `shop_page()` or `full_page()` gets no category from you."
+				},
+				{
+					"heading": "write-it",
+					"content": "**Title, description and keywords.** The title is in Title Case, such as **Stats Row**. The description is one or two sentences on what the pattern holds and what to replace. Keywords are words that somebody types in the inserter, with commas between them."
+				},
+				{
+					"heading": "write-it",
+					"content": "**Slug.** It is saved in the posts of sites, so it never changes. `full_page()` puts `page-` in front of it, and `shop_pattern()` and `shop_page()` put `shop-`."
+				},
+				{
+					"heading": "write-it",
+					"content": "**Sample text.** Write about a made-up business, such as the booking app for trades and the studio in the other patterns. Invent every name, and search the web for a new one first."
+				},
+				{
+					"heading": "write-it",
+					"content": "**Brackets.** Square brackets are only for words that would bind a site when somebody publishes them by accident: shipping, returns and refunds, how long work takes and what a client gets for the price, how to cancel, and ways to reach somebody. Put as few words as possible in them, such as **We reply [the same working day]**. Never use them in a heading or a button. Headings, names, quotes, figures and prices are good sample text without them. End the description with `YOUR_TERMS` then, which says to replace the sample. The pattern has to look finished in the inserter."
+				},
+				{
+					"heading": "write-it",
+					"content": "**Since.** The script writes 1.0.0 into the `@since` line when you say nothing. Pass the next minor version, such as `since=\"1.2.0\"` when `style.css` says 1.1.1. `full_page()` has no such option and writes 1.1.0. Say in the pull request that the pattern is new: a maintainer corrects the version before the release when it becomes another one."
+				},
+				{
+					"heading": "write-it",
+					"content": "Then run `npm run build`."
+				},
+				{
+					"heading": "write-it",
 					"content": "To write a pattern by hand instead, give it a name that starts with `hidden-`, `header` or `footer`, or add its name to the list in `bin/check-generated.sh`."
 				},
 				{
-					"heading": "steps",
-					"content": "WordPress caches the patterns of a theme by version. While you work, set `WP_DEVELOPMENT_MODE` to `theme`, or run `wp eval 'wp_get_theme()->delete_pattern_cache();'`."
+					"heading": "see-it",
+					"content": "Start the local site of Install, build and check, add the pattern to a new page, and look at it in the Default style. Then choose **Appearance**, **Editor**, **Styles**, pick **Dark**, and look again. Look at it from right to left too."
 				},
 				{
-					"heading": "update-the-texts",
-					"content": "Some texts count or name what the theme holds: the description in `style.css`, the lists in `readme.txt`, these pages, and `accessibility.txt` once it is tested."
+					"heading": "see-it",
+					"content": "WordPress caches the patterns of a theme by version. While you work on a site of your own, set `WP_DEVELOPMENT_MODE` to `theme`, or run `wp eval 'wp_get_theme()->delete_pattern_cache();'`."
+				},
+				{
+					"heading": "check-it",
+					"content": "Run these, the last two with the test site and after `npm run release:archive`:"
+				},
+				{
+					"heading": "check-it",
+					"content": "`my-pattern` is the name of its file in `patterns/` without `.php`, such as `stats` or `page-work`. When you changed a stylesheet, run `npm run test:layout` too. A new full page also goes in the list in `test_a_new_page_is_offered_full_pages()` in `tests/php/templates-test.php`, and then `npm run test:php` checks it."
+				},
+				{
+					"heading": "document-it",
+					"content": "Add a section to one of these pages: a heading with the title of the pattern, a line on what it holds and the comment for its picture. Then take the picture. A full page also goes in the table in Add a pattern."
+				},
+				{
+					"heading": "document-it",
+					"content": "| The pattern  | Its page                    |\n| ------------ | --------------------------- |\n| Opens a page | `docs/patterns/openings.md` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "document-it",
+					"content": "| The pattern                                          | Its page                 |\n| ---------------------------------------------------- | ------------------------ |\n| Shows features, plans, steps or news about a product | `docs/patterns/offer.md` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "document-it",
+					"content": "| The pattern                          | Its page                    |\n| ------------------------------------ | --------------------------- |\n| Is about pictures, projects or posts | `docs/patterns/pictures.md` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "document-it",
+					"content": "| The pattern                                                 | Its page                 |\n| ----------------------------------------------------------- | ------------------------ |\n| Shows why to trust somebody: numbers, logos, quotes, people | `docs/patterns/trust.md` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "document-it",
+					"content": "| The pattern                                                 | Its page                   |\n| ----------------------------------------------------------- | -------------------------- |\n| Answers questions, or asks people to write, call or sign up | `docs/patterns/contact.md` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "document-it",
+					"content": "| The pattern       | Its page                                  |\n| ----------------- | ----------------------------------------- |\n| Needs WooCommerce | The table in `docs/shop/shop-sections.md` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "document-it",
+					"content": "Some texts count or name what the theme holds: the description in `style.css`, the lists in `readme.txt` and the pages in `docs/`."
+				},
+				{
+					"heading": "document-it",
+					"content": "`accessibility.txt` gets an entry once you have tested the pattern. Under Testing Tools and Methodology, add the next round after the last one: which patterns, with or without WooCommerce, the versions of the tools, and below it a list of what you ran, at which widths and in which styles. Raise the number of rounds in the paragraph above the first one, and say there what your round covered. Under Results, add one line with what failed, what axe-core could not decide, and whether every stop of the Tab key had a visible indicator. When the pattern brings the main heading of a page, add its title to the list under Known Limitations. Write only what you tested."
 				}
 			],
 			"headings": [
 				{
-					"id": "steps",
-					"content": "Steps"
+					"id": "look-for-a-similar-one-first",
+					"content": "Look for a similar one first"
 				},
 				{
-					"id": "update-the-texts",
-					"content": "Update the texts"
+					"id": "write-it",
+					"content": "Write it"
+				},
+				{
+					"id": "see-it",
+					"content": "See it"
+				},
+				{
+					"id": "check-it",
+					"content": "Check it"
+				},
+				{
+					"id": "document-it",
+					"content": "Document it"
 				}
 			]
 		}
