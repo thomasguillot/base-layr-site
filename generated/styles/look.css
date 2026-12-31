@@ -70,7 +70,7 @@
 	--wp--preset--border-radius--full: 9999px;
 	--wp--preset--shadow--xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
 	--wp--preset--shadow--sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
-	--wp--custom--color-scheme: light;
+	--wp--custom--color-scheme: only light;
 	--wp--custom--badge-radius: var(--wp--preset--border-radius--full);
 	--wp--custom--motion--press: 160ms;
 	--wp--custom--motion--hover: 125ms;

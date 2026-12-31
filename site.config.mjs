@@ -4,7 +4,8 @@ import { defineSite } from 'documentation-site/config';
 export default defineSite( {
 	slug: 'base-layr',
 	repository: 'https://github.com/thomasguillot/base-layr',
-	scheme: 'light',
+	// "only" keeps a browser that forces dark mode from repainting a light design.
+	scheme: 'only light',
 	social: 'Base Layr: The parts of a product site, above cards with a schedule, an invoice and figures',
 	readers: 'For the people who fill the pages, and for those who build on the theme.',
 	alone: 'It works without WooCommerce. The shop needs WooCommerce 11.4 or later.',
